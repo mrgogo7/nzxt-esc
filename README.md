@@ -88,18 +88,18 @@ NZXT-ESC automatically adapts the layout to the Kraken LCD resolution, size, and
 ## See it in action
 
 <p align="center">
-  <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/newdemo1.gif"
+  <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/NZXT-ESC-v6.12.12.gif"
        alt="Custom NZXT Kraken LCD preset created with NZXT-ESC"
        width="48%" />
-  <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/newdemo2.gif"
+  <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/NZXT-ESC-Gallery-v6.12.12.gif"
        alt="Animated NZXT Kraken display layout in NZXT-ESC"
        width="48%" />
 </p>
 <p align="center">
-  <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/demo-live1.gif"
+  <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/NZXT-ESC-Live-v6.12.12.gif"
        alt="Live NZXT CAM sensor overlay on a Kraken LCD"
        width="48%" />
-  <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/demo-live2.gif"
+  <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/NZXT-ESC-Live2-v6.12.12.gif"
        alt="Custom animated Kraken LCD screen running through NZXT CAM"
        width="48%" />
 </p>
