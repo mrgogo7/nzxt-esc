@@ -7,7 +7,7 @@ Personalize o LCD do seu NZXT Kraken com layouts de arrastar e soltar, temperatu
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Abrir no NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Abrir editor web](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ O tempo de uso é contado apenas enquanto o NZXT-ESC está em execução ativa n
 <a id="license"></a>
 ## Licença
 
-O NZXT-ESC é distribuído sob uma **Licença de Uso Pessoal**.
+O NZXT-ESC é distribuído sob a licença **Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0)**.
 
-**Permitido:** uso pessoal, modificações pessoais e redistribuição com crédito claro ao projeto original.
+**Permitido:** usar, compartilhar e adaptar o NZXT-ESC para fins não comerciais, com crédito claro ao projeto original e um link para a licença.
 
-**Uso comercial:** venda, inclusão em pacotes, aluguel, integração em produto pago ou qualquer outro uso monetizado exigem autorização prévia por escrito do proprietário do projeto.
-Consulte [LICENSE para ver os termos completos](../LICENSE).
+**Uso comercial:** venda, inclusão em pacotes, aluguel, integração a um produto pago ou qualquer outro uso monetizado não é coberto pela licença e exige autorização prévia por escrito do proprietário do projeto.
+
+**Nome e logotipo:** a licença não abrange o nome nem o logotipo do NZXT-ESC. Versões modificadas ou compartilhadas não podem ser apresentadas como o projeto oficial nem como endossadas por ele.
+
+Consulte [LICENSE](../LICENSE) e o [texto completo da licença](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Suporte e comunidade
 

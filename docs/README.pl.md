@@ -7,7 +7,7 @@ Dostosuj ekran LCD swojego NZXT Kraken za pomocą układów typu przeciągnij i 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Otwórz w NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Otwórz edytor WWW](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ Czas użytkowania jest liczony wyłącznie wtedy, gdy NZXT-ESC aktywnie działa 
 <a id="license"></a>
 ## Licencja
 
-NZXT-ESC jest udostępniany na **Licencji do użytku osobistego**.
+NZXT-ESC jest udostępniany na licencji **Creative Commons Uznanie autorstwa-Użycie niekomercyjne 4.0 Międzynarodowe (CC BY-NC 4.0)**.
 
-**Dozwolone:** użytek osobisty, własne modyfikacje i redystrybucja z wyraźnym wskazaniem oryginalnego projektu.
+**Dozwolone:** używanie, udostępnianie i przerabianie NZXT-ESC w celach niekomercyjnych, z wyraźnym wskazaniem oryginalnego projektu i linkiem do licencji.
 
-**Użycie komercyjne:** sprzedaż, dołączanie do pakietów, wynajem, integracja z płatnym produktem lub inne użycie zarobkowe wymagają wcześniejszej pisemnej zgody właściciela projektu.
-Pełne warunki znajdują się w [LICENSE](../LICENSE).
+**Użycie komercyjne:** sprzedaż, dołączanie do pakietów, wynajem, integracja z płatnym produktem lub inne zarobkowe wykorzystanie nie jest objęte licencją i wymaga uprzedniej pisemnej zgody właściciela projektu.
+
+**Nazwa i logo:** licencja nie obejmuje nazwy ani logo NZXT-ESC. Zmienione lub udostępniane wersje nie mogą być przedstawiane jako oficjalny projekt ani jako przez niego zatwierdzone.
+
+Zobacz [LICENSE](../LICENSE) oraz [pełny tekst licencji](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Wsparcie i społeczność
 

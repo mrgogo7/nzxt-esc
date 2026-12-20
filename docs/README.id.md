@@ -7,7 +7,7 @@ Kustomisasi LCD NZXT Kraken Anda dengan tata letak seret dan lepas, suhu CPU/GPU
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Buka di NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Buka editor web](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ Waktu penggunaan hanya dihitung selama NZXT-ESC aktif berjalan di layar Kraken.
 <a id="license"></a>
 ## Lisensi
 
-NZXT-ESC dirilis berdasarkan **Lisensi Penggunaan Pribadi**.
+NZXT-ESC dirilis berdasarkan lisensi **Creative Commons Atribusi-NonKomersial 4.0 Internasional (CC BY-NC 4.0)**.
 
-**Diizinkan:** penggunaan pribadi, modifikasi pribadi, dan distribusi ulang dengan kredit yang jelas kepada proyek asli.
+**Diizinkan:** menggunakan, membagikan, dan mengadaptasi NZXT-ESC untuk tujuan nonkomersial, dengan mencantumkan proyek asli secara jelas dan menyertakan tautan ke lisensi.
 
-**Penggunaan komersial:** penjualan, bundling, penyewaan, integrasi ke produk berbayar, atau penggunaan yang menghasilkan pendapatan lainnya memerlukan izin tertulis sebelumnya dari pemilik proyek.
-Lihat [LICENSE untuk ketentuan lengkap](../LICENSE).
+**Penggunaan komersial:** penjualan, bundling, penyewaan, integrasi ke produk berbayar, atau penggunaan lain yang menghasilkan uang tidak dicakup oleh lisensi dan memerlukan izin tertulis terlebih dahulu dari pemilik proyek.
+
+**Nama dan logo:** lisensi tidak mencakup nama dan logo NZXT-ESC. Versi yang diubah atau dibagikan tidak boleh ditampilkan sebagai proyek resmi atau sebagai versi yang didukung oleh proyek.
+
+Lihat [LICENSE](../LICENSE) dan [teks lengkap lisensi](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Dukungan dan komunitas
 

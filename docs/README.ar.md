@@ -7,7 +7,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [الفتح في NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [فتح المعاينة المباشرة](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ NZXT Kraken Z73 RGB
 <a id="license"></a>
 ## الترخيص
 
-يُصدَر NZXT-ESC بموجب **ترخيص الاستخدام الشخصي**.
+يُصدَر NZXT-ESC بموجب ترخيص **المشاع الإبداعي نَسب المُصنَّف - غير تجاري 4.0 دولي (CC BY-NC 4.0)**.
 
-**المسموح به:** الاستخدام الشخصي، والتعديلات الشخصية، وإعادة التوزيع مع نسب واضح للمشروع الأصلي.
+**المسموح به:** استخدام NZXT-ESC ومشاركته وتعديله لأغراض غير تجارية، مع نسبه بوضوح إلى المشروع الأصلي وإضافة رابط إلى الترخيص.
 
-**الاستخدام التجاري:** البيع، أو التجميع، أو التأجير، أو الدمج في منتج مدفوع، أو أي استخدام آخر مربح يتطلب إذنًا كتابيًا مسبقًا من مالك المشروع.
-راجع [LICENSE للاطلاع على الشروط الكاملة](../LICENSE).
+**الاستخدام التجاري:** البيع أو التجميع أو التأجير أو الدمج في منتج مدفوع أو أي استخدام آخر بهدف الربح لا يشمله الترخيص، ويتطلب إذنًا كتابيًا مسبقًا من مالك المشروع.
+
+**الاسم والشعار:** لا يشمل الترخيص اسم NZXT-ESC وشعاره. لا يجوز تقديم النسخ المعدلة أو المُشارَكة على أنها المشروع الرسمي أو أنها معتمدة منه.
+
+راجع [LICENSE](../LICENSE) و[النص الكامل للترخيص](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## الدعم والمجتمع
 

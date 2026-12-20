@@ -7,7 +7,7 @@ Pas je NZXT Kraken-lcd aan met drag-and-drop-indelingen, CPU-/GPU-temperaturen e
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Openen in NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Webeditor openen](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ Gebruikstijd wordt alleen geteld terwijl NZXT-ESC actief op het Kraken-display d
 <a id="license"></a>
 ## Licentie
 
-NZXT-ESC wordt uitgebracht onder een **licentie voor persoonlijk gebruik**.
+NZXT-ESC wordt uitgebracht onder de licentie **Creative Commons Naamsvermelding-NietCommercieel 4.0 Internationaal (CC BY-NC 4.0)**.
 
-**Toegestaan:** persoonlijk gebruik, persoonlijke aanpassingen en herdistributie met duidelijke vermelding van het oorspronkelijke project.
+**Toegestaan:** NZXT-ESC gebruiken, delen en aanpassen voor niet-commerciële doeleinden, met duidelijke vermelding van het oorspronkelijke project en een link naar de licentie.
 
-**Commercieel gebruik:** verkopen, bundelen, verhuren, integreren in een betaald product of ander gebruik waarmee inkomsten worden verdiend vereist voorafgaande schriftelijke toestemming van de projecteigenaar.
-Bekijk [LICENSE voor de volledige voorwaarden](../LICENSE).
+**Commercieel gebruik:** verkopen, bundelen, verhuren, integreren in een betaald product of elk ander gebruik met winstoogmerk valt niet onder de licentie en vereist voorafgaande schriftelijke toestemming van de projecteigenaar.
+
+**Naam en logo:** de licentie geldt niet voor de naam en het logo van NZXT-ESC. Aangepaste of gedeelde versies mogen niet worden gepresenteerd als het officiële project of als door het project goedgekeurd.
+
+Bekijk [LICENSE](../LICENSE) en de [volledige licentietekst](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Ondersteuning en community
 

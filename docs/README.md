@@ -7,7 +7,7 @@ Customize your NZXT Kraken LCD with drag-and-drop layouts, CPU/GPU temperatures 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Open in NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Open Live Preview](https://nzxt-esc.com/)
@@ -377,12 +377,15 @@ Usage time is counted only while NZXT-ESC is actively running on the Kraken disp
 <a id="license"></a>
 ## License
 
-NZXT-ESC is released under a **Personal Use License**.
+NZXT-ESC is released under the **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** license.
 
-**Allowed:** personal use, personal modifications, and redistribution with clear credit to the original project.
+**Allowed:** using, sharing, and adapting NZXT-ESC for non-commercial purposes, with clear credit to the original project and a link to the license.
 
-**Commercial use:** selling, bundling, renting, integrating into a paid product, or other monetized use requires prior written permission from the project owner.
-See [LICENSE for the complete terms](LICENSE).
+**Commercial use:** selling, bundling, renting, integrating into a paid product, or any other monetized use is not covered by the license and requires prior written permission from the project owner.
+
+**Name and logo:** the license does not cover the NZXT-ESC name and logo. Modified or shared versions must not be presented as the official project or as endorsed by it.
+
+See [LICENSE](../LICENSE) and the [full license text](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Support and community
 

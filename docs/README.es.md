@@ -7,7 +7,7 @@ Personaliza la pantalla LCD de tu NZXT Kraken con diseños de arrastrar y soltar
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Abrir en NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Abrir vista previa en vivo](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ El tiempo de uso solo se cuenta mientras NZXT-ESC se ejecuta activamente en la p
 <a id="license"></a>
 ## Licencia
 
-NZXT-ESC se publica bajo una **Licencia de uso personal**.
+NZXT-ESC se publica bajo la licencia **Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)**.
 
-**Permitido:** uso personal, modificaciones personales y redistribución con atribución clara al proyecto original.
+**Permitido:** usar, compartir y adaptar NZXT-ESC con fines no comerciales, dando crédito claro al proyecto original e incluyendo un enlace a la licencia.
 
-**Uso comercial:** la venta, inclusión en paquetes, alquiler, integración en un producto de pago u otro uso monetizado requieren permiso previo por escrito del propietario del proyecto.
-Consulta [LICENSE para conocer las condiciones completas](../LICENSE).
+**Uso comercial:** la venta, inclusión en paquetes, alquiler, integración en un producto de pago o cualquier otro uso monetizado no está cubierto por la licencia y requiere permiso previo por escrito del propietario del proyecto.
+
+**Nombre y logotipo:** la licencia no cubre el nombre ni el logotipo de NZXT-ESC. Las versiones modificadas o compartidas no pueden presentarse como el proyecto oficial ni como respaldadas por él.
+
+Consulta [LICENSE](../LICENSE) y el [texto completo de la licencia](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Soporte y comunidad
 

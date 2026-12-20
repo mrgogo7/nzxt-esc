@@ -7,7 +7,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [在 NZXT CAM 中開啟](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [開啟即時預覽](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ NZXT-ESC 由個人獨立開發與維護。在你有足夠時間真正體驗過�
 <a id="license"></a>
 ## 授權條款
 
-NZXT-ESC 依據**個人使用授權**發布。
+NZXT-ESC 依據**創用 CC 姓名標示-非商業性 4.0 國際 (CC BY-NC 4.0)** 授權條款發布。
 
-**允許事項:** 個人使用、個人修改,以及在明確標註原專案出處的情況下重新散布。
+**允許事項：** 在清楚標示原專案出處並附上授權條款連結的前提下，以非商業目的使用、分享與改作 NZXT-ESC。
 
-**商業使用:** 銷售、包裝銷售、租借、整合至付費產品,或其他任何營利用途,皆須事先取得專案擁有者的書面同意。
-完整條款請參閱[LICENSE](../LICENSE)。
+**商業使用：** 銷售、包裝銷售、租借、整合至付費產品，或任何其他營利用途，皆不在授權範圍內，須事先取得專案擁有者的書面同意。
+
+**名稱與標誌：** 授權條款不涵蓋 NZXT-ESC 的名稱與標誌。修改或分享的版本不得以官方專案或經專案認可的名義呈現。
+
+請參閱 [LICENSE](../LICENSE) 與[授權條款全文](https://creativecommons.org/licenses/by-nc/4.0/legalcode)。
 
 ## 支援與社群
 

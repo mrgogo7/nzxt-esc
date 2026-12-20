@@ -7,7 +7,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Άνοιγμα στο NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Άνοιγμα Ζωντανής Προεπισκόπησης](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ NZXT Kraken Z73 RGB
 <a id="license"></a>
 ## Άδεια Χρήσης
 
-Το NZXT-ESC κυκλοφορεί υπό μια **Άδεια Προσωπικής Χρήσης**.
+Το NZXT-ESC κυκλοφορεί υπό την άδεια **Creative Commons Αναφορά Δημιουργού-Μη Εμπορική Χρήση 4.0 Διεθνές (CC BY-NC 4.0)**.
 
-**Επιτρέπεται:** προσωπική χρήση, προσωπικές τροποποιήσεις και αναδιανομή με σαφή αναφορά στο αρχικό έργο.
+**Επιτρέπεται:** η χρήση, η κοινοποίηση και η προσαρμογή του NZXT-ESC για μη εμπορικούς σκοπούς, με σαφή αναφορά στο αρχικό έργο και σύνδεσμο προς την άδεια.
 
-**Εμπορική χρήση:** πώληση, ομαδοποίηση, ενοικίαση, ενσωμάτωση σε επί πληρωμή προϊόν ή άλλη χρήση με σκοπό το κέρδος απαιτεί προηγούμενη γραπτή άδεια από τον ιδιοκτήτη του έργου.
-Δες [την πλήρη άδεια LICENSE](../LICENSE).
+**Εμπορική χρήση:** η πώληση, η ομαδοποίηση, η ενοικίαση, η ενσωμάτωση σε επί πληρωμή προϊόν ή οποιαδήποτε άλλη κερδοσκοπική χρήση δεν καλύπτεται από την άδεια και απαιτεί προηγούμενη γραπτή άδεια του κατόχου του έργου.
+
+**Όνομα και λογότυπο:** η άδεια δεν καλύπτει το όνομα και το λογότυπο του NZXT-ESC. Τροποποιημένες ή κοινοποιημένες εκδόσεις δεν μπορούν να παρουσιάζονται ως το επίσημο έργο ή ως εγκεκριμένες από αυτό.
+
+Δες το [LICENSE](../LICENSE) και το [πλήρες κείμενο της άδειας](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Υποστήριξη και κοινότητα
 

@@ -7,7 +7,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [NZXT CAMで開く](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Webエディターを開く](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ NZXT-ESCは個人により独立して開発・維持されています。プロ
 <a id="license"></a>
 ## ライセンス
 
-NZXT-ESCは**個人利用ライセンス**の下で公開されています。
+NZXT-ESCは**クリエイティブ・コモンズ 表示-非営利 4.0 国際 (CC BY-NC 4.0)**ライセンスの下で公開されています。
 
-**許可される利用:** 個人利用、個人的な改変、元プロジェクトへの明確なクレジットを付けた再配布。
+**許可される利用:** 元のプロジェクトを明確にクレジットし、ライセンスへのリンクを示すことを条件に、非営利目的でNZXT-ESCを利用、共有、改変できます。
 
-**商用利用:** 販売、バンドル、貸与、有料製品への統合、その他の収益化を伴う利用には、プロジェクト所有者による事前の書面許可が必要です。
-完全な条件は [LICENSEをご覧ください](../LICENSE)。
+**商用利用:** 販売、バンドル、貸与、有料製品への組み込み、その他の収益化を伴う利用はライセンスの対象外であり、プロジェクト所有者による事前の書面による許可が必要です。
+
+**名称とロゴ:** ライセンスはNZXT-ESCの名称とロゴには適用されません。改変版や共有版を、公式プロジェクトまたはプロジェクトが承認したものとして提示することはできません。
+
+[LICENSE](../LICENSE)と[ライセンスの全文](https://creativecommons.org/licenses/by-nc/4.0/legalcode)をご覧ください。
 
 ## サポートとコミュニティ
 

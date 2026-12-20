@@ -22,7 +22,7 @@ This project adheres to a [Code of Conduct](CODE_OF_CONDUCT.md). By participatin
 
 ## Getting Started
 
-**Important:** This project is licensed under the Personal Use License. All contributions must respect this license. No contributions intended for commercial deployment will be accepted.
+**Important:** This project is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](LICENSE) license. By submitting a contribution, you agree that it is provided under the same license and that the project owner may also use it as part of NZXT-ESC under other terms. Contributions intended for commercial deployment will not be accepted.
 
 NZXT-ESC is a React/TypeScript project that provides a web-based configuration tool for NZXT Kraken Elite LCD displays. Before contributing, familiarize yourself with:
 

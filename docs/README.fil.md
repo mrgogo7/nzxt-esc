@@ -7,7 +7,7 @@ I-customize ang LCD ng iyong NZXT Kraken gamit ang drag-and-drop na layout, temp
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Buksan sa NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Buksan ang web editor](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ Binibilang lamang ang usage time habang aktibong tumatakbo ang NZXT-ESC sa Krake
 <a id="license"></a>
 ## Lisensya
 
-Inilalabas ang NZXT-ESC sa ilalim ng **Personal Use License**.
+Inilalabas ang NZXT-ESC sa ilalim ng lisensyang **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**.
 
-**Pinapayagan:** personal use, personal modifications, at redistribution na may malinaw na credit sa original project.
+**Pinapayagan:** gamitin, ibahagi, at i-adapt ang NZXT-ESC para sa mga layuning hindi pangkomersyo, na may malinaw na pagkilala sa orihinal na proyekto at link sa lisensya.
 
-**Commercial use:** ang pagbebenta, bundling, pagpapaupa, pag-integrate sa bayad na produkto, o iba pang monetized use ay nangangailangan ng paunang nakasulat na pahintulot mula sa may-ari ng proyekto.
-Tingnan ang [LICENSE para sa kumpletong terms](../LICENSE).
+**Commercial use:** ang pagbebenta, bundling, pagpapaupa, pagsasama sa bayad na produkto, o anumang ibang paggamit na pinagkakakitaan ay hindi saklaw ng lisensya at nangangailangan ng naunang nakasulat na pahintulot mula sa may-ari ng proyekto.
+
+**Pangalan at logo:** hindi saklaw ng lisensya ang pangalan at logo ng NZXT-ESC. Hindi puwedeng ipakilala ang binago o ibinahaging bersyon bilang opisyal na proyekto o bilang inendorso nito.
+
+Tingnan ang [LICENSE](../LICENSE) at ang [buong teksto ng lisensya](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Suporta at komunidad
 

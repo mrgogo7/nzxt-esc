@@ -7,7 +7,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Відкрити в NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Відкрити живий перегляд](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ NZXT-ESC розробляється та підтримується незале
 <a id="license"></a>
 ## Ліцензія
 
-NZXT-ESC розповсюджується за **Ліцензією для особистого використання**.
+NZXT-ESC розповсюджується за ліцензією **Creative Commons «Зазначення авторства - Некомерційна» 4.0 Міжнародна (CC BY-NC 4.0)**.
 
-**Дозволено:** особисте використання, особисті модифікації та повторне розповсюдження з чітким зазначенням авторства оригінального проєкту.
+**Дозволено:** використовувати, поширювати та змінювати NZXT-ESC у некомерційних цілях із чітким зазначенням оригінального проєкту та посиланням на ліцензію.
 
-**Комерційне використання:** продаж, включення до наборів, оренда, інтеграція в платний продукт або інше монетизоване використання потребують попереднього письмового дозволу власника проєкту.
-Повні умови див. у [LICENSE](../LICENSE).
+**Комерційне використання:** продаж, включення до наборів, оренда, інтеграція в платний продукт або будь-яке інше використання з метою заробітку не охоплюється ліцензією і потребує попереднього письмового дозволу власника проєкту.
+
+**Назва та логотип:** ліцензія не поширюється на назву та логотип NZXT-ESC. Змінені або поширювані версії не можна подавати як офіційний проєкт чи як схвалені ним.
+
+Див. [LICENSE](../LICENSE) і [повний текст ліцензії](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Підтримка та спільнота
 

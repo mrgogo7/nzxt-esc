@@ -7,7 +7,7 @@ Sesuaikan LCD NZXT Kraken anda dengan susun atur seret dan lepas, suhu CPU/GPU d
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Buka dalam NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Buka Pratonton Langsung](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ Masa penggunaan hanya dikira semasa NZXT-ESC aktif berjalan pada paparan Kraken.
 <a id="license"></a>
 ## Lesen
 
-NZXT-ESC dikeluarkan di bawah **Lesen Penggunaan Peribadi**.
+NZXT-ESC dikeluarkan di bawah lesen **Creative Commons Atribusi-BukanKomersial 4.0 Antarabangsa (CC BY-NC 4.0)**.
 
-**Dibenarkan:** penggunaan peribadi, pengubahsuaian peribadi, dan pengedaran semula dengan kredit yang jelas kepada projek asal.
+**Dibenarkan:** menggunakan, berkongsi dan mengadaptasi NZXT-ESC untuk tujuan bukan komersial, dengan kredit yang jelas kepada projek asal dan pautan ke lesen.
 
-**Penggunaan komersial:** menjual, membundel, menyewakan, mengintegrasikan ke dalam produk berbayar, atau penggunaan lain yang diwangkan memerlukan kebenaran bertulis terlebih dahulu daripada pemilik projek.
-Lihat [LICENSE untuk terma lengkap](../LICENSE).
+**Penggunaan komersial:** menjual, membundel, menyewakan, menyepadukan ke dalam produk berbayar atau sebarang penggunaan lain untuk menjana pendapatan tidak dilindungi oleh lesen dan memerlukan kebenaran bertulis terlebih dahulu daripada pemilik projek.
+
+**Nama dan logo:** lesen tidak meliputi nama dan logo NZXT-ESC. Versi yang diubah suai atau dikongsi tidak boleh dipersembahkan sebagai projek rasmi atau sebagai disokong oleh projek.
+
+Lihat [LICENSE](../LICENSE) dan [teks penuh lesen](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Sokongan dan komuniti
 

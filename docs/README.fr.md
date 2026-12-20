@@ -7,7 +7,7 @@ Personnalisez l’écran LCD de votre NZXT Kraken avec des mises en page par gli
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Ouvrir dans NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Ouvrir l’éditeur web](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ Le temps d’utilisation n’est comptabilisé que lorsque NZXT-ESC fonctionne a
 <a id="license"></a>
 ## Licence
 
-NZXT-ESC est distribué sous une **Licence d’utilisation personnelle**.
+NZXT-ESC est distribué sous la licence **Creative Commons Attribution - Pas d’Utilisation Commerciale 4.0 International (CC BY-NC 4.0)**.
 
-**Autorisé:** utilisation personnelle, modifications personnelles et redistribution avec une attribution claire au projet d’origine.
+**Autorisé :** utiliser, partager et adapter NZXT-ESC à des fins non commerciales, en créditant clairement le projet d’origine et en ajoutant un lien vers la licence.
 
-**Utilisation commerciale:** la vente, l’intégration dans un lot, la location, l’intégration à un produit payant ou toute autre utilisation monétisée nécessitent l’autorisation écrite préalable du propriétaire du projet.
-Consultez [LICENSE pour les conditions complètes](../LICENSE).
+**Utilisation commerciale :** la vente, l’intégration dans un pack, la location, l’intégration dans un produit payant ou toute autre utilisation monétisée n’est pas couverte par la licence et nécessite l’autorisation écrite préalable du propriétaire du projet.
+
+**Nom et logo :** la licence ne couvre pas le nom ni le logo de NZXT-ESC. Les versions modifiées ou partagées ne doivent pas être présentées comme le projet officiel ni comme approuvées par celui-ci.
+
+Consultez [LICENSE](../LICENSE) et le [texte complet de la licence](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Assistance et communauté
 

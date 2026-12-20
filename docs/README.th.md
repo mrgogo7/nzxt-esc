@@ -7,7 +7,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [เปิดใน NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [เปิดเว็บเอดิเตอร์](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ NZXT-ESC ได้รับการพัฒนาและดูแลอย�
 <a id="license"></a>
 ## สัญญาอนุญาต
 
-NZXT-ESC เผยแพร่ภายใต้ **สัญญาอนุญาตสำหรับการใช้งานส่วนบุคคล**
+NZXT-ESC เผยแพร่ภายใต้สัญญาอนุญาต **ครีเอทีฟคอมมอนส์ แสดงที่มา-ไม่ใช้เพื่อการค้า 4.0 สากล (CC BY-NC 4.0)**
 
-**อนุญาต:** การใช้งานส่วนบุคคล การแก้ไขส่วนบุคคล และการแจกจ่ายซ้ำโดยให้เครดิตโครงการต้นฉบับอย่างชัดเจน
+**อนุญาต:** ใช้ แบ่งปัน และดัดแปลง NZXT-ESC เพื่อวัตถุประสงค์ที่ไม่ใช่การค้า โดยระบุที่มาของโปรเจกต์ต้นฉบับอย่างชัดเจนและใส่ลิงก์ไปยังสัญญาอนุญาต
 
-**การใช้งานเชิงพาณิชย์:** การขาย การรวมเป็นแพ็กเกจ การให้เช่า การนำไปใช้ในผลิตภัณฑ์ที่มีค่าใช้จ่าย หรือการสร้างรายได้ในรูปแบบอื่น ต้องได้รับอนุญาตเป็นลายลักษณ์อักษรล่วงหน้าจากเจ้าของโครงการ
-ดูเงื่อนไขทั้งหมดได้ที่ [LICENSE](../LICENSE)
+**การใช้งานเชิงพาณิชย์:** การขาย การรวมเป็นแพ็กเกจ การให้เช่า การรวมเข้ากับผลิตภัณฑ์แบบชำระเงิน หรือการใช้งานอื่นใดเพื่อหารายได้ ไม่อยู่ในขอบเขตของสัญญาอนุญาต และต้องได้รับอนุญาตเป็นลายลักษณ์อักษรจากเจ้าของโปรเจกต์ก่อน
+
+**ชื่อและโลโก้:** สัญญาอนุญาตไม่ครอบคลุมชื่อและโลโก้ของ NZXT-ESC เวอร์ชันที่ดัดแปลงหรือแบ่งปันต้องไม่ถูกนำเสนอว่าเป็นโปรเจกต์อย่างเป็นทางการหรือได้รับการรับรองจากโปรเจกต์
+
+ดู [LICENSE](../LICENSE) และ [ข้อความเต็มของสัญญาอนุญาต](https://creativecommons.org/licenses/by-nc/4.0/legalcode)
 
 ## การสนับสนุนและชุมชน
 

@@ -7,7 +7,7 @@ Sürükle-bırak düzenler, CPU/GPU sıcaklıkları ve sistem verileri, sensör 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [NZXT CAM’de Aç](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Canlı Önizlemeyi Aç](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ Kullanım süresi yalnızca NZXT-ESC, Kraken ekranında etkin biçimde çalış�
 <a id="license"></a>
 ## Lisans
 
-NZXT-ESC, **Kişisel Kullanım Lisansı** ile yayımlanmaktadır.
+NZXT-ESC, **Creative Commons Atıf-GayriTicari 4.0 Uluslararası (CC BY-NC 4.0)** lisansı ile yayımlanmaktadır.
 
-**İzin verilenler:** kişisel kullanım, kişisel değişiklikler ve özgün projeye açıkça atıf verilerek yeniden dağıtım.
+**İzin verilenler:** özgün projeye açıkça atıf verilmesi ve lisansa bağlantı eklenmesi koşuluyla, NZXT-ESC’yi ticari olmayan amaçlarla kullanmak, paylaşmak ve uyarlamak.
 
-**Ticari kullanım:** satış, paketleme, kiralama, ücretli bir ürüne entegre etme veya diğer gelir getirici kullanımlar için proje sahibinden önceden yazılı izin alınması gerekir.
-Tüm koşullar için [LICENSE dosyasına bakın](../LICENSE).
+**Ticari kullanım:** satış, paketleme, kiralama, ücretli bir ürüne entegre etme veya diğer gelir getirici kullanımlar lisans kapsamında değildir ve proje sahibinden önceden yazılı izin alınmasını gerektirir.
+
+**Ad ve logo:** lisans, NZXT-ESC adını ve logosunu kapsamaz. Değiştirilmiş veya paylaşılan sürümler resmi proje ya da proje tarafından onaylanmış gibi sunulamaz.
+
+[LICENSE](../LICENSE) dosyasına ve [lisansın tam metnine](https://creativecommons.org/licenses/by-nc/4.0/legalcode) bakın.
 
 ## Destek ve topluluk
 

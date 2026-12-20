@@ -7,7 +7,7 @@ Szabd testre NZXT Kraken LCD-kijelződet fogd és vidd elrendezésekkel, CPU/GPU
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Megnyitás az NZXT CAM-ban](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Élő előnézet megnyitása](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ A használati idő csak akkor számít, amikor az NZXT-ESC ténylegesen fut a Kr
 <a id="license"></a>
 ## Licenc
 
-Az NZXT-ESC **személyes használatra szóló licenc** alatt jelenik meg.
+Az NZXT-ESC a **Creative Commons Nevezd meg!-Ne add el! 4.0 Nemzetközi (CC BY-NC 4.0)** licenc alatt jelenik meg.
 
-**Engedélyezett:** személyes használat, személyes módosítások, valamint terjesztés az eredeti projekt egyértelmű feltüntetésével.
+**Engedélyezett:** az NZXT-ESC használata, megosztása és átdolgozása nem kereskedelmi célra, az eredeti projekt egyértelmű feltüntetésével és a licencre mutató hivatkozással.
 
-**Kereskedelmi felhasználás:** értékesítés, csomagolás, bérbeadás, fizetős termékbe való integrálás vagy egyéb, pénzügyi haszonnal járó felhasználás a projekt tulajdonosának előzetes írásos engedélyét igényli.
-Lásd a [LICENCE teljes szövegét](../LICENSE).
+**Kereskedelmi felhasználás:** az értékesítésre, csomagolásra, bérbeadásra, fizetős termékbe való integrálásra vagy bármilyen más bevételszerző felhasználásra a licenc nem terjed ki, ehhez a projekt tulajdonosának előzetes írásos engedélye szükséges.
+
+**Név és logó:** a licenc nem vonatkozik az NZXT-ESC nevére és logójára. A módosított vagy megosztott változatok nem tüntethetők fel hivatalos projektként vagy a projekt által jóváhagyottként.
+
+Lásd a [LICENSE](../LICENSE) fájlt és a [licenc teljes szövegét](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Támogatás és közösség
 

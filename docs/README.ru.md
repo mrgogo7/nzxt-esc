@@ -7,7 +7,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Открыть в NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Открыть веб-редактор](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ NZXT-ESC разрабатывается и поддерживается неза
 <a id="license"></a>
 ## Лицензия
 
-NZXT-ESC распространяется по **лицензии для личного использования**.
+NZXT-ESC распространяется по лицензии **Creative Commons «Атрибуция-Некоммерческое использование» 4.0 Международная (CC BY-NC 4.0)**.
 
-**Разрешено:** личное использование, личные модификации и повторное распространение с явным указанием оригинального проекта.
+**Разрешено:** использовать, распространять и изменять NZXT-ESC в некоммерческих целях с явным указанием исходного проекта и ссылкой на лицензию.
 
-**Коммерческое использование:** продажа, включение в наборы, аренда, интеграция в платный продукт или иное монетизированное использование требуют предварительного письменного разрешения владельца проекта.
-Полные условия см. в [LICENSE](../LICENSE).
+**Коммерческое использование:** продажа, включение в наборы, сдача в аренду, интеграция в платный продукт или любое другое использование с целью заработка не покрывается лицензией и требует предварительного письменного разрешения владельца проекта.
+
+**Название и логотип:** лицензия не распространяется на название и логотип NZXT-ESC. Изменённые или распространяемые версии нельзя выдавать за официальный проект или за одобренные им.
+
+См. [LICENSE](../LICENSE) и [полный текст лицензии](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Поддержка и сообщество
 

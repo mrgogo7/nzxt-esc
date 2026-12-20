@@ -7,7 +7,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [NZXT CAM में खोलें](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [वेब एडिटर खोलें](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ Supporter Access Code प्रोजेक्ट के समर्थको�
 <a id="license"></a>
 ## लाइसेंस
 
-NZXT-ESC को **व्यक्तिगत उपयोग लाइसेंस** के अंतर्गत जारी किया गया है।
+NZXT-ESC को **क्रिएटिव कॉमन्स एट्रिब्यूशन-नॉनकमर्शियल 4.0 इंटरनेशनल (CC BY-NC 4.0)** लाइसेंस के अंतर्गत जारी किया गया है।
 
-**अनुमत:** व्यक्तिगत उपयोग, व्यक्तिगत संशोधन और मूल परियोजना को स्पष्ट श्रेय देते हुए पुनर्वितरण।
+**अनुमत:** मूल परियोजना को स्पष्ट श्रेय देते हुए और लाइसेंस का लिंक जोड़ते हुए, गैर-व्यावसायिक उद्देश्यों के लिए NZXT-ESC का उपयोग करना, साझा करना और उसमें बदलाव करना।
 
-**व्यावसायिक उपयोग:** बेचना, बंडल करना, किराए पर देना, किसी सशुल्क उत्पाद में एकीकृत करना या अन्य आय उत्पन्न करने वाला उपयोग परियोजना स्वामी की पूर्व लिखित अनुमति के बिना अनुमत नहीं है।
-पूरी शर्तों के लिए [LICENSE देखें](../LICENSE)।
+**व्यावसायिक उपयोग:** बेचना, बंडल करना, किराए पर देना, किसी सशुल्क उत्पाद में शामिल करना या कोई अन्य कमाई वाला उपयोग लाइसेंस में शामिल नहीं है और इसके लिए परियोजना स्वामी की पूर्व लिखित अनुमति आवश्यक है।
+
+**नाम और लोगो:** लाइसेंस NZXT-ESC के नाम और लोगो पर लागू नहीं होता। बदले गए या साझा किए गए संस्करणों को आधिकारिक परियोजना या उसके द्वारा समर्थित के रूप में प्रस्तुत नहीं किया जा सकता।
+
+[LICENSE](../LICENSE) और [लाइसेंस का पूरा पाठ](https://creativecommons.org/licenses/by-nc/4.0/legalcode) देखें।
 
 ## सहायता और समुदाय
 

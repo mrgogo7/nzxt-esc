@@ -7,7 +7,7 @@ Anpassa din NZXT Kraken-LCD med dra-och-släpp-layouter, CPU-/GPU-temperaturer o
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Öppna i NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Öppna webbredigeraren](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ Använd tid räknas endast medan NZXT-ESC aktivt körs på Kraken-skärmen.
 <a id="license"></a>
 ## Licens
 
-NZXT-ESC publiceras under en **licens för personligt bruk**.
+NZXT-ESC publiceras under licensen **Creative Commons Erkännande-IckeKommersiell 4.0 Internationell (CC BY-NC 4.0)**.
 
-**Tillåtet:** personligt bruk, personliga ändringar och vidaredistribution med tydlig hänvisning till originalprojektet.
+**Tillåtet:** att använda, dela och bearbeta NZXT-ESC i icke-kommersiellt syfte, med tydligt erkännande av originalprojektet och en länk till licensen.
 
-**Kommersiell användning:** försäljning, paketering, uthyrning, integrering i en betald produkt eller annan intäktsgenererande användning kräver skriftligt förhandsgodkännande från projektägaren.
-Se [LICENSE för fullständiga villkor](../LICENSE).
+**Kommersiell användning:** försäljning, paketering, uthyrning, integrering i en betald produkt eller annan intäktsgivande användning omfattas inte av licensen och kräver skriftligt förhandstillstånd från projektets ägare.
+
+**Namn och logotyp:** licensen omfattar inte namnet och logotypen NZXT-ESC. Ändrade eller delade versioner får inte presenteras som det officiella projektet eller som godkända av det.
+
+Se [LICENSE](../LICENSE) och den [fullständiga licenstexten](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Support och gemenskap
 

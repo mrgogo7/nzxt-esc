@@ -7,7 +7,7 @@ Přizpůsobte LCD displej svého NZXT Kraken pomocí rozvržení přetažením, 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Otevřít v NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Otevřít webový editor](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ Doba používání se počítá pouze tehdy, když je NZXT-ESC aktivně spuště
 <a id="license"></a>
 ## Licence
 
-NZXT-ESC je vydán pod **licencí pro osobní použití**.
+NZXT-ESC je vydán pod licencí **Creative Commons Uveďte původ-Neužívejte komerčně 4.0 Mezinárodní (CC BY-NC 4.0)**.
 
-**Povoleno:** osobní použití, osobní úpravy a další šíření s jasným uvedením původního projektu.
+**Povoleno:** používat, sdílet a upravovat NZXT-ESC pro nekomerční účely, s jasným uvedením původního projektu a odkazem na licenci.
 
-**Komerční použití:** prodej, balíčkování, pronájem, integrace do placeného produktu nebo jiné zpeněžené použití vyžaduje předchozí písemné povolení vlastníka projektu.
-Úplné podmínky najdete v [LICENSE](../LICENSE).
+**Komerční použití:** prodej, balíčkování, pronájem, integrace do placeného produktu nebo jakékoli jiné zpeněžení licence nepokrývá a vyžaduje předchozí písemný souhlas vlastníka projektu.
+
+**Název a logo:** licence se nevztahuje na název a logo NZXT-ESC. Upravené nebo sdílené verze nesmí být prezentovány jako oficiální projekt ani jako jím schválené.
+
+Viz [LICENSE](../LICENSE) a [úplné znění licence](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Podpora a komunita
 

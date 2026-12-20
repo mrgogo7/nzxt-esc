@@ -7,7 +7,7 @@ Tùy biến màn hình LCD của NZXT Kraken với bố cục kéo thả, nhiệ
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
 [![Languages](https://img.shields.io/badge/languages-25-22c55e?style=flat-square)](#languages)
-[![License](https://img.shields.io/badge/license-personal%20use-lightgrey?style=flat-square)](#license)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)](#license)
 
 [Mở trong NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Mở Bản Xem Trước Trực Tiếp](https://nzxt-esc.com/)
@@ -373,12 +373,15 @@ Thời gian sử dụng chỉ được tính khi NZXT-ESC đang chạy trực ti
 <a id="license"></a>
 ## Giấy Phép
 
-NZXT-ESC được phát hành theo **Giấy Phép Sử Dụng Cá Nhân**.
+NZXT-ESC được phát hành theo giấy phép **Creative Commons Ghi công-Phi thương mại 4.0 Quốc tế (CC BY-NC 4.0)**.
 
-**Được phép:** sử dụng cá nhân, tùy chỉnh cá nhân và phân phối lại kèm ghi công rõ ràng cho dự án gốc.
+**Được phép:** sử dụng, chia sẻ và chỉnh sửa NZXT-ESC cho mục đích phi thương mại, kèm ghi công rõ ràng cho dự án gốc và liên kết đến giấy phép.
 
-**Sử dụng thương mại:** bán, đóng gói kèm sản phẩm khác, cho thuê, tích hợp vào một sản phẩm trả phí hoặc bất kỳ hình thức sử dụng kiếm lợi nhuận nào khác đều cần có sự cho phép bằng văn bản trước từ chủ sở hữu dự án.
-Xem [toàn bộ điều khoản trong LICENSE](../LICENSE).
+**Sử dụng thương mại:** bán, đóng gói kèm sản phẩm khác, cho thuê, tích hợp vào sản phẩm trả phí hoặc bất kỳ hình thức kiếm tiền nào khác không nằm trong phạm vi giấy phép và cần có sự cho phép trước bằng văn bản của chủ sở hữu dự án.
+
+**Tên và logo:** giấy phép không áp dụng cho tên và logo NZXT-ESC. Các phiên bản đã chỉnh sửa hoặc được chia sẻ không được trình bày như dự án chính thức hoặc như được dự án chứng thực.
+
+Xem [LICENSE](../LICENSE) và [toàn văn giấy phép](https://creativecommons.org/licenses/by-nc/4.0/legalcode).
 
 ## Hỗ trợ và cộng đồng
 
