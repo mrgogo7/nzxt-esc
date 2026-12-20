@@ -2,7 +2,7 @@
 
 ### Enhanced Screen Customization Layout Editor for NZXT Kraken
 
-Customize your NZXT Kraken LCD with drag-and-drop layouts, CPU/GPU temperatures and system stats, images, GIFs, videos, clock faces, date displays, graphs, Now Playing, album art, and audio visualizers through NZXT CAM Web Integration.
+Customize your NZXT Kraken LCD with drag-and-drop layouts, CPU/GPU temperatures and system stats, sensor graphics, live weather, images, GIFs, videos, clock faces, dates, countdowns, Now Playing, cover art, and audio visualizers through NZXT CAM Web Integration.
 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
@@ -36,7 +36,7 @@ If NZXT-ESC improved your setup, you can support its continued development:
 
 ## NZXT Kraken LCD customization without fixed layouts
 
-NZXT-ESC turns the NZXT Kraken display into a free-form canvas. Build a custom LCD screen by placing each sensor, graphic, clock, image, or media element exactly where you want it. Resize, rotate, reorder, rename, lock, and style elements while watching the result update live through NZXT CAM.
+NZXT-ESC turns the NZXT Kraken display into a free-form canvas. Build a custom LCD screen by placing each sensor, graphic, clock, weather, image, or media element exactly where you want it. Resize, rotate, reorder, rename, lock, and style elements right on the preview while watching the result update live through NZXT CAM.
 
 The core editor requires **no account** and **no separate end-user installation**. Presets and local media stay in browser storage. Optional music overlays use the local [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSocket) Windows companion app.
 
@@ -109,57 +109,90 @@ NZXT-ESC automatically adapts the layout to the Kraken LCD resolution, size, and
 
 | Capability | What it gives you |
 |---|---|
-| **Free-form layout editor** | Drag, resize, rotate, layer, lock, rename, and precisely position every element. |
+| **Free-form layout editor** | Drag, resize, rotate, layer, lock, rename, and precisely position every element right on a large live preview. |
+| **Quick editing on the preview** | Double-click any element to change its look in place, or use the toolbar that appears next to the selected element. |
 | **Live NZXT CAM sensor data** | Build custom CPU, GPU, RAM, liquid-temperature, power, frequency, and fan-speed displays. |
-| **Advanced graphics** | Combine radial, linear, circular, and historical sensor graphics in one layout. |
-| **Animated backgrounds** | Use colors, gradients, local images, GIFs, MP4 video, direct media URLs, YouTube, and Pinterest sources. |
-| **Now Playing integration** | Display album artwork, track information, and sound-reactive visuals from a local Windows client. |
-| **Explore and Library** | Import community presets, edit every part, organize favorites, and maintain your own local preset collection. |
+| **Sensor graphics in many styles** | Combine radial, bar, circle, triangle, and history-chart graphics in one layout. |
+| **Colors that follow your sensors** | Let text, sensor values, icons, and graphics change color as temperatures and loads rise. |
+| **Live weather** | Show current conditions, temperature, and a multi-day forecast for your city. |
+| **Clocks, dates, and timers** | Digital and analog clocks, custom date formats, countdowns, and count-ups. |
+| **Animated backgrounds** | Use colors, gradients, local images, GIFs, MP4 video, GIPHY, direct media URLs, YouTube, and Pinterest sources. |
+| **Now Playing integration** | Display cover art, track information, track progress, and sound-reactive visuals from a local Windows client. |
+| **Explore and Library** | Browse community presets, like your favorites, edit every part, and keep your own preset collection. |
+| **Share with the community** | Send your own layout for review and see it published in Explore and the Preset Gallery. |
 | **Local-first storage** | Presets use LocalStorage; local media uses IndexedDB and remains on your device. |
 | **Multilingual editor** | Use the interface in 25 supported languages. |
 
 ### Overlay elements
 
-The current editor groups overlay elements into four clear categories:
+The Add overlay menu groups elements into four clear categories:
 
 | Content | Data | Time | Audio |
 |---|---|---|---|
-| Text | Sensor | Digital Clock | Album Cover |
-| Shape | Radial Graphic | Analog Clock | Now Playing Text |
-| Icon | Linear Graphic | Date | Audio Visualizer |
-| Sticker | Circle Graphic |  |  |
-| Image | Sensor Chart |  |  |
+| Text | Sensor | Digital Clock | Cover Art |
+| Shape | Weather | Analog Clock | Now Playing Text |
+| Icon | Radial Graphic | Date | Progress Graphic |
+| Sticker | Bar Graphic | Countdown | Visualizer Bars |
+| Image & GIFs | Circle Graphic | Count Up | Visualizer Wave |
+|  | Sensor Chart |  | Visualizer Circle |
+|  | Triangle Graphic |  |  |
 
-Each element uses the same visual workflow wherever possible: select it in the preview or layer list, then adjust its position, size, rotation, order, style, and type-specific settings.
+- **Text** titles, labels, and captions with Google Fonts, gradient fills, outlines, and shadows.
+- **Shape** panels, dividers, and frames with fills, gradients, borders, and soft lighting.
+- **Icon** a large searchable icon library for symbols and marks.
+- **Sticker** search and place animated stickers from GIPHY.
+- **Image & GIFs** use a picture as the full-screen background or as a free-floating foreground image.
+- **Sensor** any live hardware value with full control over units and formatting.
+- **Weather** temperature, conditions, feels like, high and low, humidity, wind, chance of rain, UV index, pressure, sunrise and sunset, for now, today, tomorrow, or the coming days.
+- **Radial, Bar, Circle, and Triangle Graphics** live sensor gauges in many styles, with gradients, borders, shadows, and adjustable pieces.
+- **Sensor Chart** a live sensor history graph.
+- **Countdown and Count Up** time left until a date (or its next repeat) and time passed since a start date.
+- **Cover Art** the cover of the playing track in five styles, with effects and a ring.
+- **Progress Graphic** playing track progress in many styles.
+- **Visualizer Bars, Wave, and Circle** real-time audio spectrum visuals.
+
+Each element uses the same visual workflow wherever possible: select it on the preview or in the layer list, then adjust its position, size, rotation, order, style, and type-specific settings. A dedicated Layers panel keeps every element and the background easy to find, show, hide, and reorder.
+
+### Colors that follow your sensors
+
+Text, Sensor, Icon, and graphic elements can take their color from a live sensor value. Pick a ready-made scale such as Classic, Ice and fire, White to red, or Neon, or build your own: add color stops, drag them into place, and choose smooth or stepped transitions. A CPU readout can stay cool blue at idle and turn red under load, without any extra setup.
 
 ### Hardware monitoring
 
 Create live layouts using available NZXT CAM monitoring data, including:
 
-`CPU temperature` · `CPU load` · `CPU frequency` · `CPU power` · `CPU fan speed` · `GPU temperature` · `GPU load` · `GPU frequency` · `GPU power` · `GPU fan speed` · `RAM usage` · `liquid temperature`
+`CPU temperature` · `CPU load` · `CPU frequency` · `CPU power` · `CPU fan speed` · `GPU temperature` · `GPU load` · `GPU frequency` · `GPU power` · `GPU fan speed` · `CPU + GPU power` · `RAM usage` · `liquid temperature` · `CPU and GPU names`
 
-Multi-GPU systems can automatically select the active GPU or use a specific GPU. The browser editor also provides mock values when the NZXT CAM API is unavailable, so layouts can still be designed and previewed.
+Multi-GPU systems can automatically select the active GPU or use a specific GPU. The browser editor also provides demo values when the NZXT CAM API is unavailable, so layouts can still be designed and previewed.
 
 ### Backgrounds and media
 
 Use a solid color or gradient as the base, then add media from:
 
 - Local PNG, JPG, GIF, WebP, or MP4 files
+- GIPHY animated GIFs
 - Direct image and video URLs
 - YouTube videos
 - Pinterest media links
+- Ready-made designs from Explore
 
 Background media can be positioned, scaled, fitted, and combined with any overlay layout. Local files are stored in IndexedDB and are not uploaded by NZXT-ESC.
 
 ### Presets, Explore, and Library
 
-- Save and organize up to **20 custom presets** in the local Library.
+- Save and organize up to **20 custom presets** in the Library.
 - Build each preset with up to **40 overlay elements**.
 - Import and export editable preset files for backup or sharing.
-- Browse community-made layouts through **Explore**.
-- Add an Explore preset to the Library, customize it, and make it your own.
+- Browse community-made layouts through **Explore**, with Trending and Popular picks.
+- Like the designs you enjoy and open a detailed view before adding them.
+- Add an Explore preset, customize every part of it, and make it your own.
+- **Share with the Community:** send your own preset for review and follow its status from your submissions list.
 - Discover downloadable designs in the [NZXT Kraken LCD Preset Gallery](https://nzxt-esc.com/gallery/).
 - Keep editing and Kraken rendering synchronized across the two NZXT CAM views.
+
+### Built-in guidance
+
+Short "How to use" tips and tutorials sit right inside the editor, tied to the element you have selected, so you can learn each tool while you build.
 
 ### NZXT Kraken LCD Preset Gallery
 
@@ -171,9 +204,10 @@ The optional [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSoc
 
 Use it to add:
 
-- **Album Cover** current artwork with sizing, border, and corner controls
+- **Cover Art** the current track's artwork in five styles, with effects and a ring
 - **Now Playing Text** title, artist, or album with long-text scrolling
-- **Audio Visualizer** customizable real-time spectrum and waveform visuals
+- **Progress Graphic** the playing track's progress in many styles
+- **Visualizer Bars, Wave, and Circle** customizable real-time spectrum and waveform visuals
 
 It is not limited to Spotify. The companion app reads supported Windows media sessions and system audio output from browsers, media players, and other apps.
 
@@ -300,6 +334,20 @@ No. NowPlaying.WebSocket uses supported Windows media sessions and system audio,
 <summary><strong>Can community presets be edited?</strong></summary>
 
 Yes. Presets imported from Explore are fully editable after they are added to the Library.
+
+</details>
+
+<details>
+<summary><strong>Can I share my own layout?</strong></summary>
+
+Yes. Use **Share with the Community** in the editor to send your preset for review. Approved designs appear in Explore and the [Preset Gallery](https://nzxt-esc.com/gallery/).
+
+</details>
+
+<details>
+<summary><strong>How does the Weather element get its data?</strong></summary>
+
+Add a Weather element and enter your city once. NZXT-ESC then shows live conditions and the forecast for that city on your Kraken display.
 
 </details>
 
