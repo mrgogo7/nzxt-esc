@@ -2,7 +2,7 @@
 
 ### Fejlett képernyő-testreszabási elrendezés-szerkesztő az NZXT Kraken AIO-hoz
 
-Hozz létre teljesen szerkeszthető NZXT Kraken LCD elrendezéseket húzd-és-ejtsd érzékelő-overlay-ekkel, egyéni betűtípusokkal, képekkel, GIF-ekkel, APNG-vel, MP4, WebM videóval, órákkal, grafikonokkal, Now Playing adatokkal és hangra reagáló vizuális effektekkel, amelyeket az **NZXT CAM Web Integration** jelenít meg élőben.
+Szabd testre NZXT Kraken LCD-kijelződet fogd és vidd elrendezésekkel, CPU/GPU-hőmérsékletekkel és rendszeradatokkal, szenzorgrafikákkal, élő időjárással, képekkel, GIF-ekkel, videókkal, órákkal, dátumokkal, visszaszámlálással, Now Playing adatokkal, borítóképekkel és hangvizualizálókkal az **NZXT CAM Web Integration** segítségével.
 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
@@ -29,7 +29,7 @@ Ha az NZXT-ESC javított a beállításodon, támogathatod a további fejleszté
 
 ## NZXT Kraken LCD testreszabás rögzített elrendezések nélkül
 
-Az NZXT-ESC szabadformájú vászonná alakítja az NZXT Kraken kijelzőt. Építs egyéni LCD képernyőt úgy, hogy minden érzékelőt, grafikát, órát, képet vagy médiaelemet pontosan oda helyezel, ahová szeretnéd. Módosítsd a méretet, forgasd, rendezd át, nevezd át, zárold és formázd az elemeket, miközben az eredmény élőben frissül az NZXT CAM-on keresztül.
+Az NZXT-ESC szabadon alakítható vászonná teszi az NZXT Kraken kijelzőjét. Helyezz el minden szenzort, grafikát, órát, időjárást, képet vagy médiaelemet pontosan oda, ahová szeretnéd. Méretezd, forgasd, rendezd, nevezd át, zárold és formázd az elemeket közvetlenül az előnézetben, miközben az eredményt élőben látod az NZXT CAM-ben.
 
 Az alapszerkesztő nem igényel **fiókot**, és nem igényel **külön végfelhasználói telepítést** sem. A presetek és a helyi médiafájlok a böngésző tárhelyén maradnak. Az opcionális zenei overlay-ek a helyi [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSocket) Windows kísérőalkalmazást használják.
 
@@ -141,33 +141,58 @@ Az NZXT-ESC automatikusan alkalmazkodik a Kraken LCD felbontásához, méretéhe
 | Képesség | Mit ad neked |
 |---|---|
 | **Szabadformájú elrendezés-szerkesztő** | Húzd, méretezd, forgasd, rétegezd, zárold, nevezd át és pozicionáld pontosan minden elemet. |
+| **Gyors szerkesztés az előnézetben** | Kattints duplán egy elemre, hogy helyben módosítsd a megjelenését, vagy használd a kijelölt elem mellett megjelenő eszköztárat. |
 | **Élő NZXT CAM érzékelőadatok** | Építs egyéni CPU-, GPU-, RAM-, folyadékhőmérséklet-, teljesítmény-, frekvencia- és ventilátorsebesség-kijelzőket. |
-| **Fejlett grafikák** | Kombinálj radiális, lineáris, kör alakú és korábbi adatokat mutató érzékelő-grafikákat egyetlen elrendezésben. |
-| **Animált hátterek** | Használj színeket, színátmeneteket, helyi képeket, GIF-eket, MP4 videót, közvetlen médiafájl URL-eket, valamint YouTube- és Pinterest-forrásokat. |
-| **Now Playing integráció** | Jelenítsd meg az albumborítót, a szám adatait és a hangra reagáló vizuális effekteket egy helyi Windows kliensből. |
-| **Explore és Library** | Importálj közösségi preseteket, szerkessz minden részletet, rendezd a kedvenceket, és tartsd karban a saját helyi preset-gyűjteményedet. |
+| **Szenzorgrafikák sokféle stílusban** | Kombinálj radiális, sáv-, kör-, háromszög- és előzménygrafikákat egy elrendezésben. |
+| **A szenzorokat követő színek** | A szövegek, értékek, ikonok és grafikák színe változik, ahogy nő a hőmérséklet és a terhelés. |
+| **Élő időjárás** | Mutasd meg a városod aktuális időjárását, hőmérsékletét és többnapos előrejelzését. |
+| **Órák, dátumok és időzítők** | Digitális és analóg órák, egyéni dátumformátumok, visszaszámlálás és felszámlálás. |
+| **Animált hátterek** | Használj színeket, színátmeneteket, helyi képeket, GIF-eket, MP4 videót, GIPHY-t, közvetlen média URL-eket, YouTube-ot és Pinterestet. |
+| **Now Playing integráció** | Jeleníts meg borítóképet, számadatokat, lejátszási előrehaladást és hangra reagáló látványelemeket egy helyi Windows-kliensből. |
+| **Explore és Library** | Böngéssz a közösségi presetek között, kedveld a kedvenceidet, szerkessz minden részt, és építsd a saját gyűjteményed. |
+| **Megosztás a közösséggel** | Küldd be saját elrendezésed ellenőrzésre, és lásd megjelenni az Explore-ban és a Preset galériában. |
 | **Elsősorban helyi tárolás** | A presetek LocalStorage-t használnak; a helyi médiafájlok IndexedDB-ben tárolódnak, és az eszközödön maradnak. |
 | **Többnyelvű szerkesztő** | Használd a felületet 25 támogatott nyelven. |
 
 ### Overlay-elemek
 
-A jelenlegi szerkesztő négy jól elkülönülő kategóriába csoportosítja az overlay-elemeket:
+Az Overlay hozzáadása menü négy áttekinthető kategóriába rendezi az elemeket:
 
 | Tartalom | Adat | Idő | Hang |
 |---|---|---|---|
-| Szöveg | Érzékelő | Digitális óra | Albumborító |
-| Alakzat | Radiális grafika | Analóg óra | Now Playing szöveg |
-| Ikon | Lineáris grafika | Dátum | Hangvizualizáló |
-| Matrica | Kör alakú grafika |  |  |
-| Kép | Érzékelő-grafikon |  |  |
+| Szöveg | Szenzor | Óra | Borítókép |
+| Alakzat | Időjárás | Analóg óra | Most szóló szöveg |
+| Ikon | Radiális grafika | Dátum | Előrehaladás grafika |
+| Matrica | Sávgrafika | Visszaszámlálás | Vizualizáló sávok |
+| Képek és GIF-ek | Kör grafika | Felszámlálás | Vizualizáló hullám |
+|  | Szenzor diagram |  | Vizualizáló kör |
+|  | Háromszög grafika |  |  |
 
-Minden elem, ahol csak lehetséges, ugyanazt a vizuális munkafolyamatot használja: válaszd ki az előnézetben vagy a rétegek listájában, majd állítsd be a pozícióját, méretét, forgatását, sorrendjét, stílusát és típusspecifikus beállításait.
+- **Szöveg** címek, feliratok és képaláírások Google Fonts betűkkel, színátmenetes kitöltéssel, körvonallal és árnyékkal.
+- **Alakzat** panelek, elválasztók és keretek kitöltéssel, színátmenettel, szegéllyel és lágy fénnyel.
+- **Ikon** nagy, kereshető ikonkönyvtár.
+- **Matrica** animált matricák keresése és elhelyezése a GIPHY-ről.
+- **Képek és GIF-ek** egy kép teljes képernyős háttérként vagy szabadon elhelyezhető előtérképként.
+- **Szenzor** bármilyen élő hardveres érték, az egységek és a formátum teljes szabályozásával.
+- **Időjárás** hőmérséklet, időjárási helyzet, hőérzet, maximum és minimum, páratartalom, szél, csapadék esélye, UV-index, légnyomás, napkelte és napnyugta, most, ma, holnap vagy a következő napokra.
+- **Radiális, sáv-, kör- és háromszög grafika** élő szenzormérők sokféle stílusban, színátmenettel, szegéllyel, árnyékkal és állítható szegmensekkel.
+- **Szenzor diagram** egy szenzor élő előzménydiagramja.
+- **Visszaszámlálás és Felszámlálás** a hátralévő idő egy dátumig (vagy annak következő ismétléséig) és az eltelt idő egy kezdő dátum óta.
+- **Borítókép** a lejátszott szám borítója öt stílusban, effektekkel és gyűrűvel.
+- **Előrehaladás grafika** a lejátszott szám előrehaladása sokféle stílusban.
+- **Vizualizáló sávok, hullám és kör** valós idejű hangspektrum.
+
+Minden elem, ahol csak lehetséges, ugyanazt a vizuális munkafolyamatot használja: válaszd ki az előnézetben vagy a rétegek listájában, majd állítsd be a pozícióját, méretét, forgatását, sorrendjét, stílusát és típusspecifikus beállításait. Egy külön Rétegek panel segít megtalálni, megjeleníteni, elrejteni és átrendezni minden elemet és a hátteret.
+
+### A szenzorokat követő színek
+
+A Szöveg, Szenzor, Ikon és grafika elemek színe egy élő szenzorértékből is jöhet. Válassz kész skálát, például Klasszikus, Jég és tűz, Fehérből pirosba vagy Neon, vagy készíts sajátot: adj hozzá színpontokat, húzd őket a helyükre, és válassz lágy vagy lépcsőzetes átmenetet. Így egy CPU-érték üresjáratban jégkék maradhat, terhelés alatt pedig pirosra válthat, külön beállítás nélkül.
 
 ### Hardvermonitorozás
 
 Hozz létre élő elrendezéseket az elérhető NZXT CAM monitorozási adatok felhasználásával, ideértve:
 
-`CPU-hőmérséklet` · `CPU-terhelés` · `CPU-frekvencia` · `CPU-teljesítmény` · `CPU-ventilátor sebessége` · `GPU-hőmérséklet` · `GPU-terhelés` · `GPU-frekvencia` · `GPU-teljesítmény` · `GPU-ventilátor sebessége` · `RAM-használat` · `folyadékhőmérséklet`
+`CPU-hőmérséklet` · `CPU-terhelés` · `CPU-frekvencia` · `CPU-teljesítmény` · `CPU-ventilátor sebessége` · `GPU-hőmérséklet` · `GPU-terhelés` · `GPU-frekvencia` · `GPU-teljesítmény` · `GPU-ventilátor sebessége` · `RAM-használat` · `folyadékhőmérséklet` · `CPU + GPU teljesítmény` · `CPU- és GPU-nevek`
 
 A több GPU-val rendelkező rendszerek automatikusan kiválaszthatják az aktív GPU-t, vagy használhatnak egy adott GPU-t. A böngészős szerkesztő emulált értékeket is biztosít, ha az NZXT CAM API nem érhető el, így az elrendezések akkor is tervezhetők és előnézetben megtekinthetők.
 
@@ -176,9 +201,11 @@ A több GPU-val rendelkező rendszerek automatikusan kiválaszthatják az aktív
 Használj egy homogén színt vagy színátmenetet alapként, majd adj hozzá médiát a következő forrásokból:
 
 - Helyi PNG, JPG, GIF, WebP vagy MP4 fájlok
+- Animált GIF-ek a GIPHY-ről
 - Közvetlen kép- és videó URL-ek
 - YouTube videók
 - Pinterest médialinkek
+- Kész dizájnok az Explore-ból
 
 A háttérmédia pozicionálható, méretezhető, illeszthető, és bármilyen overlay-elrendezéssel kombinálható. A helyi fájlok IndexedDB-ben tárolódnak, és az NZXT-ESC nem tölti fel őket sehova.
 
@@ -187,9 +214,16 @@ A háttérmédia pozicionálható, méretezhető, illeszthető, és bármilyen o
 - Mentsd és rendezd akár **20 egyéni presetet** a helyi Library-ban.
 - Építs fel minden presetet akár **40 overlay-elemmel**.
 - Importálj és exportálj szerkeszthető preset fájlokat biztonsági mentéshez vagy megosztáshoz.
-- Böngéssz a közösség által készített elrendezések között az **Explore**-on keresztül.
-- Adj hozzá egy Explore presetet a Library-hoz, testreszabhatod, és a sajátoddá teheted.
+- Fedezd fel a közösség elrendezéseit az **Explore**-ban, Felkapott és Népszerű válogatásokkal.
+- Kedveld a tetsző dizájnokat, és hozzáadás előtt nézd meg őket részletes nézetben.
+- Adj hozzá egy Explore presetet, szabd testre minden részét, és tedd a sajátoddá.
+- **Megosztás a közösséggel:** küldd be saját presetedet ellenőrzésre, és kövesd az állapotát a beküldéseid listájában.
+- Fedezz fel letölthető dizájnokat az [NZXT Kraken LCD Preset galériában](https://nzxt-esc.com/gallery/).
 - Tartsd szinkronban a szerkesztést és a Kraken megjelenítést a két NZXT CAM nézet között.
+
+### Beépített segítség
+
+Rövid „Használat” tippek és útmutatók érhetők el közvetlenül a szerkesztőben, a kijelölt elemhez igazítva, így minden eszközt tervezés közben ismerhetsz meg.
 
 ## Now Playing és hangvizualizáló
 
@@ -197,9 +231,10 @@ Az opcionális [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebS
 
 Használd az alábbiak hozzáadásához:
 
-- **Albumborító** az aktuális borítókép méret-, szegély- és sarokbeállításokkal
-- **Now Playing szöveg** cím, előadó vagy album hosszú szöveg görgetésével
-- **Hangvizualizáló** testreszabható valós idejű spektrum- és hullámforma-vizualizáció
+- **Borítókép** az aktuális szám borítója öt stílusban, effektekkel és gyűrűvel
+- **Most szóló szöveg** cím, előadó vagy album, hosszú szövegek görgetésével
+- **Előrehaladás grafika** a lejátszott szám előrehaladása sokféle stílusban
+- **Vizualizáló sávok, hullám és kör** testreszabható, valós idejű spektrum- és hullámforma-látványelemek
 
 Nem korlátozódik a Spotify-ra. A kísérőalkalmazás a támogatott Windows médiamunkameneteket és a rendszer hangkimenetét olvassa be böngészőkből, médialejátszókból és más alkalmazásokból.
 
@@ -305,6 +340,20 @@ Nem. A NowPlaying.WebSocket a támogatott Windows médiamunkameneteket és a ren
 <summary><strong>Szerkeszthetők a közösségi presetek?</strong></summary>
 
 Igen. Az Explore-ból importált presetek teljesen szerkeszthetők, miután hozzáadtad őket a Library-hoz.
+
+</details>
+
+<details>
+<summary><strong>Megoszthatom a saját elrendezésemet?</strong></summary>
+
+Igen. A szerkesztő **Megosztás a közösséggel** funkciójával beküldheted a presetedet ellenőrzésre. A jóváhagyott dizájnok megjelennek az Explore-ban és a [Preset galériában](https://nzxt-esc.com/gallery/).
+
+</details>
+
+<details>
+<summary><strong>Honnan kapja az adatait az Időjárás elem?</strong></summary>
+
+Adj hozzá egy Időjárás elemet, és egyszer add meg a városod. Az NZXT-ESC ezután a Kraken kijelződön mutatja a város aktuális időjárását és előrejelzését.
 
 </details>
 

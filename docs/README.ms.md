@@ -2,7 +2,7 @@
 
 ### Editor Reka Letak Penyesuaian Skrin Lanjutan untuk NZXT Kraken AIO
 
-Cipta reka letak LCD NZXT Kraken yang boleh diedit sepenuhnya dengan overlay sensor seret-dan-lepas, fon kustom, imej, GIF, APNG, video MP4, WebM, jam, graf, data Now Playing, dan visual reaktif bunyi yang dipaparkan secara langsung melalui **NZXT CAM Web Integration**.
+Sesuaikan LCD NZXT Kraken anda dengan susun atur seret dan lepas, suhu CPU/GPU dan data sistem, grafik sensor, cuaca langsung, imej, GIF, video, jam, tarikh, kira detik, Now Playing, gambar kulit dan visualisasi audio melalui **NZXT CAM Web Integration**.
 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
@@ -29,7 +29,7 @@ Jika NZXT-ESC telah menambah baik persediaan anda, anda boleh menyokong pembangu
 
 ## Penyesuaian LCD NZXT Kraken tanpa reka letak tetap
 
-NZXT-ESC mengubah paparan NZXT Kraken menjadi kanvas bebas bentuk. Bina skrin LCD kustom dengan meletakkan setiap sensor, grafik, jam, imej, atau elemen media tepat di tempat yang anda mahukan. Ubah saiz, putar, susun semula, namakan semula, kunci, dan gayakan elemen sambil melihat hasilnya dikemas kini secara langsung melalui NZXT CAM.
+NZXT-ESC menjadikan paparan NZXT Kraken sebuah kanvas bebas. Letakkan setiap sensor, grafik, jam, cuaca, imej atau elemen media tepat di tempat yang anda mahu. Ubah saiz, putar, susun semula, namakan semula, kunci dan gayakan terus pada pratonton sambil melihat hasilnya secara langsung dalam NZXT CAM.
 
 Editor teras tidak memerlukan **akaun** dan tidak memerlukan **pemasangan berasingan untuk pengguna akhir**. Preset dan media tempatan kekal disimpan dalam storan pelayar. Overlay muzik pilihan menggunakan aplikasi pendamping Windows tempatan [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSocket).
 
@@ -141,33 +141,58 @@ NZXT-ESC secara automatik menyesuaikan reka letak mengikut resolusi, saiz, dan b
 | Keupayaan | Apa yang anda perolehi |
 |---|---|
 | **Editor reka letak bebas bentuk** | Seret, ubah saiz, putar, lapiskan, kunci, namakan semula, dan letakkan setiap elemen dengan tepat. |
+| **Suntingan pantas pada pratonton** | Klik dua kali pada elemen untuk menukar rupanya di tempat, atau gunakan bar alat yang muncul di sebelah elemen yang dipilih. |
 | **Data sensor NZXT CAM masa nyata** | Bina paparan CPU, GPU, RAM, suhu cecair, kuasa, frekuensi, dan kelajuan kipas kustom. |
-| **Grafik lanjutan** | Gabungkan grafik sensor jenis jejari, linear, bulatan, dan sejarah dalam satu reka letak. |
-| **Latar belakang beranimasi** | Gunakan warna, gradien, imej tempatan, GIF, video MP4, URL media terus, YouTube, dan sumber Pinterest. |
-| **Integrasi Now Playing** | Paparkan artwork album, maklumat trek, dan visual reaktif bunyi daripada klien Windows tempatan. |
-| **Explore dan Library** | Import preset komuniti, edit setiap bahagian, susun kegemaran, dan uruskan koleksi preset tempatan anda sendiri. |
+| **Grafik sensor dalam pelbagai gaya** | Gabungkan grafik radial, bar, bulatan, segi tiga dan carta sejarah dalam satu susun atur. |
+| **Warna yang mengikut sensor** | Teks, nilai sensor, ikon dan grafik bertukar warna apabila suhu dan beban meningkat. |
+| **Cuaca langsung** | Paparkan keadaan semasa, suhu dan ramalan beberapa hari untuk bandar anda. |
+| **Jam, tarikh dan pemasa** | Jam digital dan analog, format tarikh tersuai, kira detik dan kira naik. |
+| **Latar belakang animasi** | Gunakan warna, gradien, imej setempat, GIF, video MP4, GIPHY, URL media terus, YouTube dan Pinterest. |
+| **Integrasi Now Playing** | Paparkan gambar kulit, maklumat lagu, kemajuan lagu dan visual yang bertindak balas kepada bunyi daripada klien Windows setempat. |
+| **Explore dan Library** | Layari preset komuniti, sukai kegemaran anda, sunting setiap bahagian dan urus koleksi anda sendiri. |
+| **Kongsi dengan komuniti** | Hantar susun atur anda untuk semakan dan lihat ia diterbitkan dalam Explore dan Galeri Preset. |
 | **Storan tempatan diutamakan** | Preset menggunakan LocalStorage; media tempatan menggunakan IndexedDB dan kekal di peranti anda. |
 | **Editor pelbagai bahasa** | Gunakan antara muka dalam 25 bahasa yang disokong. |
 
 ### Elemen overlay
 
-Editor semasa mengelompokkan elemen overlay kepada empat kategori yang jelas:
+Menu Tambah overlay mengumpulkan elemen kepada empat kategori yang jelas:
 
 | Kandungan | Data | Masa | Audio |
 |---|---|---|---|
-| Teks | Sensor | Jam Digital | Kulit Album |
-| Bentuk | Grafik Jejari | Jam Analog | Teks Now Playing |
-| Ikon | Grafik Linear | Tarikh | Visualisasi Audio |
-| Pelekat | Grafik Bulatan |  |  |
-| Imej | Carta Sensor |  |  |
+| Teks | Sensor | Jam | Gambar Kulit |
+| Bentuk | Cuaca | Jam Analog | Teks Sedang Dimainkan |
+| Ikon | Grafik Radial | Tarikh | Grafik Kemajuan |
+| Stiker | Grafik Bar | Kira detik | Visualisasi Bar |
+| Imej & GIF | Grafik Bulatan | Kira naik | Visualisasi Gelombang |
+|  | Carta Sensor |  | Visualisasi Bulatan |
+|  | Grafik Segi Tiga |  |  |
 
-Setiap elemen menggunakan aliran kerja visual yang sama apabila boleh: pilih elemen tersebut dalam pratonton atau senarai lapisan, kemudian laraskan kedudukan, saiz, putaran, susunan, gaya, dan tetapan khusus jenisnya.
+- **Teks** tajuk, label dan kapsyen dengan Google Fonts, isian gradien, garis luar dan bayang.
+- **Bentuk** panel, pembahagi dan bingkai dengan isian, gradien, sempadan dan cahaya lembut.
+- **Ikon** pustaka ikon besar yang boleh dicari.
+- **Stiker** cari dan letakkan stiker animasi daripada GIPHY.
+- **Imej & GIF** gunakan imej sebagai latar belakang skrin penuh atau sebagai imej latar depan yang diletakkan bebas.
+- **Sensor** sebarang nilai perkakasan langsung dengan kawalan penuh ke atas unit dan format.
+- **Cuaca** suhu, keadaan, terasa seperti, tertinggi dan terendah, kelembapan, angin, peluang hujan, indeks UV, tekanan, matahari terbit dan terbenam, untuk sekarang, hari ini, esok atau hari-hari berikutnya.
+- **Grafik Radial, Bar, Bulatan dan Segi Tiga** tolok sensor langsung dalam pelbagai gaya, dengan gradien, sempadan, bayang dan segmen boleh laras.
+- **Carta Sensor** carta sejarah sensor secara langsung.
+- **Kira detik dan Kira naik** masa yang tinggal hingga satu tarikh (atau ulangan seterusnya) dan masa yang berlalu sejak tarikh mula.
+- **Gambar Kulit** kulit lagu yang sedang dimainkan dalam lima gaya, dengan kesan dan cincin.
+- **Grafik Kemajuan** kemajuan lagu yang sedang dimainkan dalam pelbagai gaya.
+- **Visualisasi Bar, Gelombang dan Bulatan** visual spektrum audio masa nyata.
+
+Setiap elemen menggunakan aliran kerja visual yang sama apabila boleh: pilih elemen tersebut dalam pratonton atau senarai lapisan, kemudian laraskan kedudukan, saiz, putaran, susunan, gaya, dan tetapan khusus jenisnya. Panel Lapisan khas memudahkan anda mencari, menunjukkan, menyembunyikan dan menyusun semula semua elemen serta latar belakang.
+
+### Warna yang mengikut sensor
+
+Elemen Teks, Sensor, Ikon dan grafik boleh mengambil warna daripada nilai sensor langsung. Pilih skala sedia ada seperti Klasik, Ais dan api, Putih ke merah atau Neon, atau bina sendiri: tambah titik warna, seret ke tempatnya dan pilih peralihan lancar atau berperingkat. Dengan itu, bacaan CPU boleh kekal biru ais semasa melahu dan bertukar merah semasa beban tinggi, tanpa sebarang tetapan tambahan.
 
 ### Pemantauan perkakasan
 
 Cipta reka letak masa nyata menggunakan data pemantauan NZXT CAM yang tersedia, termasuk:
 
-`suhu CPU` · `beban CPU` · `frekuensi CPU` · `kuasa CPU` · `kelajuan kipas CPU` · `suhu GPU` · `beban GPU` · `frekuensi GPU` · `kuasa GPU` · `kelajuan kipas GPU` · `penggunaan RAM` · `suhu cecair`
+`suhu CPU` · `beban CPU` · `frekuensi CPU` · `kuasa CPU` · `kelajuan kipas CPU` · `suhu GPU` · `beban GPU` · `frekuensi GPU` · `kuasa GPU` · `kelajuan kipas GPU` · `penggunaan RAM` · `suhu cecair` · `kuasa CPU + GPU` · `nama CPU dan GPU`
 
 Sistem berbilang GPU boleh memilih GPU aktif secara automatik atau menggunakan GPU tertentu. Editor pelayar juga menyediakan nilai tiruan apabila API NZXT CAM tidak tersedia, jadi reka letak masih boleh direka dan dipratonton.
 
@@ -176,9 +201,11 @@ Sistem berbilang GPU boleh memilih GPU aktif secara automatik atau menggunakan G
 Gunakan warna pejal atau gradien sebagai asas, kemudian tambah media daripada:
 
 - Fail PNG, JPG, GIF, WebP, atau MP4 tempatan
+- GIF animasi daripada GIPHY
 - URL imej dan video terus
 - Video YouTube
 - Pautan media Pinterest
+- Reka bentuk sedia daripada Explore
 
 Media latar belakang boleh dikedudukkan, diskalakan, disesuaikan, dan digabungkan dengan sebarang reka letak overlay. Fail tempatan disimpan dalam IndexedDB dan tidak dimuat naik oleh NZXT-ESC.
 
@@ -187,9 +214,16 @@ Media latar belakang boleh dikedudukkan, diskalakan, disesuaikan, dan digabungka
 - Simpan dan susun sehingga **20 preset kustom** dalam Library tempatan.
 - Bina setiap preset dengan sehingga **40 elemen overlay**.
 - Import dan eksport fail preset yang boleh diedit untuk sandaran atau perkongsian.
-- Layari reka letak buatan komuniti melalui **Explore**.
-- Tambah preset Explore ke dalam Library, sesuaikan, dan jadikan ia milik anda sendiri.
+- Terokai susun atur komuniti dalam **Explore**, dengan pilihan Sohor kini dan Popular.
+- Sukai reka bentuk yang anda gemari dan buka paparan terperinci sebelum menambahnya.
+- Tambah preset daripada Explore, sesuaikan setiap bahagian dan jadikannya milik anda.
+- **Kongsi dengan komuniti:** hantar preset anda untuk semakan dan jejaki statusnya daripada senarai hantaran anda.
+- Terokai reka bentuk yang boleh dimuat turun dalam [Galeri Preset NZXT Kraken LCD](https://nzxt-esc.com/gallery/).
 - Pastikan penyuntingan dan paparan Kraken sentiasa disegerakkan merentas kedua-dua paparan NZXT CAM.
+
+### Panduan dalam editor
+
+Petua ringkas "Cara menggunakan" dan tutorial tersedia terus dalam editor, berkait dengan elemen yang anda pilih, supaya anda mempelajari setiap alat sambil mereka bentuk.
 
 ## Now Playing dan Visualisasi Audio
 
@@ -197,9 +231,10 @@ Klien Windows pilihan [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlayi
 
 Gunakannya untuk menambah:
 
-- **Kulit Album** artwork semasa dengan kawalan saiz, sempadan, dan sudut
-- **Teks Now Playing** tajuk, artis, atau album dengan tatal teks panjang
-- **Visualisasi Audio** visual spektrum dan bentuk gelombang masa nyata yang boleh disesuaikan
+- **Gambar Kulit** kulit lagu semasa dalam lima gaya, dengan kesan dan cincin
+- **Teks Sedang Dimainkan** tajuk, artis atau album dengan teks menatal untuk nama panjang
+- **Grafik Kemajuan** kemajuan lagu yang sedang dimainkan dalam pelbagai gaya
+- **Visualisasi Bar, Gelombang dan Bulatan** visual spektrum dan bentuk gelombang masa nyata yang boleh disesuaikan
 
 Ia tidak terhad kepada Spotify sahaja. Aplikasi pendamping ini membaca sesi media Windows yang disokong serta output audio sistem daripada pelayar, pemain media, dan aplikasi lain.
 
@@ -305,6 +340,20 @@ Tidak. NowPlaying.WebSocket menggunakan sesi media Windows yang disokong dan aud
 <summary><strong>Bolehkah preset komuniti diedit?</strong></summary>
 
 Ya. Preset yang diimport daripada Explore boleh diedit sepenuhnya selepas ditambahkan ke dalam Library.
+
+</details>
+
+<details>
+<summary><strong>Bolehkah saya berkongsi susun atur saya sendiri?</strong></summary>
+
+Boleh. Gunakan **Kongsi dengan komuniti** dalam editor untuk menghantar preset anda untuk semakan. Reka bentuk yang diluluskan akan muncul dalam Explore dan [Galeri Preset](https://nzxt-esc.com/gallery/).
+
+</details>
+
+<details>
+<summary><strong>Dari mana elemen Cuaca mendapat datanya?</strong></summary>
+
+Tambah elemen Cuaca dan masukkan bandar anda sekali sahaja. Selepas itu NZXT-ESC memaparkan keadaan semasa dan ramalan bagi bandar tersebut pada paparan Kraken anda.
 
 </details>
 

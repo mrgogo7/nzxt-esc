@@ -2,7 +2,7 @@
 
 ### Trình Chỉnh Sửa Bố Cục Tùy Biến Màn Hình Nâng Cao Cho NZXT Kraken AIO
 
-Tạo các bố cục LCD NZXT Kraken có thể chỉnh sửa hoàn toàn với lớp phủ cảm biến kéo-thả, phông chữ tùy chỉnh, hình ảnh, GIF, APNG, video MP4, WebM, đồng hồ, biểu đồ, dữ liệu Now Playing và hiệu ứng hình ảnh phản ứng theo âm thanh, được hiển thị trực tiếp thông qua **NZXT CAM Web Integration**.
+Tùy biến màn hình LCD của NZXT Kraken với bố cục kéo thả, nhiệt độ CPU/GPU và thông tin hệ thống, đồ họa cảm biến, thời tiết trực tiếp, ảnh, GIF, video, đồng hồ, ngày tháng, đếm ngược, Now Playing, ảnh bìa và trình trực quan hóa âm thanh thông qua **NZXT CAM Web Integration**.
 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
@@ -29,7 +29,7 @@ Nếu NZXT-ESC đã cải thiện thiết lập của bạn, bạn có thể ủ
 
 ## Tùy biến màn hình LCD NZXT Kraken không giới hạn bởi bố cục cố định
 
-NZXT-ESC biến màn hình NZXT Kraken thành một khung vẽ tự do. Xây dựng một màn hình LCD tùy chỉnh bằng cách đặt từng cảm biến, hình ảnh đồ họa, đồng hồ, hình ảnh hoặc thành phần media chính xác nơi bạn muốn. Thay đổi kích thước, xoay, sắp xếp lại thứ tự, đổi tên, khóa và tạo kiểu cho các thành phần trong khi xem kết quả cập nhật trực tiếp thông qua NZXT CAM.
+NZXT-ESC biến màn hình NZXT Kraken thành một khung vẽ tự do. Đặt từng cảm biến, đồ họa, đồng hồ, thời tiết, hình ảnh hay phần tử media đúng vị trí bạn muốn. Thay đổi kích thước, xoay, sắp xếp, đổi tên, khóa và tạo kiểu ngay trên bản xem trước, đồng thời xem kết quả trực tiếp qua NZXT CAM.
 
 Trình chỉnh sửa cốt lõi không yêu cầu **tài khoản** và không yêu cầu **cài đặt riêng cho người dùng cuối**. Các preset và media cục bộ được lưu trong bộ nhớ trình duyệt. Các lớp phủ âm nhạc tùy chọn sử dụng ứng dụng đồng hành Windows cục bộ [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSocket).
 
@@ -141,33 +141,58 @@ NZXT-ESC tự động điều chỉnh bố cục theo độ phân giải, kích 
 | Khả năng | Lợi ích mang lại cho bạn |
 |---|---|
 | **Trình chỉnh sửa bố cục tự do** | Kéo, thay đổi kích thước, xoay, sắp xếp lớp, khóa, đổi tên và định vị chính xác từng thành phần. |
+| **Chỉnh sửa nhanh trên bản xem trước** | Nhấp đúp vào một phần tử để đổi giao diện ngay tại chỗ, hoặc dùng thanh công cụ hiện bên cạnh phần tử đang chọn. |
 | **Dữ liệu cảm biến NZXT CAM trực tiếp** | Xây dựng màn hình tùy chỉnh cho CPU, GPU, RAM, nhiệt độ dung dịch làm mát, công suất, tần số và tốc độ quạt. |
-| **Đồ họa nâng cao** | Kết hợp đồ họa cảm biến dạng tia, tuyến tính, tròn và lịch sử trong cùng một bố cục. |
-| **Nền có hiệu ứng động** | Sử dụng màu sắc, gradient, hình ảnh cục bộ, GIF, video MP4, URL media trực tiếp, YouTube và các nguồn Pinterest. |
-| **Tích hợp Now Playing** | Hiển thị ảnh bìa album, thông tin bài hát và hiệu ứng hình ảnh phản ứng theo âm thanh từ ứng dụng Windows cục bộ. |
-| **Explore và Library** | Nhập preset từ cộng đồng, chỉnh sửa mọi phần, sắp xếp mục yêu thích và duy trì bộ sưu tập preset cục bộ của riêng bạn. |
+| **Đồ họa cảm biến nhiều phong cách** | Kết hợp đồ họa xuyên tâm, thanh, vòng tròn, tam giác và biểu đồ lịch sử trong cùng một bố cục. |
+| **Màu sắc thay đổi theo cảm biến** | Văn bản, giá trị cảm biến, biểu tượng và đồ họa đổi màu khi nhiệt độ và mức tải tăng. |
+| **Thời tiết trực tiếp** | Hiển thị tình hình hiện tại, nhiệt độ và dự báo nhiều ngày cho thành phố của bạn. |
+| **Đồng hồ, ngày tháng và hẹn giờ** | Đồng hồ số và đồng hồ kim, định dạng ngày tùy chỉnh, đếm ngược và đếm lên. |
+| **Nền động** | Dùng màu, chuyển sắc, ảnh trên máy, GIF, video MP4, GIPHY, URL media trực tiếp, YouTube và Pinterest. |
+| **Tích hợp Now Playing** | Hiển thị ảnh bìa, thông tin bài hát, tiến trình phát và hiệu ứng phản ứng theo âm thanh từ ứng dụng Windows cục bộ. |
+| **Explore và Library** | Duyệt preset của cộng đồng, thích những mẫu yêu thích, chỉnh sửa mọi phần và quản lý bộ sưu tập của riêng bạn. |
+| **Chia sẻ với cộng đồng** | Gửi bố cục của bạn để duyệt và thấy nó được đăng trên Explore và Thư viện preset. |
 | **Ưu tiên lưu trữ cục bộ** | Preset sử dụng LocalStorage; media cục bộ sử dụng IndexedDB và được giữ trên thiết bị của bạn. |
 | **Trình chỉnh sửa đa ngôn ngữ** | Sử dụng giao diện với 25 ngôn ngữ được hỗ trợ. |
 
 ### Các thành phần lớp phủ
 
-Trình chỉnh sửa hiện tại nhóm các thành phần lớp phủ thành bốn danh mục rõ ràng:
+Menu Thêm overlay chia các phần tử thành bốn nhóm rõ ràng:
 
 | Nội dung | Dữ liệu | Thời gian | Âm thanh |
 |---|---|---|---|
-| Văn bản | Cảm biến | Đồng hồ số | Ảnh bìa album |
-| Hình dạng | Đồ họa dạng tia | Đồng hồ kim | Văn bản Now Playing |
-| Biểu tượng | Đồ họa tuyến tính | Ngày tháng | Bộ hiển thị âm thanh |
-| Sticker | Đồ họa hình tròn |  |  |
-| Hình ảnh | Biểu đồ cảm biến |  |  |
+| Văn bản | Cảm biến | Đồng hồ | Ảnh bìa |
+| Hình khối | Thời tiết | Đồng hồ kim | Văn bản đang phát |
+| Biểu tượng | Đồ họa xuyên tâm | Ngày tháng | Đồ họa tiến trình |
+| Sticker | Đồ họa thanh | Đếm ngược | Trực quan hóa dạng thanh |
+| Ảnh & GIF | Đồ họa vòng tròn | Đếm lên | Trực quan hóa dạng sóng |
+|  | Biểu đồ cảm biến |  | Trực quan hóa dạng tròn |
+|  | Đồ họa tam giác |  |  |
 
-Mỗi thành phần sử dụng cùng một quy trình trực quan bất cứ khi nào có thể: chọn thành phần đó trong bản xem trước hoặc danh sách lớp, sau đó điều chỉnh vị trí, kích thước, góc xoay, thứ tự, kiểu dáng và các cài đặt riêng theo từng loại.
+- **Văn bản** tiêu đề, nhãn và chú thích với Google Fonts, tô chuyển sắc, viền chữ và đổ bóng.
+- **Hình khối** bảng, đường phân cách và khung với màu tô, chuyển sắc, viền và ánh sáng dịu.
+- **Biểu tượng** thư viện biểu tượng lớn có tìm kiếm.
+- **Sticker** tìm và đặt sticker động từ GIPHY.
+- **Ảnh & GIF** dùng ảnh làm nền toàn màn hình hoặc làm ảnh tiền cảnh đặt tự do.
+- **Cảm biến** mọi giá trị phần cứng trực tiếp, kiểm soát hoàn toàn đơn vị và định dạng.
+- **Thời tiết** nhiệt độ, tình trạng, cảm giác như, cao nhất và thấp nhất, độ ẩm, gió, khả năng mưa, chỉ số UV, áp suất, bình minh và hoàng hôn, cho hiện tại, hôm nay, ngày mai hoặc những ngày tới.
+- **Đồ họa xuyên tâm, thanh, vòng tròn và tam giác** đồng hồ đo cảm biến trực tiếp với nhiều phong cách, có chuyển sắc, viền, đổ bóng và các phân đoạn điều chỉnh được.
+- **Biểu đồ cảm biến** biểu đồ lịch sử cảm biến theo thời gian thực.
+- **Đếm ngược và Đếm lên** thời gian còn lại đến một ngày (hoặc lần lặp tiếp theo) và thời gian đã trôi qua kể từ ngày bắt đầu.
+- **Ảnh bìa** bìa của bài đang phát với năm phong cách, có hiệu ứng và vòng sáng.
+- **Đồ họa tiến trình** tiến trình của bài đang phát với nhiều phong cách.
+- **Trực quan hóa dạng thanh, sóng và tròn** phổ âm thanh theo thời gian thực.
+
+Mỗi thành phần sử dụng cùng một quy trình trực quan bất cứ khi nào có thể: chọn thành phần đó trong bản xem trước hoặc danh sách lớp, sau đó điều chỉnh vị trí, kích thước, góc xoay, thứ tự, kiểu dáng và các cài đặt riêng theo từng loại. Bảng Lớp riêng giúp bạn dễ dàng tìm, hiện, ẩn và sắp xếp lại mọi phần tử cùng hình nền.
+
+### Màu sắc thay đổi theo cảm biến
+
+Các phần tử Văn bản, Cảm biến, Biểu tượng và đồ họa có thể lấy màu từ giá trị cảm biến trực tiếp. Chọn thang màu có sẵn như Cổ điển, Băng và lửa, Trắng sang đỏ hoặc Neon, hoặc tự tạo: thêm các điểm màu, kéo chúng vào vị trí và chọn chuyển tiếp mượt hay theo bậc. Nhờ vậy chỉ số CPU có thể giữ màu xanh băng khi rảnh và chuyển sang đỏ khi tải nặng, không cần thiết lập thêm.
 
 ### Giám sát phần cứng
 
 Tạo các bố cục trực tiếp bằng dữ liệu giám sát có sẵn của NZXT CAM, bao gồm:
 
-`nhiệt độ CPU` · `tải CPU` · `tần số CPU` · `công suất CPU` · `tốc độ quạt CPU` · `nhiệt độ GPU` · `tải GPU` · `tần số GPU` · `công suất GPU` · `tốc độ quạt GPU` · `mức sử dụng RAM` · `nhiệt độ dung dịch làm mát`
+`nhiệt độ CPU` · `tải CPU` · `tần số CPU` · `công suất CPU` · `tốc độ quạt CPU` · `nhiệt độ GPU` · `tải GPU` · `tần số GPU` · `công suất GPU` · `tốc độ quạt GPU` · `mức sử dụng RAM` · `nhiệt độ dung dịch làm mát` · `công suất CPU + GPU` · `tên CPU và GPU`
 
 Các hệ thống nhiều GPU có thể tự động chọn GPU đang hoạt động hoặc sử dụng một GPU cụ thể. Trình chỉnh sửa trên trình duyệt cũng cung cấp các giá trị giả lập khi API của NZXT CAM không khả dụng, để bố cục vẫn có thể được thiết kế và xem trước.
 
@@ -176,9 +201,11 @@ Các hệ thống nhiều GPU có thể tự động chọn GPU đang hoạt đ�
 Sử dụng một màu đặc hoặc gradient làm nền, sau đó thêm media từ:
 
 - Tệp PNG, JPG, GIF, WebP hoặc MP4 cục bộ
+- GIF động từ GIPHY
 - URL hình ảnh và video trực tiếp
 - Video YouTube
 - Liên kết media từ Pinterest
+- Thiết kế có sẵn từ Explore
 
 Media nền có thể được định vị, thay đổi tỷ lệ, căn chỉnh và kết hợp với bất kỳ bố cục lớp phủ nào. Các tệp cục bộ được lưu trong IndexedDB và không được NZXT-ESC tải lên bất kỳ nơi nào.
 
@@ -187,9 +214,16 @@ Media nền có thể được định vị, thay đổi tỷ lệ, căn chỉnh
 - Lưu và sắp xếp tối đa **20 preset tùy chỉnh** trong Library cục bộ.
 - Xây dựng mỗi preset với tối đa **40 thành phần lớp phủ**.
 - Nhập và xuất các tệp preset có thể chỉnh sửa để sao lưu hoặc chia sẻ.
-- Duyệt các bố cục do cộng đồng tạo ra thông qua **Explore**.
-- Thêm một preset từ Explore vào Library, tùy chỉnh nó và biến nó thành của riêng bạn.
+- Khám phá bố cục của cộng đồng trong **Explore**, với các mục Thịnh hành và Phổ biến.
+- Thích những thiết kế bạn ưng ý và mở chế độ xem chi tiết trước khi thêm.
+- Thêm một preset từ Explore, tùy chỉnh mọi phần và biến nó thành của bạn.
+- **Chia sẻ với cộng đồng:** gửi preset của bạn để duyệt và theo dõi trạng thái trong danh sách bài gửi.
+- Khám phá các thiết kế có thể tải về trong [Thư viện preset NZXT Kraken LCD](https://nzxt-esc.com/gallery/).
 - Giữ việc chỉnh sửa và hiển thị trên Kraken đồng bộ giữa hai chế độ xem của NZXT CAM.
+
+### Hướng dẫn ngay trong trình chỉnh sửa
+
+Các mẹo "Cách sử dụng" ngắn và bài hướng dẫn nằm ngay trong trình chỉnh sửa, gắn với phần tử bạn đang chọn, để bạn học từng công cụ trong lúc thiết kế.
 
 ## Now Playing và Bộ Hiển Thị Âm Thanh
 
@@ -197,9 +231,10 @@ Media nền có thể được định vị, thay đổi tỷ lệ, căn chỉnh
 
 Sử dụng nó để thêm:
 
-- **Ảnh bìa album** ảnh bìa hiện tại với các tùy chỉnh kích thước, viền và góc bo
-- **Văn bản Now Playing** tiêu đề, nghệ sĩ hoặc album với hiệu ứng cuộn văn bản dài
-- **Bộ hiển thị âm thanh** hiệu ứng hình ảnh phổ và dạng sóng thời gian thực có thể tùy chỉnh
+- **Ảnh bìa** bìa của bài hiện tại với năm phong cách, có hiệu ứng và vòng sáng
+- **Văn bản đang phát** tên bài, nghệ sĩ hoặc album với chữ cuộn cho văn bản dài
+- **Đồ họa tiến trình** tiến trình của bài đang phát với nhiều phong cách
+- **Trực quan hóa dạng thanh, sóng và tròn** hiệu ứng phổ và dạng sóng thời gian thực có thể tùy chỉnh
 
 Không giới hạn ở Spotify. Ứng dụng đồng hành đọc các phiên media Windows được hỗ trợ và đầu ra âm thanh hệ thống từ trình duyệt, trình phát media và các ứng dụng khác.
 
@@ -305,6 +340,20 @@ Không. NowPlaying.WebSocket sử dụng các phiên media Windows được hỗ
 <summary><strong>Preset của cộng đồng có thể chỉnh sửa được không?</strong></summary>
 
 Có. Các preset được nhập từ Explore có thể chỉnh sửa hoàn toàn sau khi được thêm vào Library.
+
+</details>
+
+<details>
+<summary><strong>Tôi có thể chia sẻ bố cục của mình không?</strong></summary>
+
+Có. Dùng **Chia sẻ với cộng đồng** trong trình chỉnh sửa để gửi preset của bạn đi duyệt. Các thiết kế được duyệt sẽ xuất hiện trong Explore và [Thư viện preset](https://nzxt-esc.com/gallery/).
+
+</details>
+
+<details>
+<summary><strong>Phần tử Thời tiết lấy dữ liệu từ đâu?</strong></summary>
+
+Thêm một phần tử Thời tiết và nhập thành phố của bạn một lần. Sau đó NZXT-ESC sẽ hiển thị tình hình hiện tại và dự báo của thành phố đó trên màn hình Kraken của bạn.
 
 </details>
 

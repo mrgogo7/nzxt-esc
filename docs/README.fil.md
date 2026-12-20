@@ -2,7 +2,7 @@
 
 ### Advanced na editor ng layout at screen customization para sa NZXT Kraken AIO
 
-Gumawa ng ganap na nae-edit na NZXT Kraken LCD layouts gamit ang drag-and-drop sensor overlays, custom fonts, mga larawan, GIF, APNG, MP4, WebM video, mga orasan, graphs, Now Playing data, at sound-reactive visuals na live na nire-render sa pamamagitan ng **NZXT CAM Web Integration**.
+I-customize ang LCD ng iyong NZXT Kraken gamit ang drag-and-drop na layout, temperatura ng CPU/GPU at system data, sensor graphics, live na panahon, mga larawan, GIF, video, orasan, petsa, countdown, Now Playing, cover art, at audio visualizer sa pamamagitan ng **NZXT CAM Web Integration**.
 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
@@ -29,7 +29,7 @@ Kung napaganda ng NZXT-ESC ang setup mo, maaari mong suportahan ang patuloy nito
 
 ## NZXT Kraken LCD customization nang walang fixed layouts
 
-Ginagawang free-form canvas ng NZXT-ESC ang NZXT Kraken display. Bumuo ng custom LCD screen sa pamamagitan ng paglalagay ng bawat sensor, graphic, orasan, larawan, o media element sa eksaktong posisyong gusto mo. I-resize, i-rotate, ayusin ang order, palitan ang pangalan, i-lock, at i-style ang mga element habang nakikita mong live na nag-a-update ang resulta sa NZXT CAM.
+Ginagawang malayang canvas ng NZXT-ESC ang display ng NZXT Kraken. Ilagay ang bawat sensor, graphic, orasan, panahon, larawan, o media element kung saan mo mismo gusto. I-resize, i-rotate, ayusin ang pagkakasunod, palitan ang pangalan, i-lock, at i-style ang mga element mismo sa preview habang nakikita nang live ang resulta sa NZXT CAM.
 
 Ang pangunahing editor ay **hindi nangangailangan ng account** at **walang hiwalay na installation para sa end user**. Nananatili sa browser storage ang presets at local media. Ang optional music overlays ay gumagamit ng lokal na Windows companion app na [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSocket).
 
@@ -141,33 +141,58 @@ Awtomatikong ina-adjust ng NZXT-ESC ang layout batay sa resolution, size, at dis
 | Kakayahan | Ano ang makukuha mo |
 |---|---|
 | **Free-form layout editor** | I-drag, i-resize, i-rotate, i-layer, i-lock, palitan ang pangalan, at eksaktong iposisyon ang bawat element. |
+| **Mabilis na pag-edit sa preview** | I-double-click ang isang element para baguhin ang itsura nito sa mismong lugar, o gamitin ang toolbar na lumalabas sa tabi ng napiling element. |
 | **Live NZXT CAM sensor data** | Gumawa ng custom displays para sa CPU, GPU, RAM, liquid temperature, power, frequency, at fan speed. |
-| **Advanced graphics** | Pagsamahin ang radial, linear, circular, at historical sensor graphs sa iisang layout. |
-| **Animated backgrounds** | Gumamit ng colors, gradients, local images, GIF, MP4 video, direct media URLs, YouTube, at Pinterest. |
-| **Now Playing integration** | Ipakita ang album artwork, track information, at sound-reactive visuals mula sa lokal na Windows client. |
-| **Explore at Library** | Mag-import ng community presets, i-edit ang bawat bahagi, ayusin ang favorites, at panatilihin ang sarili mong local collection. |
+| **Sensor graphics sa maraming istilo** | Pagsamahin ang radial, bar, circle, triangle, at history graphics sa iisang layout. |
+| **Mga kulay na sumusunod sa sensor** | Nagbabago ang kulay ng text, sensor value, icon, at graphics habang tumataas ang temperatura at load. |
+| **Live na panahon** | Ipakita ang kasalukuyang panahon, temperatura, at ilang araw na forecast para sa iyong lungsod. |
+| **Orasan, petsa, at timer** | Digital at analog na orasan, custom na format ng petsa, countdown, at count up. |
+| **Animated na background** | Gumamit ng mga kulay, gradient, lokal na larawan, GIF, MP4 video, GIPHY, direktang media URL, YouTube, at Pinterest. |
+| **Now Playing integration** | Ipakita ang cover art, impormasyon ng track, progreso ng track, at visuals na sumasabay sa tunog mula sa lokal na Windows client. |
+| **Explore at Library** | Mag-browse ng community presets, i-like ang mga paborito mo, i-edit ang bawat bahagi, at panatilihin ang sarili mong koleksyon. |
+| **Ibahagi sa komunidad** | Ipadala ang sarili mong layout para ma-review at makita itong nai-publish sa Explore at sa Preset Gallery. |
 | **Local-first storage** | Gumagamit ang presets ng LocalStorage; gumagamit ang local media ng IndexedDB at nananatili sa device mo. |
 | **Multilingual editor** | Gamitin ang interface sa 25 suportadong wika. |
 
 ### Mga overlay element
 
-Hinahati ng kasalukuyang editor ang overlay elements sa apat na malinaw na kategorya:
+Hinahati ng menu na Magdagdag ng overlay ang mga element sa apat na malinaw na kategorya:
 
-| Content | Data | Oras | Audio |
+| Nilalaman | Datos | Oras | Tunog |
 |---|---|---|---|
-| Text | Sensor | Digital Clock | Album Cover |
-| Shape | Radial Graphic | Analog Clock | Now Playing Text |
-| Icon | Linear Graphic | Date | Audio Visualizer |
-| Sticker | Circle Graphic |  |  |
-| Image | Sensor Chart |  |  |
+| Teksto | Sensor | Orasan | Cover Art |
+| Hugis | Panahon | Analog na Orasan | Teksto ng Now Playing |
+| Icon | Radial Graphic | Petsa | Progress Graphic |
+| Sticker | Bar Graphic | Countdown | Visualizer Bars |
+| Larawan at GIF | Circle Graphic | Count Up | Visualizer Wave |
+|  | Sensor Chart |  | Visualizer Circle |
+|  | Triangle Graphic |  |  |
 
-Hangga't maaari, pareho ang visual workflow ng lahat ng element: piliin ito sa preview o layer list, pagkatapos ay ayusin ang position, size, rotation, order, style, at type-specific settings.
+- **Teksto** mga pamagat, label, at caption na may Google Fonts, gradient fill, outline, at anino.
+- **Hugis** mga panel, divider, at frame na may fill, gradient, border, at malambot na liwanag.
+- **Icon** malaking icon library na puwedeng hanapan.
+- **Sticker** maghanap at maglagay ng animated sticker mula sa GIPHY.
+- **Larawan at GIF** gamitin ang isang larawan bilang full-screen na background o bilang malayang nakapuwestong foreground na larawan.
+- **Sensor** anumang live na hardware value, na may buong kontrol sa unit at format.
+- **Panahon** temperatura, kondisyon, feels like, pinakamataas at pinakamababa, humidity, hangin, tsansa ng ulan, UV index, pressure, pagsikat at paglubog ng araw, para sa ngayon, ngayong araw, bukas, o sa mga susunod na araw.
+- **Radial, Bar, Circle, at Triangle Graphic** mga live na sensor gauge sa maraming istilo, na may gradient, border, anino, at naaayos na mga piraso.
+- **Sensor Chart** live na graph ng kasaysayan ng sensor.
+- **Countdown at Count Up** ang natitirang oras hanggang sa isang petsa (o sa susunod nitong pag-uulit) at ang lumipas na oras mula sa isang petsa ng simula.
+- **Cover Art** ang cover ng tumutugtog na track sa limang istilo, may effects at singsing.
+- **Progress Graphic** ang progreso ng tumutugtog na track sa maraming istilo.
+- **Visualizer Bars, Wave, at Circle** real-time na audio spectrum visuals.
+
+Hangga't maaari, pareho ang visual workflow ng lahat ng element: piliin ito sa preview o layer list, pagkatapos ay ayusin ang position, size, rotation, order, style, at type-specific settings. May sariling Layers panel na nagpapadali sa paghahanap, pagpapakita, pagtatago, at pag-aayos ng lahat ng element at ng background.
+
+### Mga kulay na sumusunod sa sensor
+
+Puwedeng kunin ng mga element na Teksto, Sensor, Icon, at graphics ang kulay nila mula sa live na sensor value. Pumili ng handang scale gaya ng Klasiko, Yelo at apoy, Puti papuntang pula, o Neon, o gumawa ng sarili mo: magdagdag ng mga color stop, i-drag sa puwesto, at pumili ng makinis o paisa-isang transition. Kaya puwedeng manatiling ice blue ang CPU reading kapag idle at maging pula kapag mabigat ang load, nang walang dagdag na setup.
 
 ### Hardware monitoring
 
 Gumawa ng live layouts gamit ang available na NZXT CAM monitoring data, kabilang ang:
 
-`CPU temperature` · `CPU load` · `CPU frequency` · `CPU power` · `CPU fan speed` · `GPU temperature` · `GPU load` · `GPU frequency` · `GPU power` · `GPU fan speed` · `RAM usage` · `liquid temperature`
+`CPU temperature` · `CPU load` · `CPU frequency` · `CPU power` · `CPU fan speed` · `GPU temperature` · `GPU load` · `GPU frequency` · `GPU power` · `GPU fan speed` · `RAM usage` · `liquid temperature` · `CPU + GPU power` · `pangalan ng CPU at GPU`
 
 Maaaring awtomatikong piliin ng multi-GPU systems ang aktibong GPU o gumamit ng partikular na GPU. Nagbibigay din ang browser editor ng mock values kapag hindi available ang NZXT CAM API, kaya maaari pa ring magdisenyo at mag-preview ng layouts.
 
@@ -176,9 +201,11 @@ Maaaring awtomatikong piliin ng multi-GPU systems ang aktibong GPU o gumamit ng 
 Gumamit ng solid color o gradient bilang base, pagkatapos ay magdagdag ng media mula sa:
 
 - Local PNG, JPG, GIF, WebP, o MP4 files
+- Mga animated GIF mula sa GIPHY
 - Direct image at video URLs
 - YouTube videos
 - Pinterest media links
+- Mga handang disenyo mula sa Explore
 
 Maaaring iposisyon, i-scale, i-fit, at pagsamahin ang background media sa anumang overlay layout. Naka-store ang local files sa IndexedDB at hindi ina-upload ng NZXT-ESC.
 
@@ -187,9 +214,16 @@ Maaaring iposisyon, i-scale, i-fit, at pagsamahin ang background media sa anuman
 - Mag-save at mag-organize ng hanggang **20 custom presets** sa local Library.
 - Bumuo ng bawat preset gamit ang hanggang **40 overlay elements**.
 - Mag-import at mag-export ng editable preset files para sa backup o sharing.
-- Mag-browse ng community-made layouts sa **Explore**.
-- Magdagdag ng Explore preset sa Library, i-customize ito, at gawin itong sarili mo.
+- Tuklasin ang mga layout ng komunidad sa **Explore**, kasama ang mga pinili sa Trending at Sikat.
+- I-like ang mga disenyong gusto mo at buksan ang detalyadong view bago idagdag ang mga ito.
+- Magdagdag ng preset mula sa Explore, i-customize ang bawat bahagi, at gawin itong sa iyo.
+- **Ibahagi sa komunidad:** ipadala ang sarili mong preset para ma-review at subaybayan ang status nito sa listahan ng iyong mga ipinadala.
+- Tuklasin ang mga nada-download na disenyo sa [NZXT Kraken LCD Preset Gallery](https://nzxt-esc.com/gallery/).
 - Panatilihing synchronized ang editing at Kraken rendering sa dalawang NZXT CAM views.
+
+### Gabay sa loob ng editor
+
+Nasa loob mismo ng editor ang maiikling tip na "Paano gamitin" at mga tutorial, nakatali sa element na napili mo, para matutunan mo ang bawat tool habang nagdidisenyo.
 
 ## Now Playing at Audio Visualizer
 
@@ -197,9 +231,10 @@ Ang optional Windows client na [NowPlaying.WebSocket](https://github.com/mrgogo7
 
 Gamitin ito para magdagdag ng:
 
-- **Album Cover** kasalukuyang artwork na may controls para sa size, border, at corners
-- **Now Playing Text** title, artist, o album na may scrolling para sa mahabang text
-- **Audio Visualizer** customizable real-time spectrum at waveform visuals
+- **Cover Art** ang cover ng kasalukuyang track sa limang istilo, may effects at singsing
+- **Teksto ng Now Playing** pamagat, artist, o album na may scrolling para sa mahahabang teksto
+- **Progress Graphic** ang progreso ng tumutugtog na track sa maraming istilo
+- **Visualizer Bars, Wave, at Circle** nako-customize na real-time na spectrum at waveform visuals
 
 Hindi ito limitado sa Spotify. Binabasa ng companion app ang suportadong Windows media sessions at system audio output mula sa browsers, media players, at iba pang apps.
 
@@ -305,6 +340,20 @@ Hindi. Gumagamit ang NowPlaying.WebSocket ng suportadong Windows media sessions 
 <summary><strong>Mae-edit ba ang community presets?</strong></summary>
 
 Oo. Ganap na nae-edit ang presets na na-import mula sa Explore pagkatapos idagdag sa Library.
+
+</details>
+
+<details>
+<summary><strong>Puwede ko bang ibahagi ang sarili kong layout?</strong></summary>
+
+Oo. Gamitin ang **Ibahagi sa komunidad** sa editor para ipadala ang iyong preset para ma-review. Lumalabas ang mga naaprubahang disenyo sa Explore at sa [Preset Gallery](https://nzxt-esc.com/gallery/).
+
+</details>
+
+<details>
+<summary><strong>Saan kumukuha ng data ang Panahon element?</strong></summary>
+
+Magdagdag ng Panahon element at ilagay ang iyong lungsod nang isang beses. Pagkatapos, ipapakita ng NZXT-ESC ang kasalukuyang panahon at forecast ng lungsod na iyon sa display ng iyong Kraken.
 
 </details>
 

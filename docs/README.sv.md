@@ -2,7 +2,7 @@
 
 ### Avancerad layout- och skärmanpassningsredigerare för NZXT Kraken AIO
 
-Skapa helt redigerbara LCD-layouter för NZXT Kraken med dra-och-släpp-sensoröverlägg, egna typsnitt, bilder, GIF-filer, APNG, MP4-video, WebM, klockor, grafer, Now Playing-data och ljudreaktiva visualiseringar som renderas live via **NZXT CAM Web Integration**.
+Anpassa din NZXT Kraken-LCD med dra-och-släpp-layouter, CPU-/GPU-temperaturer och systemdata, sensorgrafik, väder i realtid, bilder, GIF:ar, videor, klockor, datum, nedräkningar, Now Playing, omslagsbilder och ljudvisualiserare via **NZXT CAM Web Integration**.
 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
@@ -29,7 +29,7 @@ Om NZXT-ESC förbättrade din setup kan du stödja den fortsatta utvecklingen:
 
 ## Anpassa NZXT Kraken LCD utan fasta layouter
 
-NZXT-ESC gör NZXT Kraken-skärmen till en friformsyta. Bygg en egen LCD-skärm genom att placera varje sensor, grafik, klocka, bild eller medieelement exakt där du vill ha det. Ändra storlek, rotera, ordna om, byt namn, lås och formge elementen medan resultatet uppdateras live via NZXT CAM.
+NZXT-ESC förvandlar NZXT Kraken-skärmen till en fri arbetsyta. Placera varje sensor, grafik, klocka, väderruta, bild eller mediaelement precis där du vill. Ändra storlek, rotera, ordna om, byt namn, lås och styla direkt i förhandsvisningen och se resultatet live i NZXT CAM.
 
 Grundredigeraren kräver **inget konto** och **ingen separat installation för slutanvändaren**. Presets och lokala medier stannar i webbläsarens lagring. Valfria musiköverlägg använder den lokala Windows-kompanjonappen [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSocket).
 
@@ -141,33 +141,58 @@ NZXT-ESC anpassar automatiskt layouten efter Kraken LCD-skärmens upplösning, s
 | Funktion | Vad du får |
 |---|---|
 | **Friformsredigerare** | Dra, skala, rotera, lagerordna, lås, byt namn och placera varje element exakt. |
+| **Snabbredigering i förhandsvisningen** | Dubbelklicka på ett element för att ändra utseendet på plats, eller använd verktygsfältet som visas bredvid det markerade elementet. |
 | **Live-sensordata från NZXT CAM** | Bygg egna displayer för CPU, GPU, RAM, vätsketemperatur, effekt, frekvens och fläkthastighet. |
-| **Avancerad grafik** | Kombinera radiella, linjära, cirkulära och historiska sensorgrafer i en layout. |
-| **Animerade bakgrunder** | Använd färger, gradienter, lokala bilder, GIF, MP4-video, direkta medie-URL:er, YouTube och Pinterest. |
-| **Now Playing-integration** | Visa albumbilder, låtinformation och ljudreaktiva visualiseringar från en lokal Windows-klient. |
-| **Explore och Library** | Importera communitypresets, redigera alla delar, organisera favoriter och hantera din lokala samling. |
+| **Sensorgrafik i många stilar** | Kombinera radiell grafik, stapel-, cirkel-, triangel- och historikgrafik i en och samma layout. |
+| **Färger som följer dina sensorer** | Låt text, sensorvärden, ikoner och grafik byta färg när temperatur och belastning stiger. |
+| **Väder i realtid** | Visa aktuellt väder, temperatur och en prognos för flera dagar för din stad. |
+| **Klockor, datum och timers** | Digitala och analoga klockor, egna datumformat, nedräkning och uppräkning. |
+| **Animerade bakgrunder** | Använd färger, gradienter, lokala bilder, GIF:ar, MP4-video, GIPHY, direkta medie-URL:er, YouTube och Pinterest. |
+| **Now Playing-integration** | Visa omslagsbild, spårinfo, spårförlopp och ljudreaktiva visuella effekter från en lokal Windows-klient. |
+| **Explore och Library** | Bläddra bland communityns presets, gilla dina favoriter, redigera varje del och håll din egen samling. |
+| **Dela med communityn** | Skicka in din egen layout för granskning och se den publiceras i Explore och i Preset-galleriet. |
 | **Lokal lagring först** | Presets använder LocalStorage; lokala medier använder IndexedDB och stannar på enheten. |
 | **Flerspråkig redigerare** | Använd gränssnittet på 25 språk. |
 
 ### Överläggselement
 
-Den aktuella redigeraren delar in överläggselement i fyra tydliga kategorier:
+Menyn Lägg till överlagring delar in elementen i fyra tydliga kategorier:
 
 | Innehåll | Data | Tid | Ljud |
 |---|---|---|---|
-| Text | Sensor | Digital klocka | Albumbild |
-| Form | Radiell grafik | Analog klocka | Now Playing-text |
-| Ikon | Linjär grafik | Datum | Ljudvisualiserare |
-| Klistermärke | Cirkelgrafik |  |  |
-| Bild | Sensordiagram |  |  |
+| Text | Sensor | Klocka | Omslagsbild |
+| Form | Väder | Analog klocka | Nu spelas text |
+| Ikon | Radiell Grafik | Datum | Förloppsgrafik |
+| Klistermärke | Stapelgrafik | Nedräkning | Visualizer-staplar |
+| Bilder och GIF:ar | Cirkelgrafik | Uppräkning | Visualizer-våg |
+|  | Sensordiagram |  | Visualizer-cirkel |
+|  | Triangelgrafik |  |  |
 
-Där det är möjligt använder alla element samma visuella arbetsflöde: välj elementet i förhandsvisningen eller lagerlistan och justera sedan position, storlek, rotation, ordning, stil och typspecifika inställningar.
+- **Text** rubriker, etiketter och bildtexter med Google Fonts, gradientfyllning, kontur och skugga.
+- **Form** paneler, avdelare och ramar med fyllning, gradient, kant och mjukt ljus.
+- **Ikon** ett stort, sökbart ikonbibliotek.
+- **Klistermärke** sök och placera animerade klistermärken från GIPHY.
+- **Bilder och GIF:ar** använd en bild som helskärmsbakgrund eller som fritt placerad förgrundsbild.
+- **Sensor** valfritt hårdvaruvärde i realtid, med full kontroll över enheter och format.
+- **Väder** temperatur, väderläge, känns som, högsta och lägsta, luftfuktighet, vind, risk för regn, UV-index, lufttryck, soluppgång och solnedgång, för nu, i dag, i morgon eller kommande dagar.
+- **Radiell Grafik, Stapelgrafik, Cirkelgrafik och Triangelgrafik** sensormätare i realtid i många stilar, med gradienter, kanter, skuggor och justerbara segment.
+- **Sensordiagram** ett historikdiagram för en sensor i realtid.
+- **Nedräkning och Uppräkning** tiden kvar till ett datum (eller nästa upprepning) och tiden sedan ett startdatum.
+- **Omslagsbild** omslaget till spåret som spelas i fem stilar, med effekter och ring.
+- **Förloppsgrafik** förloppet för spåret som spelas i många stilar.
+- **Visualizer-staplar, -våg och -cirkel** ljudspektrum i realtid.
+
+Där det är möjligt använder alla element samma visuella arbetsflöde: välj elementet i förhandsvisningen eller lagerlistan och justera sedan position, storlek, rotation, ordning, stil och typspecifika inställningar. En egen Lager-panel gör det enkelt att hitta, visa, dölja och ordna om alla element och bakgrunden.
+
+### Färger som följer dina sensorer
+
+Text-, Sensor-, Ikon- och grafikelement kan hämta sin färg från ett sensorvärde i realtid. Välj en färdig skala som Klassisk, Is och eld, Vitt till rött eller Neon, eller bygg en egen: lägg till färgstopp, dra dem på plats och välj mjuka eller stegvisa övergångar. En CPU-avläsning kan då vara isblå i vila och bli röd under belastning, utan någon extra inställning.
 
 ### Hårdvaruövervakning
 
 Skapa live-layouter med tillgängliga övervakningsdata från NZXT CAM, bland annat:
 
-`CPU-temperatur` · `CPU-belastning` · `CPU-frekvens` · `CPU-effekt` · `CPU-fläkthastighet` · `GPU-temperatur` · `GPU-belastning` · `GPU-frekvens` · `GPU-effekt` · `GPU-fläkthastighet` · `RAM-användning` · `vätsketemperatur`
+`CPU-temperatur` · `CPU-belastning` · `CPU-frekvens` · `CPU-effekt` · `CPU-fläkthastighet` · `GPU-temperatur` · `GPU-belastning` · `GPU-frekvens` · `GPU-effekt` · `GPU-fläkthastighet` · `RAM-användning` · `vätsketemperatur` · `CPU- + GPU-effekt` · `CPU- och GPU-namn`
 
 System med flera GPU:er kan automatiskt välja den aktiva GPU:n eller använda en bestämd GPU. Webbläsarredigeraren visar även exempelvärden när NZXT CAM API inte är tillgängligt, så layouter kan fortfarande skapas och förhandsgranskas.
 
@@ -176,9 +201,11 @@ System med flera GPU:er kan automatiskt välja den aktiva GPU:n eller använda e
 Använd en solid färg eller gradient som bas och lägg sedan till medier från:
 
 - Lokala PNG-, JPG-, GIF-, WebP- eller MP4-filer
+- Animerade GIF:ar från GIPHY
 - Direkta bild- och video-URL:er
 - YouTube-videor
 - Pinterest-medielänkar
+- Färdiga designer från Explore
 
 Bakgrundsmedier kan placeras, skalas, passas in och kombineras med valfri överläggslayout. Lokala filer lagras i IndexedDB och laddas inte upp av NZXT-ESC.
 
@@ -187,9 +214,16 @@ Bakgrundsmedier kan placeras, skalas, passas in och kombineras med valfri överl
 - Spara och organisera upp till **20 egna presets** i det lokala Library.
 - Bygg varje preset med upp till **40 överläggselement**.
 - Importera och exportera redigerbara presetfiler för säkerhetskopiering eller delning.
-- Bläddra bland communityskapade layouter via **Explore**.
-- Lägg till ett Explore-preset i Library, anpassa det och gör det till ditt eget.
+- Upptäck communityns layouter i **Explore**, med urvalen Trendar och Populär.
+- Gilla designerna du tycker om och öppna detaljvyn innan du lägger till dem.
+- Lägg till en preset från Explore, anpassa varje del och gör den till din egen.
+- **Dela med communityn:** skicka in din egen preset för granskning och följ statusen i din lista över inskick.
+- Upptäck nedladdningsbara designer i [NZXT Kraken LCD Preset-galleriet](https://nzxt-esc.com/gallery/).
 - Håll redigering och Kraken-rendering synkroniserade mellan de två NZXT CAM-vyerna.
+
+### Inbyggd vägledning
+
+Korta "Så använder du"-tips och guider finns direkt i editorn, kopplade till elementet du har markerat, så att du lär dig varje verktyg medan du skapar.
 
 ## Now Playing och ljudvisualiserare
 
@@ -197,9 +231,10 @@ Den valfria Windows-klienten [NowPlaying.WebSocket](https://github.com/mrgogo7/N
 
 Använd den för att lägga till:
 
-- **Albumbild** aktuellt omslag med kontroller för storlek, kantlinje och hörn
-- **Now Playing-text** titel, artist eller album med rullning för lång text
-- **Ljudvisualiserare** anpassningsbara spektrum- och vågformsvisualiseringar i realtid
+- **Omslagsbild** omslaget till aktuellt spår i fem stilar, med effekter och ring
+- **Nu spelas text** titel, artist eller album med rullande text för långa namn
+- **Förloppsgrafik** förloppet för spåret som spelas i många stilar
+- **Visualizer-staplar, -våg och -cirkel** anpassningsbara spektrum- och vågformseffekter i realtid
 
 Integrationen är inte begränsad till Spotify. Kompanjonappen läser kompatibla Windows-mediesessioner och systemljud från webbläsare, mediespelare och andra appar.
 
@@ -305,6 +340,20 @@ Nej. NowPlaying.WebSocket använder kompatibla Windows-mediesessioner och system
 <summary><strong>Kan communitypresets redigeras?</strong></summary>
 
 Ja. Presets som importeras från Explore är helt redigerbara efter att de lagts till i Library.
+
+</details>
+
+<details>
+<summary><strong>Kan jag dela min egen layout?</strong></summary>
+
+Ja. Använd **Dela med communityn** i editorn för att skicka in din preset för granskning. Godkända designer visas i Explore och i [Preset-galleriet](https://nzxt-esc.com/gallery/).
+
+</details>
+
+<details>
+<summary><strong>Varifrån hämtar Väder-elementet sina data?</strong></summary>
+
+Lägg till ett Väder-element och ange din stad en gång. NZXT-ESC visar sedan aktuellt väder och prognosen för den staden på din Kraken-skärm.
 
 </details>
 

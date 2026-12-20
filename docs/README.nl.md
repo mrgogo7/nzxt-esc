@@ -2,7 +2,7 @@
 
 ### Geavanceerde editor voor schermindeling en aanpassing voor NZXT Kraken AIO
 
-Maak volledig bewerkbare NZXT Kraken LCD-indelingen met versleepbare sensoroverlays, aangepaste lettertypen, afbeeldingen, GIF's, APNG, MP4, WebM-video, klokken, grafieken, Now Playing-gegevens en geluidsreactieve visuals die live worden weergegeven via **NZXT CAM Web Integration**.
+Pas je NZXT Kraken-lcd aan met drag-and-drop-indelingen, CPU-/GPU-temperaturen en systeemgegevens, sensorgrafieken, live weer, afbeeldingen, GIF's, video's, klokken, datums, aftellers, Now Playing, hoesafbeeldingen en audiovisualizers via **NZXT CAM Web Integration**.
 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
@@ -29,7 +29,7 @@ Als NZXT-ESC je setup heeft verbeterd, kun je de verdere ontwikkeling ondersteun
 
 ## NZXT Kraken LCD aanpassen zonder vaste indelingen
 
-NZXT-ESC verandert het NZXT Kraken-display in een vrij canvas. Bouw een eigen LCD-scherm door elke sensor, grafiek, klok, afbeelding of media-element precies te plaatsen waar je wilt. Vergroot, verklein, roteer, herschik, hernoem, vergrendel en style elementen terwijl je het resultaat live via NZXT CAM ziet bijwerken.
+NZXT-ESC maakt van het NZXT Kraken-scherm een vrij canvas. Plaats elke sensor, grafiek, klok, weerweergave, afbeelding of mediaelement precies waar jij wilt. Wijzig grootte, draai, volgorde, naam, vergrendeling en stijl direct in het voorbeeld en zie het resultaat live in NZXT CAM.
 
 De hoofdeditor vereist **geen account** en **geen afzonderlijke installatie voor eindgebruikers**. Presets en lokale media blijven in de browseropslag. Optionele muziekoverlays gebruiken de lokale Windows-companionapp [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSocket).
 
@@ -141,33 +141,58 @@ NZXT-ESC past de indeling automatisch aan de resolutie, grootte en vorm van het 
 | Mogelijkheid | Wat je eraan hebt |
 |---|---|
 | **Vrije indelingseditor** | Versleep, schaal, roteer, rangschik in lagen, vergrendel, hernoem en positioneer elk element nauwkeurig. |
+| **Snel bewerken in het voorbeeld** | Dubbelklik op een element om het uiterlijk ter plekke aan te passen, of gebruik de werkbalk naast het geselecteerde element. |
 | **Live NZXT CAM-sensordata** | Maak aangepaste weergaven voor CPU, GPU, RAM, vloeistoftemperatuur, vermogen, frequentie en ventilatorsnelheid. |
-| **Geavanceerde grafieken** | Combineer radiale, lineaire, cirkelvormige en historische sensorgrafieken in één indeling. |
-| **Geanimeerde achtergronden** | Gebruik kleuren, verlopen, lokale afbeeldingen, GIF's, MP4-video, directe media-URL's, YouTube en Pinterest. |
-| **Now Playing-integratie** | Toon albumillustraties, nummerinformatie en geluidsreactieve visuals vanuit een lokale Windows-client. |
-| **Explore en Library** | Importeer communitypresets, bewerk elk onderdeel, organiseer favorieten en beheer je eigen lokale collectie. |
+| **Sensorgrafieken in veel stijlen** | Combineer radiale, balk-, cirkel-, driehoek- en geschiedenisgrafieken in één indeling. |
+| **Kleuren die je sensoren volgen** | Laat tekst, sensorwaarden, pictogrammen en grafieken van kleur veranderen als temperatuur en belasting stijgen. |
+| **Live weer** | Toon actuele omstandigheden, temperatuur en een meerdaagse verwachting voor jouw stad. |
+| **Klokken, datums en timers** | Digitale en analoge klokken, eigen datumnotaties, aftellen en optellen. |
+| **Geanimeerde achtergronden** | Gebruik kleuren, verlopen, lokale afbeeldingen, GIF's, MP4-video, GIPHY, directe media-URL's, YouTube en Pinterest. |
+| **Now Playing-integratie** | Toon hoesafbeelding, trackinfo, trackvoortgang en geluidsreactieve visuals via een lokale Windows-client. |
+| **Explore en Library** | Blader door community-presets, like je favorieten, bewerk elk onderdeel en beheer je eigen collectie. |
+| **Delen met de community** | Stuur je eigen indeling in ter beoordeling en zie hem gepubliceerd in Explore en in de Preset-galerij. |
 | **Lokale opslag voorop** | Presets gebruiken LocalStorage; lokale media gebruiken IndexedDB en blijven op je apparaat. |
 | **Meertalige editor** | Gebruik de interface in 25 ondersteunde talen. |
 
 ### Overlay-elementen
 
-De huidige editor groepeert overlay-elementen in vier duidelijke categorieën:
+Het menu Overlay toevoegen deelt de elementen in vier duidelijke categorieën in:
 
 | Inhoud | Gegevens | Tijd | Audio |
 |---|---|---|---|
-| Tekst | Sensor | Digitale klok | Albumhoes |
-| Vorm | Radiale grafiek | Analoge klok | Now Playing-tekst |
-| Pictogram | Lineaire grafiek | Datum | Audiovisualizer |
-| Sticker | Cirkelgrafiek |  |  |
-| Afbeelding | Sensorgrafiek |  |  |
+| Tekst | Sensor | Klok | Hoesafbeelding |
+| Vorm | Weer | Analoge klok | Nu afspelende tekst |
+| Pictogram | Radiale Grafiek | Datum | Voortgangsgrafiek |
+| Sticker | Balkgrafiek | Aftellen | Visualizer-balken |
+| Afbeeldingen & GIF's | Cirkelgrafiek | Optellen | Visualizer-golf |
+|  | Sensorgrafiek |  | Visualizer-cirkel |
+|  | Driehoekgrafiek |  |  |
 
-Waar mogelijk gebruiken alle elementen dezelfde visuele workflow: selecteer het element in de preview of lagenlijst en pas daarna positie, grootte, rotatie, volgorde, stijl en typespecifieke instellingen aan.
+- **Tekst** titels, labels en bijschriften met Google Fonts, verloopvulling, omlijning en schaduw.
+- **Vorm** panelen, scheidingslijnen en kaders met vulling, verloop, rand en zacht licht.
+- **Pictogram** een grote, doorzoekbare pictogrammenbibliotheek.
+- **Sticker** zoek en plaats geanimeerde stickers van GIPHY.
+- **Afbeeldingen & GIF's** gebruik een afbeelding als achtergrond op volledig scherm of als vrij te plaatsen voorgrondafbeelding.
+- **Sensor** elke live hardwarewaarde, met volledige controle over eenheden en notatie.
+- **Weer** temperatuur, omstandigheden, gevoelstemperatuur, maximum en minimum, luchtvochtigheid, wind, kans op regen, UV-index, luchtdruk, zonsopkomst en zonsondergang, voor nu, vandaag, morgen of de komende dagen.
+- **Radiale Grafiek, Balkgrafiek, Cirkelgrafiek en Driehoekgrafiek** live sensormeters in veel stijlen, met verlopen, randen, schaduwen en instelbare segmenten.
+- **Sensorgrafiek** een live geschiedenisgrafiek van een sensor.
+- **Aftellen en Optellen** de tijd tot een datum (of de volgende herhaling ervan) en de tijd sinds een startdatum.
+- **Hoesafbeelding** de hoes van de spelende track in vijf stijlen, met effecten en een ring.
+- **Voortgangsgrafiek** de voortgang van de spelende track in veel stijlen.
+- **Visualizer-balken, -golf en -cirkel** realtime audiospectrum-visuals.
+
+Waar mogelijk gebruiken alle elementen dezelfde visuele workflow: selecteer het element in de preview of lagenlijst en pas daarna positie, grootte, rotatie, volgorde, stijl en typespecifieke instellingen aan. Een eigen Lagen-paneel houdt alle elementen en de achtergrond overzichtelijk: vinden, tonen, verbergen en herschikken.
+
+### Kleuren die je sensoren volgen
+
+Tekst-, Sensor-, Pictogram- en grafiekelementen kunnen hun kleur uit een live sensorwaarde halen. Kies een kant-en-klare schaal zoals Klassiek, IJs en vuur, Van wit naar rood of Neon, of maak je eigen schaal: voeg kleurpunten toe, sleep ze op hun plek en kies vloeiende of getrapte overgangen. Zo blijft een CPU-waarde ijsblauw in rust en kleurt hij rood onder belasting, zonder extra instellingen.
 
 ### Hardwaremonitoring
 
 Maak live-indelingen met beschikbare NZXT CAM-monitoringgegevens, waaronder:
 
-`CPU-temperatuur` · `CPU-belasting` · `CPU-frequentie` · `CPU-vermogen` · `CPU-ventilatorsnelheid` · `GPU-temperatuur` · `GPU-belasting` · `GPU-frequentie` · `GPU-vermogen` · `GPU-ventilatorsnelheid` · `RAM-gebruik` · `vloeistoftemperatuur`
+`CPU-temperatuur` · `CPU-belasting` · `CPU-frequentie` · `CPU-vermogen` · `CPU-ventilatorsnelheid` · `GPU-temperatuur` · `GPU-belasting` · `GPU-frequentie` · `GPU-vermogen` · `GPU-ventilatorsnelheid` · `RAM-gebruik` · `vloeistoftemperatuur` · `CPU- + GPU-vermogen` · `CPU- en GPU-namen`
 
 Systemen met meerdere GPU's kunnen automatisch de actieve GPU selecteren of een specifieke GPU gebruiken. De browsereditor toont ook voorbeeldwaarden wanneer de NZXT CAM API niet beschikbaar is, zodat indelingen nog steeds kunnen worden ontworpen en bekeken.
 
@@ -176,9 +201,11 @@ Systemen met meerdere GPU's kunnen automatisch de actieve GPU selecteren of een 
 Gebruik een effen kleur of verloop als basis en voeg vervolgens media toe uit:
 
 - Lokale PNG-, JPG-, GIF-, WebP- of MP4-bestanden
+- Geanimeerde GIF's van GIPHY
 - Directe afbeeldings- en video-URL's
 - YouTube-video's
 - Pinterest-medialinks
+- Kant-en-klare ontwerpen uit Explore
 
 Achtergrondmedia kunnen worden gepositioneerd, geschaald, passend gemaakt en gecombineerd met elke overlay-indeling. Lokale bestanden worden opgeslagen in IndexedDB en niet door NZXT-ESC geüpload.
 
@@ -187,9 +214,16 @@ Achtergrondmedia kunnen worden gepositioneerd, geschaald, passend gemaakt en gec
 - Sla maximaal **20 aangepaste presets** op en organiseer ze in de lokale Library.
 - Bouw elke preset met maximaal **40 overlay-elementen**.
 - Importeer en exporteer bewerkbare presetbestanden voor back-up of delen.
-- Blader door door de community gemaakte indelingen via **Explore**.
-- Voeg een Explore-preset toe aan de Library, pas hem aan en maak hem eigen.
+- Ontdek community-indelingen in **Explore**, met Trending- en Populair-selecties.
+- Like de ontwerpen die je mooi vindt en bekijk ze in de detailweergave voordat je ze toevoegt.
+- Voeg een Explore-preset toe, pas elk onderdeel aan en maak hem helemaal van jou.
+- **Delen met de community:** stuur je eigen preset in ter beoordeling en volg de status in je lijst met inzendingen.
+- Ontdek downloadbare ontwerpen in de [NZXT Kraken LCD Preset-galerij](https://nzxt-esc.com/gallery/).
 - Houd bewerking en Kraken-rendering gesynchroniseerd tussen de twee NZXT CAM-weergaven.
+
+### Hulp in de editor
+
+Korte "Hoe gebruik je dit"-tips en tutorials staan direct in de editor, gekoppeld aan het geselecteerde element, zodat je elk hulpmiddel leert kennen terwijl je ontwerpt.
 
 ## Now Playing en audiovisualizer
 
@@ -197,9 +231,10 @@ De optionele Windows-client [NowPlaying.WebSocket](https://github.com/mrgogo7/No
 
 Gebruik deze om toe te voegen:
 
-- **Albumhoes** huidige illustratie met instellingen voor grootte, rand en hoeken
-- **Now Playing-tekst** titel, artiest of album met scrollen voor lange tekst
-- **Audiovisualizer** aanpasbare realtime spectrum- en golfvormvisualisaties
+- **Hoesafbeelding** de hoes van de huidige track in vijf stijlen, met effecten en een ring
+- **Nu afspelende tekst** titel, artiest of album met scrollende tekst voor lange namen
+- **Voortgangsgrafiek** de voortgang van de spelende track in veel stijlen
+- **Visualizer-balken, -golf en -cirkel** aanpasbare realtime spectrum- en golfvormvisuals
 
 De integratie is niet beperkt tot Spotify. De companionapp leest ondersteunde Windows-mediasessies en systeemgeluid uit browsers, mediaspelers en andere apps.
 
@@ -305,6 +340,20 @@ Nee. NowPlaying.WebSocket gebruikt ondersteunde Windows-mediasessies en systeemg
 <summary><strong>Kunnen communitypresets worden bewerkt?</strong></summary>
 
 Ja. Presets die vanuit Explore zijn geïmporteerd, zijn volledig bewerkbaar nadat ze aan de Library zijn toegevoegd.
+
+</details>
+
+<details>
+<summary><strong>Kan ik mijn eigen indeling delen?</strong></summary>
+
+Ja. Gebruik **Delen met de community** in de editor om je preset ter beoordeling in te sturen. Goedgekeurde ontwerpen verschijnen in Explore en in de [Preset-galerij](https://nzxt-esc.com/gallery/).
+
+</details>
+
+<details>
+<summary><strong>Waar haalt het Weer-element zijn gegevens vandaan?</strong></summary>
+
+Voeg een Weer-element toe en vul één keer je stad in. NZXT-ESC toont dan de actuele omstandigheden en de verwachting voor die stad op je Kraken-scherm.
 
 </details>
 

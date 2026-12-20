@@ -2,7 +2,7 @@
 
 ### Erweiterter Layout-Editor zur Bildschirm­anpassung für NZXT Kraken AIO
 
-Erstelle vollständig bearbeitbare NZXT-Kraken-LCD-Layouts mit Drag-and-drop-Sensor-Overlays, eigenen Schriftarten, Bildern, GIFs, APNG, MP4- und WebM-Videos, Uhren, Diagrammen, Now-Playing-Daten und soundreaktiven Visualisierungen, die über **NZXT CAM Web Integration** live dargestellt werden.
+Gestalte dein NZXT Kraken LCD mit Drag-and-Drop-Layouts, CPU-/GPU-Temperaturen und Systemwerten, Sensorgrafiken, Live-Wetter, Bildern, GIFs, Videos, Uhren, Datumsanzeigen, Countdowns, Now Playing, Cover-Bildern und Audio-Visualizern, live dargestellt über **NZXT CAM Web Integration**.
 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
@@ -29,7 +29,7 @@ Wenn NZXT-ESC dein Setup verbessert hat, kannst du die weitere Entwicklung unter
 
 ## NZXT-Kraken-LCD-Anpassung ohne feste Layouts
 
-NZXT-ESC verwandelt das NZXT-Kraken-Display in eine frei gestaltbare Arbeitsfläche. Erstelle einen eigenen LCD-Bildschirm, indem du jeden Sensor, jede Grafik, Uhr, jedes Bild oder Medienelement genau dort platzierst, wo du es möchtest. Ändere Größe und Drehung, sortiere, benenne um, sperre und gestalte Elemente, während das Ergebnis über NZXT CAM live aktualisiert wird.
+NZXT-ESC verwandelt das NZXT-Kraken-Display in eine frei gestaltbare Leinwand. Platziere jeden Sensor, jede Grafik, Uhr, Wetteranzeige, jedes Bild und Medienelement genau dort, wo du es haben willst. Ändere Größe, Drehung, Reihenfolge, Namen, Sperre und Stil direkt in der Vorschau und sieh das Ergebnis live in NZXT CAM.
 
 Der Haupteditor erfordert **kein Konto** und **keine separate Installation für Endnutzer**. Presets und lokale Medien bleiben im Browser-Speicher. Optionale Musik-Overlays verwenden die lokale Windows-Begleitanwendung [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSocket).
 
@@ -141,33 +141,58 @@ NZXT-ESC passt das Layout automatisch an die über die NZXT-CAM-API gemeldete Kr
 | Funktion | Dein Vorteil |
 |---|---|
 | **Frei gestaltbarer Layout-Editor** | Verschiebe, skaliere, drehe, schichte, sperre, benenne um und positioniere jedes Element präzise. |
+| **Schnelles Bearbeiten in der Vorschau** | Doppelklicke ein Element, um sein Aussehen direkt anzupassen, oder nutze die Werkzeugleiste neben dem ausgewählten Element. |
 | **Live-Sensordaten aus NZXT CAM** | Erstelle eigene Anzeigen für CPU, GPU, RAM, Flüssigkeitstemperatur, Leistung, Frequenz und Lüfterdrehzahl. |
-| **Erweiterte Grafiken** | Kombiniere radiale, lineare, kreisförmige und historische Sensorgrafiken in einem Layout. |
-| **Animierte Hintergründe** | Nutze Farben, Verläufe, lokale Bilder, GIFs, MP4-Videos, direkte Medien-URLs sowie YouTube- und Pinterest-Quellen. |
-| **Now-Playing-Integration** | Zeige Albumcover, Titelinformationen und soundreaktive Visualisierungen von einem lokalen Windows-Client an. |
-| **Explore und Library** | Importiere Community-Presets, bearbeite jedes Detail, organisiere Favoriten und verwalte deine lokale Preset-Sammlung. |
+| **Sensorgrafiken in vielen Stilen** | Kombiniere radiale, Balken-, Kreis-, Dreiecks- und Verlaufsgrafiken in einem Layout. |
+| **Farben, die deinen Sensoren folgen** | Lass Texte, Sensorwerte, Symbole und Grafiken die Farbe wechseln, wenn Temperatur und Auslastung steigen. |
+| **Live-Wetter** | Zeige aktuelle Bedingungen, Temperatur und eine Vorhersage für mehrere Tage für deine Stadt. |
+| **Uhren, Datum und Timer** | Digitale und analoge Uhren, eigene Datumsformate, Countdowns und Count-ups. |
+| **Animierte Hintergründe** | Nutze Farben, Verläufe, lokale Bilder, GIFs, MP4-Videos, GIPHY, direkte Medien-URLs, YouTube und Pinterest. |
+| **Now-Playing-Integration** | Zeige Cover-Bild, Titelinfos, Titelfortschritt und klangreaktive Visuals über einen lokalen Windows-Client. |
+| **Explore und Library** | Stöbere in Community-Presets, like deine Favoriten, bearbeite jedes Detail und pflege deine eigene Preset-Sammlung. |
+| **Mit der Community teilen** | Reiche dein eigenes Layout zur Prüfung ein und sieh es in Explore und in der Preset-Galerie veröffentlicht. |
 | **Lokale Speicherung zuerst** | Presets verwenden LocalStorage; lokale Medien werden in IndexedDB gespeichert und bleiben auf deinem Gerät. |
 | **Mehrsprachiger Editor** | Nutze die Oberfläche in 25 unterstützten Sprachen. |
 
 ### Overlay-Elemente
 
-Der aktuelle Editor gruppiert Overlay-Elemente in vier übersichtliche Kategorien:
+Das Menü „Overlay hinzufügen“ ordnet die Elemente in vier klare Kategorien:
 
 | Inhalt | Daten | Zeit | Audio |
 |---|---|---|---|
-| Text | Sensor | Digitaluhr | Albumcover |
-| Form | Radialgrafik | Analoguhr | Now-Playing-Text |
-| Symbol | Lineargrafik | Datum | Audio-Visualizer |
-| Sticker | Kreisgrafik |  |  |
-| Bild | Sensorverlauf |  |  |
+| Text | Sensor | Uhr | Cover-Bild |
+| Form | Wetter | Analoge Uhr | Jetzt-Läuft-Text |
+| Symbol | Radiale Grafik | Datum | Fortschrittsgrafik |
+| Sticker | Balkengrafik | Countdown | Visualizer-Balken |
+| Bilder & GIFs | Kreisgrafik | Count-up | Visualizer-Welle |
+|  | Sensor-Diagramm |  | Visualizer-Kreis |
+|  | Dreiecksgrafik |  |  |
 
-Wo immer möglich, verwenden alle Elemente denselben visuellen Arbeitsablauf: Wähle ein Element in der Vorschau oder Ebenenliste aus und passe anschließend Position, Größe, Drehung, Reihenfolge, Stil und typspezifische Einstellungen an.
+- **Text** Titel, Beschriftungen und Untertitel mit Google Fonts, Verlaufsfüllung, Kontur und Schatten.
+- **Form** Panels, Trenner und Rahmen mit Füllung, Verlauf, Rand und weichem Licht.
+- **Symbol** eine große, durchsuchbare Symbolbibliothek.
+- **Sticker** animierte Sticker von GIPHY suchen und platzieren.
+- **Bilder & GIFs** ein Bild als Vollbild-Hintergrund oder als frei platzierbares Vordergrundbild nutzen.
+- **Sensor** jeder Live-Hardwarewert mit voller Kontrolle über Einheiten und Format.
+- **Wetter** Temperatur, Bedingungen, gefühlte Temperatur, Höchst- und Tiefstwert, Luftfeuchtigkeit, Wind, Regenwahrscheinlichkeit, UV-Index, Luftdruck, Sonnenauf- und -untergang, für jetzt, heute, morgen oder die nächsten Tage.
+- **Radiale Grafik, Balkengrafik, Kreisgrafik und Dreiecksgrafik** Live-Sensoranzeigen in vielen Stilen, mit Verläufen, Rändern, Schatten und einstellbaren Segmenten.
+- **Sensor-Diagramm** ein Live-Verlaufsdiagramm eines Sensors.
+- **Countdown und Count-up** die Zeit bis zu einem Datum (oder seiner nächsten Wiederholung) und die Zeit seit einem Startdatum.
+- **Cover-Bild** das Cover des laufenden Titels in fünf Stilen, mit Effekten und Ring.
+- **Fortschrittsgrafik** der Fortschritt des laufenden Titels in vielen Stilen.
+- **Visualizer-Balken, -Welle und -Kreis** Audiospektrum in Echtzeit.
+
+Wo immer möglich, verwenden alle Elemente denselben visuellen Arbeitsablauf: Wähle ein Element in der Vorschau oder Ebenenliste aus und passe anschließend Position, Größe, Drehung, Reihenfolge, Stil und typspezifische Einstellungen an. Ein eigenes Ebenen-Panel hält alle Elemente und den Hintergrund übersichtlich: finden, ein- und ausblenden, neu anordnen.
+
+### Farben, die deinen Sensoren folgen
+
+Text-, Sensor-, Symbol- und Grafikelemente können ihre Farbe aus einem Live-Sensorwert beziehen. Wähle eine fertige Skala wie Klassisch, Eis und Feuer, Von Weiß zu Rot oder Neon, oder baue deine eigene: Farbstopps hinzufügen, an die richtige Stelle ziehen und weiche oder gestufte Übergänge wählen. So bleibt eine CPU-Anzeige im Leerlauf eisblau und wird unter Last rot, ganz ohne zusätzliche Einrichtung.
 
 ### Hardware-Überwachung
 
 Erstelle Live-Layouts mit den verfügbaren Überwachungsdaten von NZXT CAM, darunter:
 
-`CPU-Temperatur` · `CPU-Auslastung` · `CPU-Frequenz` · `CPU-Leistung` · `CPU-Lüfterdrehzahl` · `GPU-Temperatur` · `GPU-Auslastung` · `GPU-Frequenz` · `GPU-Leistung` · `GPU-Lüfterdrehzahl` · `RAM-Auslastung` · `Flüssigkeitstemperatur`
+`CPU-Temperatur` · `CPU-Auslastung` · `CPU-Frequenz` · `CPU-Leistung` · `CPU-Lüfterdrehzahl` · `GPU-Temperatur` · `GPU-Auslastung` · `GPU-Frequenz` · `GPU-Leistung` · `GPU-Lüfterdrehzahl` · `RAM-Auslastung` · `Flüssigkeitstemperatur` · `CPU- + GPU-Leistung` · `CPU- und GPU-Namen`
 
 Systeme mit mehreren GPUs können automatisch die aktive GPU auswählen oder eine bestimmte GPU verwenden. Wenn die NZXT-CAM-API nicht verfügbar ist, stellt der Browser-Editor außerdem Beispieldaten bereit, sodass Layouts weiterhin entworfen und in der Vorschau angezeigt werden können.
 
@@ -176,9 +201,11 @@ Systeme mit mehreren GPUs können automatisch die aktive GPU auswählen oder ein
 Nutze eine Vollfarbe oder einen Verlauf als Basis und füge Medien aus folgenden Quellen hinzu:
 
 - Lokale PNG-, JPG-, GIF-, WebP- oder MP4-Dateien
+- Animierte GIFs von GIPHY
 - Direkte Bild- und Video-URLs
 - YouTube-Videos
 - Pinterest-Medienlinks
+- Fertige Designs aus Explore
 
 Hintergrundmedien können positioniert, skaliert, angepasst und mit jedem Overlay-Layout kombiniert werden. Lokale Dateien werden in IndexedDB gespeichert und nicht von NZXT-ESC hochgeladen.
 
@@ -187,9 +214,16 @@ Hintergrundmedien können positioniert, skaliert, angepasst und mit jedem Overla
 - Speichere und organisiere bis zu **20 eigene Presets** in der lokalen Library.
 - Erstelle jedes Preset mit bis zu **40 Overlay-Elementen**.
 - Importiere und exportiere bearbeitbare Preset-Dateien zur Sicherung oder zum Teilen.
-- Durchsuche von der Community erstellte Layouts über **Explore**.
-- Füge ein Explore-Preset zur Library hinzu, passe es an und mache es zu deinem eigenen.
+- Entdecke Community-Layouts in **Explore**, mit Im-Trend- und Beliebt-Auswahl.
+- Like die Designs, die dir gefallen, und sieh sie dir vor dem Hinzufügen in der Detailansicht an.
+- Füge ein Explore-Preset hinzu, passe jedes Detail an und mach es zu deinem eigenen.
+- **Mit der Community teilen:** Reiche dein eigenes Preset zur Prüfung ein und verfolge den Status in deiner Einreichungsliste.
+- Entdecke herunterladbare Designs in der [NZXT Kraken LCD Preset-Galerie](https://nzxt-esc.com/gallery/).
 - Halte Bearbeitung und Kraken-Rendering zwischen den beiden NZXT-CAM-Ansichten synchron.
+
+### Hilfe direkt im Editor
+
+Kurze „So funktioniert's“-Tipps und Tutorials sitzen direkt im Editor und passen sich dem ausgewählten Element an, damit du jedes Werkzeug beim Gestalten kennenlernst.
 
 ## Now Playing und Audio-Visualizer
 
@@ -197,9 +231,10 @@ Der optionale Windows-Client [NowPlaying.WebSocket](https://github.com/mrgogo7/N
 
 Damit kannst du Folgendes hinzufügen:
 
-- **Albumcover** aktuelles Coverbild mit Größen-, Rahmen- und Eckensteuerung
-- **Now-Playing-Text** Titel, Künstler oder Album mit Lauftext für lange Inhalte
-- **Audio-Visualizer** anpassbare Echtzeit-Spektrum- und Wellenformvisualisierungen
+- **Cover-Bild** das Cover des laufenden Titels in fünf Stilen, mit Effekten und Ring
+- **Jetzt-Läuft-Text** Titel, Interpret oder Album mit Lauftext für lange Namen
+- **Fortschrittsgrafik** der Fortschritt des laufenden Titels in vielen Stilen
+- **Visualizer-Balken, -Welle und -Kreis** anpassbare Echtzeit-Spektrum- und Wellenform-Visuals
 
 Die Integration ist nicht auf Spotify beschränkt. Die Begleitanwendung liest unterstützte Windows-Mediensitzungen und die Systemaudioausgabe von Browsern, Mediaplayern und anderen Apps.
 
@@ -305,6 +340,20 @@ Nein. NowPlaying.WebSocket verwendet unterstützte Windows-Mediensitzungen und S
 <summary><strong>Können Community-Presets bearbeitet werden?</strong></summary>
 
 Ja. Aus Explore importierte Presets sind nach dem Hinzufügen zur Library vollständig bearbeitbar.
+
+</details>
+
+<details>
+<summary><strong>Kann ich mein eigenes Layout teilen?</strong></summary>
+
+Ja. Mit **Mit der Community teilen** im Editor reichst du dein Preset zur Prüfung ein. Freigegebene Designs erscheinen in Explore und in der [Preset-Galerie](https://nzxt-esc.com/gallery/).
+
+</details>
+
+<details>
+<summary><strong>Woher bekommt das Wetter-Element seine Daten?</strong></summary>
+
+Füge ein Wetter-Element hinzu und gib einmal deine Stadt ein. NZXT-ESC zeigt dann die aktuellen Bedingungen und die Vorhersage für diese Stadt auf deinem Kraken-Display.
 
 </details>
 

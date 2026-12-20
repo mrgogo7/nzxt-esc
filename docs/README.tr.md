@@ -2,7 +2,7 @@
 
 ### NZXT Kraken AIO için Gelişmiş Ekran Özelleştirme Düzen Editörü
 
-Sürükle-bırak sensör katmanları, özel yazı tipleri, görseller, GIF, APNG, MP4 ve WebM videolar, saatler, grafikler, Şimdi Çalıyor verileri ve sese duyarlı görsellerle tamamen düzenlenebilir NZXT Kraken LCD tasarımları oluşturun; sonuçları **NZXT CAM Web Integration** üzerinden canlı görüntüleyin.
+Sürükle-bırak düzenler, CPU/GPU sıcaklıkları ve sistem verileri, sensör grafikleri, canlı hava durumu, görseller, GIF’ler, videolar, saatler, tarihler, geri sayımlar, Şimdi Çalıyor bilgisi, kapak görselleri ve ses görselleştiricilerle NZXT Kraken LCD ekranınızı **NZXT CAM Web Integration** üzerinden özelleştirin.
 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
@@ -29,7 +29,7 @@ NZXT-ESC kurulumunuzu daha iyi hale getirdiyse geliştirme çalışmalarını de
 
 ## Sabit düzenler olmadan NZXT Kraken LCD özelleştirmesi
 
-NZXT-ESC, NZXT Kraken ekranını serbest biçimli bir tasarım alanına dönüştürür. Her sensörü, grafiği, saati, görseli veya medya öğesini tam istediğiniz noktaya yerleştirerek özel bir LCD ekran oluşturun. Öğeleri yeniden boyutlandırın, döndürün, sıralayın, yeniden adlandırın, kilitleyin ve biçimlendirin; sonucu NZXT CAM üzerinden anında izleyin.
+NZXT-ESC, NZXT Kraken ekranını serbest biçimli bir tasarım alanına dönüştürür. Her sensörü, grafiği, saati, hava durumunu, görseli veya medya öğesini tam istediğiniz noktaya yerleştirerek özel bir LCD ekran oluşturun. Öğeleri doğrudan önizleme üzerinde yeniden boyutlandırın, döndürün, sıralayın, yeniden adlandırın, kilitleyin ve biçimlendirin; sonucu NZXT CAM üzerinden anında izleyin.
 
 Ana editör için **hesap gerekmez** ve **son kullanıcıya yönelik ayrı bir kurulum yoktur**. Preset’ler ve yerel medya tarayıcı depolamasında kalır. İsteğe bağlı müzik katmanları, yerel [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSocket) Windows yardımcı uygulamasını kullanır.
 
@@ -140,34 +140,59 @@ NZXT-ESC, NZXT CAM API üzerinden bildirilen Kraken LCD çözünürlüğüne, bo
 
 | Yetenek | Size ne sağlar? |
 |---|---|
-| **Serbest biçimli düzen editörü** | Her öğeyi sürükleyin, yeniden boyutlandırın, döndürün, katmanlayın, kilitleyin, yeniden adlandırın ve hassas biçimde konumlandırın. |
+| **Serbest biçimli düzen editörü** | Her öğeyi büyük ve canlı önizleme üzerinde sürükleyin, yeniden boyutlandırın, döndürün, katmanlayın, kilitleyin, yeniden adlandırın ve hassas biçimde konumlandırın. |
+| **Önizleme üzerinde hızlı düzenleme** | Bir öğeye çift tıklayarak görünümünü yerinde değiştirin ya da seçili öğenin yanında açılan araç çubuğunu kullanın. |
 | **Canlı NZXT CAM sensör verileri** | CPU, GPU, RAM, sıvı sıcaklığı, güç, frekans ve fan hızı için özel ekranlar oluşturun. |
-| **Gelişmiş grafikler** | Radyal, doğrusal, dairesel ve geçmiş sensör grafiklerini tek tasarımda birleştirin. |
-| **Animasyonlu arka planlar** | Renkler, degradeler, yerel görseller, GIF’ler, MP4 videolar, doğrudan medya URL’leri, YouTube ve Pinterest kaynaklarını kullanın. |
-| **Şimdi Çalıyor entegrasyonu** | Yerel Windows istemcisinden albüm kapağı, parça bilgileri ve sese duyarlı görseller gösterin. |
-| **Explore ve Library** | Topluluk preset’lerini içe aktarın, her bölümünü düzenleyin, favorileri yönetin ve kendi yerel preset koleksiyonunuzu oluşturun. |
+| **Birçok stilde sensör grafikleri** | Radyal, çubuk, daire, üçgen ve geçmiş grafiklerini tek tasarımda birleştirin. |
+| **Sensörlere göre değişen renkler** | Sıcaklık ve yük arttıkça metinlerin, sensör değerlerinin, ikonların ve grafiklerin rengi de değişsin. |
+| **Canlı hava durumu** | Şehrinizin anlık durumunu, sıcaklığını ve birkaç günlük tahminini gösterin. |
+| **Saatler, tarihler ve sayaçlar** | Dijital ve analog saatler, özel tarih biçimleri, geri sayım ve ileri sayım. |
+| **Animasyonlu arka planlar** | Renkler, degradeler, yerel görseller, GIF’ler, MP4 videolar, GIPHY, doğrudan medya URL’leri, YouTube ve Pinterest kaynaklarını kullanın. |
+| **Şimdi Çalıyor entegrasyonu** | Yerel Windows istemcisinden kapak görseli, parça bilgisi, parça ilerlemesi ve sese duyarlı görseller gösterin. |
+| **Explore ve Library** | Topluluk preset’lerine göz atın, beğendiklerinizi işaretleyin, her bölümünü düzenleyin ve kendi preset koleksiyonunuzu oluşturun. |
+| **Toplulukla paylaşın** | Kendi tasarımınızı incelemeye gönderin; onaylanınca Explore’da ve Preset Galerisi’nde yayınlansın. |
 | **Önce yerel depolama** | Preset’ler LocalStorage kullanır; yerel medya IndexedDB’de tutulur ve cihazınızdan ayrılmaz. |
 | **Çok dilli editör** | Arayüzü desteklenen 25 dilde kullanın. |
 
 ### Overlay öğeleri
 
-Güncel editör, overlay öğelerini dört anlaşılır kategoride gruplandırır:
+Overlay ekle menüsü öğeleri dört anlaşılır kategoride toplar:
 
 | İçerik | Veri | Zaman | Ses |
 |---|---|---|---|
-| Metin | Sensör | Dijital Saat | Albüm Kapağı |
-| Şekil | Radyal Grafik | Analog Saat | Şimdi Çalıyor Metni |
-| İkon | Doğrusal Grafik | Tarih | Ses Görselleştirici |
-| Çıkartma | Daire Grafik |  |  |
-| Görsel | Sensör Grafiği |  |  |
+| Metin | Sensör | Saat | Kapak Görseli |
+| Şekil | Hava Durumu | Analog Saat | Çalan Müzik Metni |
+| İkon | Radial Graphic | Tarih | İlerleme Grafiği |
+| Sticker | Çubuk Grafik | Geri Sayım | Görselleştirici Çubuklar |
+| Görsel ve GIF’ler | Circle Graphic | İleri Sayım | Görselleştirici Dalga |
+|  | Sensör Grafiği |  | Görselleştirici Daire |
+|  | Üçgen Grafik |  |  |
 
-Mümkün olan her yerde tüm öğeler aynı görsel çalışma akışını kullanır: öğeyi önizlemede veya katman listesinde seçin; ardından konumunu, boyutunu, dönüşünü, sırasını, stilini ve türe özel ayarlarını değiştirin.
+- **Metin** Google Fonts, degrade dolgu, dış çizgi ve gölgeyle başlıklar, etiketler ve açıklamalar.
+- **Şekil** dolgu, degrade, kenarlık ve yumuşak ışıkla paneller, ayraçlar ve çerçeveler.
+- **İkon** sembol ve işaretler için aranabilir geniş bir ikon kütüphanesi.
+- **Sticker** GIPHY’den animasyonlu sticker arayıp yerleştirin.
+- **Görsel ve GIF’ler** bir görseli tam ekran arka plan ya da serbest konumlu ön plan görseli olarak kullanın.
+- **Sensör** birim ve biçim üzerinde tam kontrolle herhangi bir canlı donanım değeri.
+- **Hava Durumu** sıcaklık, durum, hissedilen, en yüksek ve en düşük, nem, rüzgâr, yağış ihtimali, UV indeksi, basınç, gün doğumu ve gün batımı; şimdi, bugün, yarın veya önümüzdeki günler için.
+- **Radial Graphic, Çubuk Grafik, Circle Graphic ve Üçgen Grafik** degrade, kenarlık, gölge ve ayarlanabilir parçalarla birçok stilde canlı sensör göstergeleri.
+- **Sensör Grafiği** canlı sensör geçmişi grafiği.
+- **Geri Sayım ve İleri Sayım** bir tarihe (ya da bir sonraki tekrarına) kalan süre ve bir başlangıç tarihinden bu yana geçen süre.
+- **Kapak Görseli** çalan parçanın kapağı, efektler ve halkayla beş stilde.
+- **İlerleme Grafiği** çalan parçanın ilerlemesi, birçok stilde.
+- **Görselleştirici Çubuklar, Dalga ve Daire** gerçek zamanlı ses spektrumu görselleri.
+
+Mümkün olan her yerde tüm öğeler aynı görsel çalışma akışını kullanır: öğeyi önizlemede veya katman listesinde seçin; ardından konumunu, boyutunu, dönüşünü, sırasını, stilini ve türe özel ayarlarını değiştirin. Ayrı bir Katmanlar paneli tüm öğeleri ve arka planı kolayca bulmanızı, gösterip gizlemenizi ve sıralamanızı sağlar.
+
+### Sensörlere göre değişen renkler
+
+Metin, Sensör, İkon ve grafik öğeleri rengini canlı bir sensör değerinden alabilir. Klasik, Buz ve ateş, Beyazdan kırmızıya veya Neon gibi hazır bir ölçek seçin ya da kendinizinkini oluşturun: renk durakları ekleyin, sürükleyerek yerleştirin, yumuşak veya kademeli geçişi seçin. Böylece bir CPU göstergesi boştayken buz mavisi kalır, yük altında kırmızıya döner; ek bir ayar gerekmez.
 
 ### Donanım izleme
 
 Kullanılabilir NZXT CAM izleme verileriyle canlı tasarımlar oluşturun:
 
-`CPU sıcaklığı` · `CPU yükü` · `CPU frekansı` · `CPU gücü` · `CPU fan hızı` · `GPU sıcaklığı` · `GPU yükü` · `GPU frekansı` · `GPU gücü` · `GPU fan hızı` · `RAM kullanımı` · `sıvı sıcaklığı`
+`CPU sıcaklığı` · `CPU yükü` · `CPU frekansı` · `CPU gücü` · `CPU fan hızı` · `GPU sıcaklığı` · `GPU yükü` · `GPU frekansı` · `GPU gücü` · `GPU fan hızı` · `CPU + GPU gücü` · `RAM kullanımı` · `sıvı sıcaklığı` · `CPU ve GPU adları`
 
 Çoklu GPU sistemleri etkin GPU’yu otomatik seçebilir veya belirli bir GPU kullanılabilir. NZXT CAM API erişilemediğinde tarayıcı editörü örnek değerler sağlar; böylece tasarımlar yine hazırlanabilir ve önizlenebilir.
 
@@ -176,20 +201,29 @@ Kullanılabilir NZXT CAM izleme verileriyle canlı tasarımlar oluşturun:
 Temel katman olarak düz bir renk veya degrade kullanın, ardından şu kaynaklardan medya ekleyin:
 
 - Yerel PNG, JPG, GIF, WebP veya MP4 dosyaları
+- GIPHY’den animasyonlu GIF’ler
 - Doğrudan görsel ve video URL’leri
 - YouTube videoları
 - Pinterest medya bağlantıları
+- Explore’daki hazır tasarımlar
 
 Arka plan medyası konumlandırılabilir, ölçeklenebilir, ekrana uydurulabilir ve herhangi bir overlay düzeniyle birleştirilebilir. Yerel dosyalar IndexedDB’de saklanır ve NZXT-ESC tarafından yüklenmez.
 
 ### Preset’ler, Explore ve Library
 
-- Yerel Library içinde en fazla **20 özel preset** kaydedin ve düzenleyin.
+- Library içinde en fazla **20 özel preset** kaydedin ve düzenleyin.
 - Her preset’i en fazla **40 overlay öğesiyle** oluşturun.
 - Yedekleme veya paylaşım için düzenlenebilir preset dosyalarını içe ve dışa aktarın.
-- Topluluk tarafından hazırlanmış tasarımlara **Explore** üzerinden göz atın.
-- Bir Explore preset’ini Library’ye ekleyin, özelleştirin ve kendinize ait hale getirin.
+- Topluluk tasarımlarına **Explore** üzerinden göz atın; Trend ve Popüler seçkileri keşfedin.
+- Beğendiğiniz tasarımları beğenin ve eklemeden önce ayrıntılı görünümde inceleyin.
+- Bir Explore preset’ini ekleyin, her bölümünü özelleştirin ve kendinize ait hale getirin.
+- **Toplulukla paylaşın:** kendi preset’inizi incelemeye gönderin ve durumunu gönderimler listenizden takip edin.
+- İndirilebilir tasarımları [NZXT Kraken LCD Preset Galerisi](https://nzxt-esc.com/tr/gallery/)’nde keşfedin.
 - Düzenleme ve Kraken görüntülemesini iki NZXT CAM görünümü arasında eşzamanlı tutun.
+
+### Editör içi rehberlik
+
+Seçtiğiniz öğeye bağlı kısa "Nasıl kullanılır" ipuçları ve eğitimler editörün içinde yer alır; her aracı tasarım yaparken öğrenirsiniz.
 
 ## Şimdi Çalıyor ve Ses Görselleştirici
 
@@ -197,9 +231,10 @@ Arka plan medyası konumlandırılabilir, ölçeklenebilir, ekrana uydurulabilir
 
 Şunları eklemek için kullanabilirsiniz:
 
-- **Albüm Kapağı** boyut, kenarlık ve köşe kontrolleriyle güncel kapak görseli
-- **Şimdi Çalıyor Metni** uzun metin kaydırma özelliğiyle parça adı, sanatçı veya albüm bilgisi
-- **Ses Görselleştirici** özelleştirilebilir gerçek zamanlı spektrum ve dalga biçimi görselleri
+- **Kapak Görseli** çalan parçanın kapağı, efektler ve halkayla beş stilde
+- **Çalan Müzik Metni** uzun metin kaydırma özelliğiyle parça adı, sanatçı veya albüm bilgisi
+- **İlerleme Grafiği** çalan parçanın ilerlemesi, birçok stilde
+- **Görselleştirici Çubuklar, Dalga ve Daire** özelleştirilebilir gerçek zamanlı spektrum ve dalga biçimi görselleri
 
 Yalnızca Spotify ile sınırlı değildir. Yardımcı uygulama; tarayıcılar, medya oynatıcılar ve diğer uygulamalardaki desteklenen Windows medya oturumlarını ve sistem ses çıkışını okuyabilir.
 
@@ -305,6 +340,20 @@ Hayır. NowPlaying.WebSocket desteklenen Windows medya oturumlarını ve sistem 
 <summary><strong>Topluluk preset’leri düzenlenebilir mi?</strong></summary>
 
 Evet. Explore üzerinden içe aktarılan preset’ler Library’ye eklendikten sonra tamamen düzenlenebilir.
+
+</details>
+
+<details>
+<summary><strong>Kendi tasarımımı paylaşabilir miyim?</strong></summary>
+
+Evet. Editördeki **Toplulukla paylaşın** seçeneğiyle preset’inizi incelemeye gönderin. Onaylanan tasarımlar Explore’da ve [Preset Galerisi](https://nzxt-esc.com/tr/gallery/)’nde yer alır.
+
+</details>
+
+<details>
+<summary><strong>Hava Durumu öğesi verilerini nereden alıyor?</strong></summary>
+
+Bir Hava Durumu öğesi ekleyin ve şehrinizi bir kez girin. NZXT-ESC o şehrin anlık durumunu ve tahminini Kraken ekranınızda gösterir.
 
 </details>
 

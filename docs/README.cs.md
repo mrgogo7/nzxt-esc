@@ -2,7 +2,7 @@
 
 ### Pokročilý editor rozvržení a přizpůsobení obrazovky pro NZXT Kraken AIO
 
-Vytvářejte plně upravitelná LCD rozvržení pro NZXT Kraken s překryvy senzorů pomocí přetažení, vlastními fonty, obrázky, GIFy, APNG, videem MP4, WebM, hodinami, grafy, daty Now Playing a vizualizacemi reagujícími na zvuk, které se živě vykreslují přes **NZXT CAM Web Integration**.
+Přizpůsobte LCD displej svého NZXT Kraken pomocí rozvržení přetažením, teplot CPU/GPU a systémových údajů, grafik senzorů, živého počasí, obrázků, GIFů, videí, hodin, data, odpočtů, Now Playing, obalů a zvukových vizualizérů přes **NZXT CAM Web Integration**.
 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
@@ -29,7 +29,7 @@ Pokud NZXT-ESC zlepšil vaši sestavu, můžete podpořit jeho další vývoj:
 
 ## Přizpůsobení LCD NZXT Kraken bez pevných rozvržení
 
-NZXT-ESC mění displej NZXT Kraken na volné návrhové plátno. Vytvořte vlastní LCD obrazovku umístěním každého senzoru, grafiky, hodin, obrázku nebo mediálního prvku přesně tam, kam chcete. Měňte velikost, otáčejte, řaďte, přejmenovávejte, zamykejte a stylujte prvky a sledujte živou aktualizaci výsledku přes NZXT CAM.
+NZXT-ESC promění displej NZXT Kraken ve volné plátno. Umístěte každý senzor, grafiku, hodiny, počasí, obrázek nebo mediální prvek přesně tam, kam chcete. Měňte velikost, otáčejte, přeskupujte, přejmenovávejte, zamykejte a stylujte prvky přímo v náhledu a sledujte výsledek živě v NZXT CAM.
 
 Hlavní editor **nevyžaduje účet** ani **samostatnou instalaci pro koncového uživatele**. Presety a místní média zůstávají v úložišti prohlížeče. Volitelné hudební překryvy používají místní doprovodnou aplikaci pro Windows [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSocket).
 
@@ -141,33 +141,58 @@ NZXT-ESC automaticky přizpůsobuje rozvržení rozlišení, velikosti a tvaru d
 | Možnost | Co vám přináší |
 |---|---|
 | **Editor volného rozvržení** | Přetahujte, měňte velikost, otáčejte, vrstvete, zamykejte, přejmenovávejte a přesně umísťujte každý prvek. |
+| **Rychlé úpravy v náhledu** | Dvojklikem na prvek změníte jeho vzhled přímo na místě, nebo použijte panel nástrojů, který se zobrazí vedle vybraného prvku. |
 | **Živá data senzorů NZXT CAM** | Vytvářejte vlastní displeje CPU, GPU, RAM, teploty kapaliny, výkonu, frekvence a rychlosti ventilátorů. |
-| **Pokročilá grafika** | Kombinujte radiální, lineární, kruhové a historické grafy senzorů v jednom rozvržení. |
-| **Animovaná pozadí** | Používejte barvy, přechody, místní obrázky, GIFy, MP4 video, přímé URL médií, YouTube a Pinterest. |
-| **Integrace Now Playing** | Zobrazujte obal alba, informace o skladbě a vizualizace reagující na zvuk z místního klienta Windows. |
-| **Explore a Library** | Importujte komunitní presety, upravujte každý detail, organizujte oblíbené a spravujte vlastní místní sbírku. |
+| **Grafiky senzorů v mnoha stylech** | Kombinujte radiální, pruhové, kruhové, trojúhelníkové grafiky a grafy historie v jednom rozvržení. |
+| **Barvy, které sledují senzory** | Texty, hodnoty, ikony a grafiky mění barvu s rostoucí teplotou a zatížením. |
+| **Živé počasí** | Zobrazte aktuální podmínky, teplotu a předpověď na několik dní pro své město. |
+| **Hodiny, data a časovače** | Digitální a analogové hodiny, vlastní formáty data, odpočet a počítání nahoru. |
+| **Animovaná pozadí** | Použijte barvy, přechody, místní obrázky, GIFy, video MP4, GIPHY, přímé URL médií, YouTube a Pinterest. |
+| **Integrace Now Playing** | Zobrazte obal, informace a průběh skladby a vizuály reagující na zvuk z místního klienta pro Windows. |
+| **Explore a Library** | Procházejte presety komunity, dávejte lajky oblíbeným, upravte každou část a spravujte vlastní sbírku. |
+| **Sdílet s komunitou** | Odešlete vlastní rozvržení ke schválení a uvidíte ho zveřejněné v Explore a v Galerii presetů. |
 | **Místní úložiště na prvním místě** | Presety používají LocalStorage, místní média IndexedDB a zůstávají ve vašem zařízení. |
 | **Vícejazyčný editor** | Používejte rozhraní v 25 podporovaných jazycích. |
 
 ### Prvky překryvu
 
-Aktuální editor seskupuje prvky překryvu do čtyř přehledných kategorií:
+Nabídka Přidat overlay řadí prvky do čtyř přehledných kategorií:
 
 | Obsah | Data | Čas | Zvuk |
 |---|---|---|---|
-| Text | Senzor | Digitální hodiny | Obal alba |
-| Tvar | Radiální grafika | Analogové hodiny | Text Now Playing |
-| Ikona | Lineární grafika | Datum | Zvukový vizualizér |
-| Nálepka | Kruhová grafika |  |  |
-| Obrázek | Graf senzoru |  |  |
+| Text | Senzor | Hodiny | Obal |
+| Tvar | Počasí | Analogové hodiny | Text Now Playing |
+| Ikona | Radiální grafika | Datum | Grafika průběhu |
+| Samolepka | Pruhová grafika | Odpočet | Vizualizér Sloupce |
+| Obrázky a GIFy | Kruhová grafika | Počítání nahoru | Vizualizér Vlna |
+|  | Graf senzoru |  | Vizualizér Kruh |
+|  | Trojúhelníková grafika |  |  |
 
-Kde je to možné, všechny prvky používají stejný vizuální postup: vyberte prvek v náhledu nebo seznamu vrstev a upravte jeho polohu, velikost, otočení, pořadí, styl a nastavení specifická pro daný typ.
+- **Text** nadpisy, popisky a titulky s Google Fonts, přechodovou výplní, obrysem a stínem.
+- **Tvar** panely, oddělovače a rámečky s výplní, přechodem, okrajem a měkkým světlem.
+- **Ikona** velká knihovna ikon s vyhledáváním.
+- **Samolepka** vyhledejte a umístěte animované samolepky z GIPHY.
+- **Obrázky a GIFy** použijte obrázek jako pozadí přes celou obrazovku nebo jako volně umístěný obrázek v popředí.
+- **Senzor** libovolná živá hodnota hardwaru s plnou kontrolou jednotek a formátu.
+- **Počasí** teplota, podmínky, pocitová teplota, maximum a minimum, vlhkost, vítr, pravděpodobnost deště, UV index, tlak, východ a západ slunce, pro teď, dnes, zítra nebo další dny.
+- **Radiální, pruhová, kruhová a trojúhelníková grafika** živé ukazatele senzorů v mnoha stylech, s přechody, okraji, stíny a nastavitelnými dílky.
+- **Graf senzoru** živý graf historie senzoru.
+- **Odpočet a Počítání nahoru** čas zbývající do data (nebo jeho dalšího opakování) a čas od počátečního data.
+- **Obal** obal přehrávané skladby v pěti stylech, s efekty a prstencem.
+- **Grafika průběhu** průběh přehrávané skladby v mnoha stylech.
+- **Vizualizér Sloupce, Vlna a Kruh** zvukové spektrum v reálném čase.
+
+Kde je to možné, všechny prvky používají stejný vizuální postup: vyberte prvek v náhledu nebo seznamu vrstev a upravte jeho polohu, velikost, otočení, pořadí, styl a nastavení specifická pro daný typ. Samostatný panel Vrstvy usnadňuje hledání, zobrazení, skrytí a přeskupení všech prvků i pozadí.
+
+### Barvy, které sledují senzory
+
+Prvky Text, Senzor, Ikona a grafiky mohou přebírat barvu z živé hodnoty senzoru. Vyberte hotovou škálu jako Klasické, Led a oheň, Z bílé do červené nebo Neon, nebo si vytvořte vlastní: přidejte barevné body, přetáhněte je na místo a zvolte plynulé nebo stupňovité přechody. Hodnota CPU tak může zůstat v klidu ledově modrá a pod zátěží zčervenat, bez dalšího nastavování.
 
 ### Sledování hardwaru
 
 Vytvářejte živá rozvržení s dostupnými monitorovacími daty NZXT CAM, včetně:
 
-`teplota CPU` · `zatížení CPU` · `frekvence CPU` · `výkon CPU` · `rychlost ventilátoru CPU` · `teplota GPU` · `zatížení GPU` · `frekvence GPU` · `výkon GPU` · `rychlost ventilátoru GPU` · `využití RAM` · `teplota kapaliny`
+`teplota CPU` · `zatížení CPU` · `frekvence CPU` · `výkon CPU` · `rychlost ventilátoru CPU` · `teplota GPU` · `zatížení GPU` · `frekvence GPU` · `výkon GPU` · `rychlost ventilátoru GPU` · `využití RAM` · `teplota kapaliny` · `příkon CPU + GPU` · `názvy CPU a GPU`
 
 Systémy s více GPU mohou automaticky vybrat aktivní GPU nebo použít konkrétní GPU. Když API NZXT CAM není dostupné, editor v prohlížeči také poskytuje ukázkové hodnoty, takže rozvržení lze dál navrhovat a zobrazovat v náhledu.
 
@@ -176,9 +201,11 @@ Systémy s více GPU mohou automaticky vybrat aktivní GPU nebo použít konkré
 Použijte plnou barvu nebo přechod jako základ a poté přidejte média z:
 
 - Místních souborů PNG, JPG, GIF, WebP nebo MP4
+- Animované GIFy z GIPHY
 - Přímých URL obrázků a videí
 - Videí YouTube
 - Mediálních odkazů Pinterest
+- Hotové návrhy z Explore
 
 Média na pozadí lze umístit, škálovat, přizpůsobit a kombinovat s libovolným rozvržením překryvů. Místní soubory jsou uloženy v IndexedDB a NZXT-ESC je nenahrává.
 
@@ -187,9 +214,16 @@ Média na pozadí lze umístit, škálovat, přizpůsobit a kombinovat s libovol
 - Ukládejte a organizujte až **20 vlastních presetů** v místní Library.
 - Vytvořte každý preset s až **40 prvky překryvu**.
 - Importujte a exportujte upravitelné soubory presetů pro zálohu nebo sdílení.
-- Procházejte rozvržení vytvořená komunitou v **Explore**.
-- Přidejte preset z Explore do Library, přizpůsobte jej a vytvořte vlastní verzi.
+- Objevujte rozvržení komunity v **Explore** s výběry Trendy a Populární.
+- Dejte lajk návrhům, které se vám líbí, a před přidáním si je prohlédněte v detailním zobrazení.
+- Přidejte preset z Explore, upravte každou jeho část a udělejte z něj svůj.
+- **Sdílet s komunitou:** odešlete vlastní preset ke schválení a sledujte jeho stav v seznamu svých odeslání.
+- Objevujte návrhy ke stažení v [Galerii presetů pro NZXT Kraken LCD](https://nzxt-esc.com/gallery/).
 - Udržujte úpravy a vykreslování Kraken synchronizované mezi dvěma zobrazeními NZXT CAM.
+
+### Nápověda přímo v editoru
+
+Krátké tipy „Jak používat“ a návody jsou přímo v editoru a vztahují se k vybranému prvku, takže se každý nástroj naučíte při tvorbě.
 
 ## Now Playing a zvukový vizualizér
 
@@ -197,9 +231,10 @@ Volitelný klient pro Windows [NowPlaying.WebSocket](https://github.com/mrgogo7/
 
 Použijte jej k přidání:
 
-- **Obalu alba** aktuálního obrázku s nastavením velikosti, okraje a rohů
-- **Textu Now Playing** názvu, interpreta nebo alba s posouváním dlouhého textu
-- **Zvukového vizualizéru** přizpůsobitelných spektrálních a vlnových vizualizací v reálném čase
+- **Obal** obal aktuální skladby v pěti stylech, s efekty a prstencem
+- **Text Now Playing** název, interpret nebo album s posouváním dlouhých textů
+- **Grafika průběhu** průběh přehrávané skladby v mnoha stylech
+- **Vizualizér Sloupce, Vlna a Kruh** přizpůsobitelné vizuály spektra a vlnového průběhu v reálném čase
 
 Integrace není omezena na Spotify. Doprovodná aplikace čte podporované mediální relace Windows a systémový zvuk z prohlížečů, přehrávačů a dalších aplikací.
 
@@ -305,6 +340,20 @@ Ne. NowPlaying.WebSocket používá podporované mediální relace Windows a sys
 <summary><strong>Lze komunitní presety upravovat?</strong></summary>
 
 Ano. Presety importované z Explore jsou po přidání do Library plně upravitelné.
+
+</details>
+
+<details>
+<summary><strong>Mohu sdílet vlastní rozvržení?</strong></summary>
+
+Ano. Pomocí **Sdílet s komunitou** v editoru odešlete svůj preset ke schválení. Schválené návrhy se objeví v Explore a v [Galerii presetů](https://nzxt-esc.com/gallery/).
+
+</details>
+
+<details>
+<summary><strong>Odkud bere prvek Počasí data?</strong></summary>
+
+Přidejte prvek Počasí a jednou zadejte své město. NZXT-ESC pak na displeji vašeho Krakenu zobrazuje aktuální podmínky a předpověď pro toto město.
 
 </details>
 
