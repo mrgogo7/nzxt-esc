@@ -45,25 +45,22 @@ The core editor requires **no account** and **no separate end-user installation*
 
 ## Play games on your NZXT Kraken LCD
 
+<a href="https://nzxt-esc.com/">
+  <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/NZXT-ESC-Block-Breaker-v6.12.23.webp"
+       alt="Block Breaker Kraken LCD game on a round AIO cooler screen, with arc-shaped blocks, lasers, bombs and combos, played with NZXT-ESC"
+       align="right"
+       width="36%" />
+</a>
+
 Your AIO cooler screen can do more than show temperatures. Play **Block Breaker** right on your Kraken: the game runs on the round LCD, and the NZXT-ESC window in NZXT CAM becomes your controller.
 
-<p align="center">
-  <a href="https://nzxt-esc.com/">
-    <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/NZXT-ESC-Block-Breaker-v6.12.23.webp"
-         alt="Block Breaker Kraken LCD game on a round AIO cooler screen, with arc-shaped blocks, lasers, bombs and combos, played with NZXT-ESC"
-         width="60%" />
-  </a>
-</p>
+It is made for the round screen: the edge of the display is the wall, blocks are arcs, and the paddle moves along the rim. Catch power-ups, chain combos, fire lasers and bombs, and see how far you get as the levels grow harder.
 
-- **Made for the round screen:** the edge of the display is the wall, blocks are arcs, and the paddle moves along the rim.
-- **Power-ups:** catch the falling squares, hit the round ones with the ball, and stay away from pink.
-- **Harder with every level:** fire balls, lasers, bombs, huge combos, and sound.
-- **Easy controls:** play with the mouse or <kbd>A</kbd> / <kbd>D</kbd>; <kbd>P</kbd> or <kbd>Esc</kbd> pauses.
+To start, open your NZXT-ESC card in NZXT CAM, select **Configure**, then press **Game** beside **Explore**. Play with the mouse or <kbd>A</kbd> / <kbd>D</kbd>. More games are planned.
 
-To start, open your NZXT-ESC card in NZXT CAM, select **Configure**, then press **Game** beside **Explore**. More games are planned.
+<sub>Needs a Web Integration frame rate of at least 20 FPS in NZXT CAM, so it does not run on Kraken Z series screens (Z53, Z63, Z73).</sub>
 
-> [!NOTE]
-> Block Breaker needs a Web Integration frame rate of at least 20 FPS in NZXT CAM. Kraken Z series screens (Z53, Z63, Z73) cannot reach it, so the game does not run on them.
+<br clear="right" />
 
 <a id="supported-nzxt-kraken-lcd-models"></a>
 
