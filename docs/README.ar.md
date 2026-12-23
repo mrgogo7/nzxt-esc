@@ -2,7 +2,7 @@
 
 ### محرر تخطيط تخصيص الشاشة المتقدم لأجهزة NZXT Kraken AIO
 
-خصّص شاشة LCD في NZXT Kraken بتخطيطات السحب والإفلات، ودرجات حرارة CPU/GPU وبيانات النظام، ورسومات المستشعرات، والطقس المباشر، والصور، وملفات GIF، والفيديو، والساعات، والتواريخ، والعدّ التنازلي، والتشغيل الحالي، وصور الأغلفة، والمصورات الصوتية عبر **NZXT CAM Web Integration**.
+خصّص شاشة LCD في NZXT Kraken بتخطيطات السحب والإفلات، ودرجات حرارة CPU/GPU وبيانات النظام، ورسومات المستشعرات، والطقس المباشر، والصور، وملفات GIF، والفيديو، والساعات، والتواريخ، والعدّ التنازلي، والتشغيل الحالي، وصور الأغلفة، والمصورات الصوتية عبر **NZXT CAM Web Integration**. ويمكنك الآن أيضًا [تشغيل الألعاب على شاشة Kraken LCD](#games).
 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
@@ -11,6 +11,7 @@
 
 [الفتح في NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [فتح المعاينة المباشرة](https://nzxt-esc.com/)
+· [الألعاب](#games)
 · [أجهزة Kraken المدعومة](#supported-nzxt-kraken-lcd-models)
 · [المزايا](#features)
 · [البدء السريع](#quick-start)
@@ -32,6 +33,27 @@
 يحوّل NZXT-ESC شاشة NZXT Kraken إلى لوحة تصميم حرة. ضع كل مستشعر أو رسم أو ساعة أو عنصر طقس أو صورة أو وسائط في المكان الذي تريده تمامًا. غيّر الحجم وأدِر العناصر ورتّبها وأعد تسميتها واقفلها ونسّقها مباشرة على المعاينة، وشاهد النتيجة مباشرة عبر NZXT CAM.
 
 لا يتطلب المحرر الأساسي **حسابًا** ولا **تثبيتًا منفصلًا لدى المستخدم**. تبقى الإعدادات المسبقة والوسائط المحلية في تخزين المتصفح. تستخدم عناصر التراكب الموسيقية الاختيارية تطبيق [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSocket) المحلي لنظام Windows.
+
+<a id="games"></a>
+
+## العب على شاشة NZXT Kraken LCD
+
+<a href="https://nzxt-esc.com/">
+  <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/NZXT-ESC-Block-Breaker-v6.12.23.webp"
+       alt="لعبة Block Breaker على شاشة Kraken LCD في مبرد AIO دائري، بمكعبات مقوسة وليزر وقنابل وكومبو، تُلعب عبر NZXT-ESC"
+       align="left"
+       width="36%" />
+</a>
+
+تستطيع شاشة مبرد AIO لديك أن تفعل أكثر من عرض درجات الحرارة. العب **Block Breaker** مباشرة على Kraken: تعمل اللعبة على شاشة LCD الدائرية، وتصبح نافذة NZXT-ESC في NZXT CAM وحدة التحكم الخاصة بك.
+
+صُممت اللعبة للشاشة الدائرية: حافة الشاشة هي الجدار، والمكعبات على شكل أقواس، والمضرب يتحرك على طول الحافة. التقط التعزيزات، واصنع سلاسل الكومبو، وأطلق الليزر والقنابل، واكتشف إلى أي مدى تصل بينما تزداد المراحل صعوبة.
+
+للبدء، افتح بطاقة NZXT-ESC في NZXT CAM، واختر **Configure**، ثم اضغط **لعبة** بجوار **استكشاف**. العب بالفأرة أو بالمفتاحين <kbd>A</kbd> / <kbd>D</kbd>. وهناك ألعاب أخرى ضمن الخطة.
+
+<sub>تتطلب اللعبة معدل إطارات لا يقل عن 20 FPS في Web Integration ضمن NZXT CAM، لذلك لا تعمل على شاشات سلسلة Kraken Z (Z53 وZ63 وZ73).</sub>
+
+<br clear="left" />
 
 <a id="supported-nzxt-kraken-lcd-models"></a>
 
@@ -149,6 +171,7 @@ NZXT Kraken Z73 RGB
 | **الساعات والتواريخ والمؤقتات** | ساعات رقمية وتناظرية، وتنسيقات تاريخ مخصصة، وعدّ تنازلي وتصاعدي. |
 | **خلفيات متحركة** | استخدم الألوان والتدرجات والصور المحلية وملفات GIF وفيديو MP4 وGIPHY وروابط الوسائط المباشرة وYouTube وPinterest. |
 | **تكامل التشغيل الحالي** | اعرض صورة الغلاف ومعلومات المقطع وتقدّمه ومؤثرات تتفاعل مع الصوت من عميل Windows محلي. |
+| **ألعاب على شاشة Kraken** | العب [Block Breaker](#games) على شاشة المبرد الدائرية، مع نافذة NZXT CAM كوحدة تحكم. |
 | **الاستكشاف والمكتبة** | تصفّح إعدادات المجتمع المسبقة، وأعجب بما تحب، وعدّل كل جزء، واحتفظ بمجموعتك الخاصة. |
 | **شارك مع المجتمع** | أرسل تخطيطك للمراجعة وشاهده منشورًا في Explore وفي معرض الإعدادات المسبقة. |
 | **تخزين محلي أولًا** | تستخدم الإعدادات المسبقة LocalStorage؛ وتُخزَّن الوسائط المحلية في IndexedDB وتبقى على جهازك. |
@@ -354,6 +377,20 @@ NZXT Kraken Z73 RGB
 <summary><strong>من أين يحصل عنصر الطقس على بياناته؟</strong></summary>
 
 أضف عنصر الطقس وأدخل مدينتك مرة واحدة. بعدها يعرض NZXT-ESC الأحوال الحالية والتوقعات لتلك المدينة على شاشة Kraken.
+
+</details>
+
+<details>
+<summary><strong>كيف ألعب على شاشة NZXT Kraken LCD؟</strong></summary>
+
+افتح NZXT-ESC عبر NZXT CAM Web Integration، واختر **Configure**، ثم اضغط **لعبة** بجوار **استكشاف**. تظهر Block Breaker على شاشة Kraken وتصبح نافذة NZXT-ESC وحدة التحكم. تُلعب اللعبة على شاشة Kraken، ولذلك لا تعمل في متصفح عادي.
+
+</details>
+
+<details>
+<summary><strong>ما مبردات Kraken التي تشغّل Block Breaker؟</strong></summary>
+
+طرازات Kraken المزودة بشاشة LCD التي يتيح فيها NZXT CAM ضبط معدل إطارات Web Integration على 20 FPS أو أكثر، مثل Kraken Elite وKraken Plus وKraken (2023). أما شاشات سلسلة Kraken Z فلا تبلغ هذا المعدل.
 
 </details>
 

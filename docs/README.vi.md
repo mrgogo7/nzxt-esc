@@ -2,7 +2,7 @@
 
 ### Trình Chỉnh Sửa Bố Cục Tùy Biến Màn Hình Nâng Cao Cho NZXT Kraken AIO
 
-Tùy biến màn hình LCD của NZXT Kraken với bố cục kéo thả, nhiệt độ CPU/GPU và thông tin hệ thống, đồ họa cảm biến, thời tiết trực tiếp, ảnh, GIF, video, đồng hồ, ngày tháng, đếm ngược, Now Playing, ảnh bìa và trình trực quan hóa âm thanh thông qua **NZXT CAM Web Integration**.
+Tùy biến màn hình LCD của NZXT Kraken với bố cục kéo thả, nhiệt độ CPU/GPU và thông tin hệ thống, đồ họa cảm biến, thời tiết trực tiếp, ảnh, GIF, video, đồng hồ, ngày tháng, đếm ngược, Now Playing, ảnh bìa và trình trực quan hóa âm thanh thông qua **NZXT CAM Web Integration**. Giờ đây bạn còn có thể [chơi game trên màn hình LCD Kraken](#games).
 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
@@ -11,6 +11,7 @@ Tùy biến màn hình LCD của NZXT Kraken với bố cục kéo thả, nhiệ
 
 [Mở trong NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Mở Bản Xem Trước Trực Tiếp](https://nzxt-esc.com/)
+· [Chơi game](#games)
 · [Các Mẫu Kraken Được Hỗ Trợ](#supported-nzxt-kraken-lcd-models)
 · [Tính Năng](#features)
 · [Bắt Đầu Nhanh](#quick-start)
@@ -32,6 +33,27 @@ Nếu NZXT-ESC đã cải thiện thiết lập của bạn, bạn có thể ủ
 NZXT-ESC biến màn hình NZXT Kraken thành một khung vẽ tự do. Đặt từng cảm biến, đồ họa, đồng hồ, thời tiết, hình ảnh hay phần tử media đúng vị trí bạn muốn. Thay đổi kích thước, xoay, sắp xếp, đổi tên, khóa và tạo kiểu ngay trên bản xem trước, đồng thời xem kết quả trực tiếp qua NZXT CAM.
 
 Trình chỉnh sửa cốt lõi không yêu cầu **tài khoản** và không yêu cầu **cài đặt riêng cho người dùng cuối**. Các preset và media cục bộ được lưu trong bộ nhớ trình duyệt. Các lớp phủ âm nhạc tùy chọn sử dụng ứng dụng đồng hành Windows cục bộ [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSocket).
+
+<a id="games"></a>
+
+## Chơi game trên màn hình LCD NZXT Kraken
+
+<a href="https://nzxt-esc.com/">
+  <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/NZXT-ESC-Block-Breaker-v6.12.23.webp"
+       alt="Block Breaker, game cho màn hình LCD Kraken trên tản nhiệt AIO tròn, có khối vòng cung, laser, bom và combo, chơi bằng NZXT-ESC"
+       align="right"
+       width="36%" />
+</a>
+
+Màn hình tản nhiệt AIO của bạn làm được nhiều hơn là hiển thị nhiệt độ. Chơi **Block Breaker** ngay trên Kraken: trò chơi chạy trên màn hình LCD tròn, còn cửa sổ NZXT-ESC trong NZXT CAM trở thành tay cầm điều khiển của bạn.
+
+Trò chơi được làm riêng cho màn hình tròn: viền màn hình là tường, các khối có hình vòng cung và thanh đỡ di chuyển dọc theo viền. Hứng vật phẩm tăng sức mạnh, tạo chuỗi combo, bắn laser và bom, rồi xem bạn đi được bao xa khi các màn ngày càng khó.
+
+Để bắt đầu, hãy mở thẻ NZXT-ESC trong NZXT CAM, chọn **Configure**, rồi nhấn **Trò chơi** bên cạnh **Khám phá**. Chơi bằng chuột hoặc <kbd>A</kbd> / <kbd>D</kbd>. Sẽ còn thêm trò chơi khác theo kế hoạch.
+
+<sub>Cần tốc độ khung hình Web Integration tối thiểu 20 FPS trong NZXT CAM, vì vậy không chạy được trên màn hình dòng Kraken Z (Z53, Z63, Z73).</sub>
+
+<br clear="right" />
 
 <a id="supported-nzxt-kraken-lcd-models"></a>
 
@@ -149,6 +171,7 @@ NZXT-ESC tự động điều chỉnh bố cục theo độ phân giải, kích 
 | **Đồng hồ, ngày tháng và hẹn giờ** | Đồng hồ số và đồng hồ kim, định dạng ngày tùy chỉnh, đếm ngược và đếm lên. |
 | **Nền động** | Dùng màu, chuyển sắc, ảnh trên máy, GIF, video MP4, GIPHY, URL media trực tiếp, YouTube và Pinterest. |
 | **Tích hợp Now Playing** | Hiển thị ảnh bìa, thông tin bài hát, tiến trình phát và hiệu ứng phản ứng theo âm thanh từ ứng dụng Windows cục bộ. |
+| **Game trên LCD Kraken** | Chơi [Block Breaker](#games) trên màn hình tròn của tản nhiệt, dùng cửa sổ NZXT CAM làm tay cầm. |
 | **Explore và Library** | Duyệt preset của cộng đồng, thích những mẫu yêu thích, chỉnh sửa mọi phần và quản lý bộ sưu tập của riêng bạn. |
 | **Chia sẻ với cộng đồng** | Gửi bố cục của bạn để duyệt và thấy nó được đăng trên Explore và Thư viện preset. |
 | **Ưu tiên lưu trữ cục bộ** | Preset sử dụng LocalStorage; media cục bộ sử dụng IndexedDB và được giữ trên thiết bị của bạn. |
@@ -354,6 +377,20 @@ Có. Dùng **Chia sẻ với cộng đồng** trong trình chỉnh sửa để g
 <summary><strong>Phần tử Thời tiết lấy dữ liệu từ đâu?</strong></summary>
 
 Thêm một phần tử Thời tiết và nhập thành phố của bạn một lần. Sau đó NZXT-ESC sẽ hiển thị tình hình hiện tại và dự báo của thành phố đó trên màn hình Kraken của bạn.
+
+</details>
+
+<details>
+<summary><strong>Làm sao để chơi game trên màn hình LCD NZXT Kraken?</strong></summary>
+
+Mở NZXT-ESC qua NZXT CAM Web Integration, chọn **Configure**, rồi nhấn **Trò chơi** bên cạnh **Khám phá**. Block Breaker hiện trên màn hình Kraken và cửa sổ NZXT-ESC trở thành tay cầm. Trò chơi diễn ra trên màn hình Kraken nên không chạy trong trình duyệt thông thường.
+
+</details>
+
+<details>
+<summary><strong>Tản nhiệt Kraken nào chạy được Block Breaker?</strong></summary>
+
+Các mẫu Kraken có LCD mà NZXT CAM cho phép đặt tốc độ khung hình Web Integration từ 20 FPS trở lên, chẳng hạn Kraken Elite, Kraken Plus và Kraken (2023). Màn hình dòng Kraken Z không đạt được tốc độ khung hình này.
 
 </details>
 

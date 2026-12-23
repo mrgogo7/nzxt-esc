@@ -2,7 +2,7 @@
 
 ### Advanced na editor ng layout at screen customization para sa NZXT Kraken AIO
 
-I-customize ang LCD ng iyong NZXT Kraken gamit ang drag-and-drop na layout, temperatura ng CPU/GPU at system data, sensor graphics, live na panahon, mga larawan, GIF, video, orasan, petsa, countdown, Now Playing, cover art, at audio visualizer sa pamamagitan ng **NZXT CAM Web Integration**.
+I-customize ang LCD ng iyong NZXT Kraken gamit ang drag-and-drop na layout, temperatura ng CPU/GPU at system data, sensor graphics, live na panahon, mga larawan, GIF, video, orasan, petsa, countdown, Now Playing, cover art, at audio visualizer sa pamamagitan ng **NZXT CAM Web Integration**. Puwede ka na ring [maglaro sa LCD ng iyong Kraken](#games).
 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
@@ -11,6 +11,7 @@ I-customize ang LCD ng iyong NZXT Kraken gamit ang drag-and-drop na layout, temp
 
 [Buksan sa NZXT CAM](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Buksan ang web editor](https://nzxt-esc.com/)
+· [Maglaro](#games)
 · [Sinusuportahang mga Kraken model](#supported-nzxt-kraken-lcd-models)
 · [Mga feature](#features)
 · [Mabilis na pagsisimula](#quick-start)
@@ -32,6 +33,27 @@ Kung napaganda ng NZXT-ESC ang setup mo, maaari mong suportahan ang patuloy nito
 Ginagawang malayang canvas ng NZXT-ESC ang display ng NZXT Kraken. Ilagay ang bawat sensor, graphic, orasan, panahon, larawan, o media element kung saan mo mismo gusto. I-resize, i-rotate, ayusin ang pagkakasunod, palitan ang pangalan, i-lock, at i-style ang mga element mismo sa preview habang nakikita nang live ang resulta sa NZXT CAM.
 
 Ang pangunahing editor ay **hindi nangangailangan ng account** at **walang hiwalay na installation para sa end user**. Nananatili sa browser storage ang presets at local media. Ang optional music overlays ay gumagamit ng lokal na Windows companion app na [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSocket).
+
+<a id="games"></a>
+
+## Maglaro sa NZXT Kraken LCD
+
+<a href="https://nzxt-esc.com/">
+  <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/NZXT-ESC-Block-Breaker-v6.12.23.webp"
+       alt="Block Breaker, laro sa Kraken LCD sa bilog na screen ng AIO cooler, may pakurbang mga block, laser, bomba at combo, nilalaro gamit ang NZXT-ESC"
+       align="right"
+       width="36%" />
+</a>
+
+Higit pa sa pagpapakita ng temperatura ang kaya ng screen ng iyong AIO cooler. Laruin ang **Block Breaker** mismo sa iyong Kraken: tumatakbo ang laro sa bilog na LCD, at ang NZXT-ESC window sa NZXT CAM ang nagiging controller mo.
+
+Ginawa ito para sa bilog na screen: ang gilid ng display ang pader, pakurba ang mga block, at gumagalaw ang paddle sa gilid. Saluhin ang mga power-up, sunud-sunurin ang combo, magpaputok ng laser at bomba, at tingnan kung hanggang saan ka aabot habang humihirap ang mga level.
+
+Para magsimula, buksan ang iyong NZXT-ESC card sa NZXT CAM, piliin ang **Configure**, saka pindutin ang **Laro** sa tabi ng **Explore**. Maglaro gamit ang mouse o <kbd>A</kbd> / <kbd>D</kbd>. May iba pang larong nakaplano.
+
+<sub>Kailangan ng hindi bababa sa 20 FPS na Web Integration frame rate sa NZXT CAM, kaya hindi ito gumagana sa mga screen ng Kraken Z series (Z53, Z63, Z73).</sub>
+
+<br clear="right" />
 
 <a id="supported-nzxt-kraken-lcd-models"></a>
 
@@ -149,6 +171,7 @@ Awtomatikong ina-adjust ng NZXT-ESC ang layout batay sa resolution, size, at dis
 | **Orasan, petsa, at timer** | Digital at analog na orasan, custom na format ng petsa, countdown, at count up. |
 | **Animated na background** | Gumamit ng mga kulay, gradient, lokal na larawan, GIF, MP4 video, GIPHY, direktang media URL, YouTube, at Pinterest. |
 | **Now Playing integration** | Ipakita ang cover art, impormasyon ng track, progreso ng track, at visuals na sumasabay sa tunog mula sa lokal na Windows client. |
+| **Mga laro sa Kraken LCD** | Laruin ang [Block Breaker](#games) sa bilog na screen ng cooler, gamit ang NZXT CAM window bilang controller. |
 | **Explore at Library** | Mag-browse ng community presets, i-like ang mga paborito mo, i-edit ang bawat bahagi, at panatilihin ang sarili mong koleksyon. |
 | **Ibahagi sa komunidad** | Ipadala ang sarili mong layout para ma-review at makita itong nai-publish sa Explore at sa Preset Gallery. |
 | **Local-first storage** | Gumagamit ang presets ng LocalStorage; gumagamit ang local media ng IndexedDB at nananatili sa device mo. |
@@ -354,6 +377,20 @@ Oo. Gamitin ang **Ibahagi sa komunidad** sa editor para ipadala ang iyong preset
 <summary><strong>Saan kumukuha ng data ang Panahon element?</strong></summary>
 
 Magdagdag ng Panahon element at ilagay ang iyong lungsod nang isang beses. Pagkatapos, ipapakita ng NZXT-ESC ang kasalukuyang panahon at forecast ng lungsod na iyon sa display ng iyong Kraken.
+
+</details>
+
+<details>
+<summary><strong>Paano maglaro sa LCD ng NZXT Kraken?</strong></summary>
+
+Buksan ang NZXT-ESC sa pamamagitan ng NZXT CAM Web Integration, piliin ang **Configure**, saka pindutin ang **Laro** sa tabi ng **Explore**. Lalabas ang Block Breaker sa screen ng iyong Kraken at magiging controller ang NZXT-ESC window. Sa screen ng Kraken nilalaro ang laro, kaya hindi ito gumagana sa karaniwang browser.
+
+</details>
+
+<details>
+<summary><strong>Aling mga Kraken cooler ang kayang magpatakbo ng Block Breaker?</strong></summary>
+
+Mga LCD Kraken model na puwedeng itakda sa NZXT CAM ang Web Integration frame rate sa 20 FPS o mas mataas, gaya ng Kraken Elite, Kraken Plus, at Kraken (2023). Hindi naaabot ng mga screen ng Kraken Z series ang frame rate na iyon.
 
 </details>
 
