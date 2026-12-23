@@ -43,7 +43,7 @@ The core editor requires **no account** and **no separate end-user installation*
 
 <a id="games"></a>
 
-## Play games on your NZXT Kraken LCD
+## Play games on NZXT Kraken LCD
 
 <a href="https://nzxt-esc.com/">
   <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/NZXT-ESC-Block-Breaker-v6.12.23.webp"

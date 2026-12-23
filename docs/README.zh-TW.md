@@ -2,7 +2,7 @@
 
 ### NZXT Kraken AIO 專用進階螢幕自訂版面編輯器
 
-透過 **NZXT CAM Web Integration**，用拖放式版面、CPU/GPU 溫度與系統資訊、感測器圖形、即時天氣、圖片、GIF、影片、時鐘、日期、倒數計時、Now Playing、封面圖與音訊視覺化效果，打造專屬的 NZXT Kraken LCD。
+透過 **NZXT CAM Web Integration**，用拖放式版面、CPU/GPU 溫度與系統資訊、感測器圖形、即時天氣、圖片、GIF、影片、時鐘、日期、倒數計時、Now Playing、封面圖與音訊視覺化效果，打造專屬的 NZXT Kraken LCD。現在還能[在 Kraken LCD 上玩遊戲](#games)。
 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
@@ -11,6 +11,7 @@
 
 [在 NZXT CAM 中開啟](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [開啟即時預覽](https://nzxt-esc.com/)
+· [玩遊戲](#games)
 · [支援的 NZXT Kraken 機型](#supported-nzxt-kraken-lcd-models)
 · [功能](#features)
 · [快速開始](#quick-start)
@@ -32,6 +33,27 @@
 NZXT-ESC 讓 NZXT Kraken 螢幕變成自由的畫布。把每個感測器、圖形、時鐘、天氣、圖片或媒體元素放在你想要的位置。直接在預覽上調整大小、旋轉、排序、重新命名、鎖定與設定樣式，並在 NZXT CAM 中即時看到結果。
 
 核心編輯器**不需要帳號**,也**不需要額外安裝終端使用者程式**。預設集與本機媒體會保留在瀏覽器儲存空間中。選用的音樂疊加層功能則使用本機 Windows 隨附應用程式 [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSocket)。
+
+<a id="games"></a>
+
+## 在 NZXT Kraken LCD 上玩遊戲
+
+<a href="https://nzxt-esc.com/">
+  <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/NZXT-ESC-Block-Breaker-v6.12.23.webp"
+       alt="在圓形 AIO 水冷螢幕上執行的 Kraken LCD 遊戲 Block Breaker，有弧形方塊、雷射、炸彈與連擊，使用 NZXT-ESC 遊玩"
+       align="right"
+       width="36%" />
+</a>
+
+AIO 水冷的螢幕不只能顯示溫度。直接在 Kraken 上玩 **Block Breaker**：遊戲在圓形 LCD 上執行，NZXT CAM 中的 NZXT-ESC 視窗就是你的控制器。
+
+專為圓形螢幕打造：螢幕邊緣就是牆，方塊呈弧形，擋板沿著邊緣移動。接住強化道具、串起連擊、發射雷射與炸彈，看看在越來越難的關卡中你能闖多遠。
+
+開始方式：在 NZXT CAM 中開啟你的 NZXT-ESC 卡片，選擇 **Configure**，再按下 **探索** 旁的 **遊戲**。使用滑鼠或 <kbd>A</kbd> / <kbd>D</kbd> 操作。之後還規劃推出更多遊戲。
+
+<sub>需要在 NZXT CAM 中將 Web Integration 的影格率設為至少 20 FPS，因此無法在 Kraken Z 系列 (Z53、Z63、Z73) 螢幕上執行。</sub>
+
+<br clear="right" />
 
 <a id="supported-nzxt-kraken-lcd-models"></a>
 
@@ -149,6 +171,7 @@ NZXT-ESC 會根據 NZXT CAM API 回報的 Kraken LCD 解析度、尺寸與螢幕
 | **時鐘、日期與計時器** | 數位與指針式時鐘、自訂日期格式、倒數計時與正向計時。 |
 | **動態背景** | 使用顏色、漸層、本機圖片、GIF、MP4 影片、GIPHY、直接媒體網址、YouTube 與 Pinterest。 |
 | **Now Playing 整合** | 透過本機 Windows 用戶端顯示封面圖、曲目資訊、播放進度與隨聲音律動的視覺效果。 |
+| **Kraken LCD 遊戲** | 在水冷的圓形螢幕上玩 [Block Breaker](#games)，NZXT CAM 視窗就是控制器。 |
 | **Explore 與 Library** | 瀏覽社群預設集、為喜愛的作品按讚、編輯每個部分，並管理自己的收藏。 |
 | **與社群分享** | 提交自己的版面供審核，通過後就會發布在 Explore 與預設集圖庫中。 |
 | **本機優先儲存** | 預設集使用 LocalStorage,本機媒體使用 IndexedDB,資料保留在你的裝置上。 |
@@ -354,6 +377,20 @@ NZXT-ESC 支援搭載 LCD 螢幕、並提供 NZXT CAM Web Integration 顯示模�
 <summary><strong>天氣元素的資料從哪裡來？</strong></summary>
 
 新增天氣元素並輸入一次你的城市即可。之後 NZXT-ESC 會在 Kraken 螢幕上顯示該城市的目前天氣與預報。
+
+</details>
+
+<details>
+<summary><strong>如何在 NZXT Kraken LCD 上玩遊戲？</strong></summary>
+
+透過 NZXT CAM Web Integration 開啟 NZXT-ESC，選擇 **Configure**，再按下 **探索** 旁的 **遊戲**。Block Breaker 會出現在 Kraken 螢幕上，NZXT-ESC 視窗則成為控制器。遊戲在 Kraken 螢幕上進行，一般瀏覽器中無法執行。
+
+</details>
+
+<details>
+<summary><strong>哪些 Kraken 水冷可以執行 Block Breaker？</strong></summary>
+
+能在 NZXT CAM 中將 Web Integration 影格率設為 20 FPS 以上的 LCD Kraken 機型，例如 Kraken Elite、Kraken Plus 與 Kraken (2023)。Kraken Z 系列螢幕達不到這個影格率。
 
 </details>
 

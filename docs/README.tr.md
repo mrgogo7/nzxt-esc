@@ -2,7 +2,7 @@
 
 ### NZXT Kraken AIO için Gelişmiş Ekran Özelleştirme Düzen Editörü
 
-Sürükle-bırak düzenler, CPU/GPU sıcaklıkları ve sistem verileri, sensör grafikleri, canlı hava durumu, görseller, GIF’ler, videolar, saatler, tarihler, geri sayımlar, Şimdi Çalıyor bilgisi, kapak görselleri ve ses görselleştiricilerle NZXT Kraken LCD ekranınızı **NZXT CAM Web Integration** üzerinden özelleştirin.
+Sürükle-bırak düzenler, CPU/GPU sıcaklıkları ve sistem verileri, sensör grafikleri, canlı hava durumu, görseller, GIF’ler, videolar, saatler, tarihler, geri sayımlar, Şimdi Çalıyor bilgisi, kapak görselleri ve ses görselleştiricilerle NZXT Kraken LCD ekranınızı **NZXT CAM Web Integration** üzerinden özelleştirin. Artık [Kraken LCD ekranında oyun da oynayabilirsiniz](#games).
 
 [![Latest Release](https://img.shields.io/github/v/release/mrgogo7/nzxt-esc?style=flat-square&label=release&color=8b5cf6)](https://github.com/mrgogo7/nzxt-esc/releases/latest)
 [![NZXT CAM](https://img.shields.io/badge/NZXT%20CAM-Web%20Integration-8b5cf6?style=flat-square)](https://nzxt-esc.com/)
@@ -11,6 +11,7 @@ Sürükle-bırak düzenler, CPU/GPU sıcaklıkları ve sistem verileri, sensör 
 
 [NZXT CAM’de Aç](https://cam-redirect.nzxt.com/action/load-web-integration?url=https://nzxt-esc.com/)
 · [Canlı Önizlemeyi Aç](https://nzxt-esc.com/)
+· [Oyun Oyna](#games)
 · [Desteklenen Kraken Modelleri](#supported-nzxt-kraken-lcd-models)
 · [Özellikler](#features)
 · [Hızlı Başlangıç](#quick-start)
@@ -32,6 +33,27 @@ NZXT-ESC kurulumunuzu daha iyi hale getirdiyse geliştirme çalışmalarını de
 NZXT-ESC, NZXT Kraken ekranını serbest biçimli bir tasarım alanına dönüştürür. Her sensörü, grafiği, saati, hava durumunu, görseli veya medya öğesini tam istediğiniz noktaya yerleştirerek özel bir LCD ekran oluşturun. Öğeleri doğrudan önizleme üzerinde yeniden boyutlandırın, döndürün, sıralayın, yeniden adlandırın, kilitleyin ve biçimlendirin; sonucu NZXT CAM üzerinden anında izleyin.
 
 Ana editör için **hesap gerekmez** ve **son kullanıcıya yönelik ayrı bir kurulum yoktur**. Preset’ler ve yerel medya tarayıcı depolamasında kalır. İsteğe bağlı müzik katmanları, yerel [NowPlaying.WebSocket](https://github.com/mrgogo7/NowPlaying.WebSocket) Windows yardımcı uygulamasını kullanır.
+
+<a id="games"></a>
+
+## NZXT Kraken LCD ekranında oyun oynayın
+
+<a href="https://nzxt-esc.com/">
+  <img src="https://github.com/mrgogo7/nzxt-esc/blob/main/docs/NZXT-ESC-Block-Breaker-v6.12.23.webp"
+       alt="Yuvarlak AIO soğutucu ekranında Block Breaker Kraken LCD oyunu: yay biçimli bloklar, lazerler, bombalar ve kombolar, NZXT-ESC ile oynanıyor"
+       align="right"
+       width="36%" />
+</a>
+
+AIO soğutucunuzun ekranı sıcaklık göstermekten fazlasını yapabilir. **Block Breaker**’ı doğrudan Kraken’ınızda oynayın: oyun yuvarlak LCD ekranda çalışır, NZXT CAM’deki NZXT-ESC penceresi de kumandanız olur.
+
+Yuvarlak ekran için tasarlandı: ekranın kenarı duvardır, bloklar yay biçimindedir, raket kenar boyunca hareket eder. Güçlendirmeleri yakalayın, kombolar yapın, lazer ve bomba kullanın; zorlaşan bölümlerde ne kadar ilerleyebileceğinizi görün.
+
+Başlamak için NZXT CAM’de NZXT-ESC kartınızı açın, **Configure** seçeneğini seçin ve **Keşfet** düğmesinin yanındaki **Oyun** düğmesine basın. Fareyle ya da <kbd>A</kbd> / <kbd>D</kbd> tuşlarıyla oynayın. Yeni oyunlar da planlanıyor.
+
+<sub>NZXT CAM’de Web Integration kare hızının en az 20 FPS olması gerekir; bu yüzden Kraken Z serisi ekranlarda (Z53, Z63, Z73) çalışmaz.</sub>
+
+<br clear="right" />
 
 <a id="supported-nzxt-kraken-lcd-models"></a>
 
@@ -149,6 +171,7 @@ NZXT-ESC, NZXT CAM API üzerinden bildirilen Kraken LCD çözünürlüğüne, bo
 | **Saatler, tarihler ve sayaçlar** | Dijital ve analog saatler, özel tarih biçimleri, geri sayım ve ileri sayım. |
 | **Animasyonlu arka planlar** | Renkler, degradeler, yerel görseller, GIF’ler, MP4 videolar, GIPHY, doğrudan medya URL’leri, YouTube ve Pinterest kaynaklarını kullanın. |
 | **Şimdi Çalıyor entegrasyonu** | Yerel Windows istemcisinden kapak görseli, parça bilgisi, parça ilerlemesi ve sese duyarlı görseller gösterin. |
+| **Kraken LCD’de oyunlar** | [Block Breaker](#games) oyununu yuvarlak soğutucu ekranında oynayın; NZXT CAM penceresi kumandanız olsun. |
 | **Explore ve Library** | Topluluk preset’lerine göz atın, beğendiklerinizi işaretleyin, her bölümünü düzenleyin ve kendi preset koleksiyonunuzu oluşturun. |
 | **Toplulukla paylaşın** | Kendi tasarımınızı incelemeye gönderin; onaylanınca Explore’da ve Preset Galerisi’nde yayınlansın. |
 | **Önce yerel depolama** | Preset’ler LocalStorage kullanır; yerel medya IndexedDB’de tutulur ve cihazınızdan ayrılmaz. |
@@ -354,6 +377,20 @@ Evet. Editördeki **Toplulukla paylaşın** seçeneğiyle preset’inizi incelem
 <summary><strong>Hava Durumu öğesi verilerini nereden alıyor?</strong></summary>
 
 Bir Hava Durumu öğesi ekleyin ve şehrinizi bir kez girin. NZXT-ESC o şehrin anlık durumunu ve tahminini Kraken ekranınızda gösterir.
+
+</details>
+
+<details>
+<summary><strong>NZXT Kraken LCD ekranında nasıl oyun oynanır?</strong></summary>
+
+NZXT-ESC’yi NZXT CAM Web Integration üzerinden açın, **Configure** seçeneğini seçin ve **Keşfet** düğmesinin yanındaki **Oyun** düğmesine basın. Block Breaker Kraken ekranınızda belirir, NZXT-ESC penceresi de kumandaya dönüşür. Oyun Kraken ekranında oynandığı için normal tarayıcıda çalışmaz.
+
+</details>
+
+<details>
+<summary><strong>Block Breaker hangi Kraken soğutucularda çalışır?</strong></summary>
+
+NZXT CAM’de Web Integration kare hızı 20 FPS veya üzerine ayarlanabilen LCD’li Kraken modellerinde, örneğin Kraken Elite, Kraken Plus ve Kraken (2023). Kraken Z serisi ekranlar bu kare hızına çıkamaz.
 
 </details>
 
